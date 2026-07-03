@@ -203,6 +203,17 @@ function ObjektDetailPage() {
                   Quellen. Eigentümer-Angaben werden nur übernommen, wenn sie dort
                   öffentlich benannt sind.
                 </p>
+                <p className="mt-3 text-sm font-medium leading-relaxed text-black/70">
+                  Zur Einordnung: Dieser Tracker dokumentiert belegte Einzelfälle — er ist
+                  keine Hochrechnung auf den Berliner Wohnungsmarkt. Der Zensus-Leerstand
+                  liegt in Berlin mit 1,97&nbsp;% unter der als gesund geltenden
+                  Fluktuationsreserve von 2–3&nbsp;%; für die Wohnungsknappheit ist der
+                  fehlende Neubau der entscheidende Faktor.{' '}
+                  <Link to="/" hash="einordnung" className="font-bold underline" style={{ color: RUST }}>
+                    Mehr in der Einordnung
+                  </Link>
+                  .
+                </p>
                 <p className="mt-3 text-[11px] font-bold uppercase tracking-[0.15em] text-black/40">
                   Konfidenz: {o.konfidenz || 'nicht eingestuft'}
                   {o.verifiziert ? ' · unabhängig gegengeprüft' : ''}

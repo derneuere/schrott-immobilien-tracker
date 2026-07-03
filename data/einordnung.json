@@ -1,0 +1,632 @@
+{
+  "kennzahlen": [
+    {
+      "label": "Zensus-Leerstand Berlin 2022 gesamt (absolut und Quote)",
+      "wert": 40681,
+      "einheit": "Wohnungen",
+      "jahr": 2022,
+      "quelleUrl": "https://www.destatis.de/DE/Presse/Pressemitteilungen/Zensus2022-Pressemitteilungen/PM_zenus2022_46.html",
+      "quelleTitel": "Statistisches Bundesamt (Destatis), Zensus 2022: 4,3% aller Wohnungen stehen leer",
+      "erlaeuterung": "40.681 leerstehende Wohnungen zum Stichtag 15.5.2022, entsprechend einer Leerstandsquote von 1,97% (rund 2,0%) des Berliner Wohnungsbestands."
+    },
+    {
+      "label": "Bundesweite Leerstandsquote Zensus 2022",
+      "wert": 4.3,
+      "einheit": "Prozent",
+      "jahr": 2022,
+      "quelleUrl": "https://www.destatis.de/DE/Presse/Pressemitteilungen/Zensus2022-Pressemitteilungen/PM_zenus2022_46.html",
+      "quelleTitel": "Statistisches Bundesamt (Destatis), Zensus 2022",
+      "erlaeuterung": "Rund 1,9 Mio. leerstehende Wohnungen deutschlandweit; Berlin liegt mit 2,0% deutlich unter dem Bundesdurchschnitt."
+    },
+    {
+      "label": "Anteil Berliner Leerstand unter 3 Monate",
+      "wert": 41,
+      "einheit": "Prozent",
+      "jahr": 2022,
+      "quelleUrl": "https://www.destatis.de/DE/Presse/Pressemitteilungen/Zensus2022-Pressemitteilungen/PM_zenus2022_46.html",
+      "quelleTitel": "Statistisches Bundesamt (Destatis), Zensus 2022",
+      "erlaeuterung": "41% der leerstehenden Wohnungen in Berlin standen zum Zensus-Stichtag weniger als 3 Monate leer und waren somit kurzfristig wieder verfuegbar (typisch fuer Mieterfluktuation)."
+    },
+    {
+      "label": "Anteil Berliner Leerstand ueber 12 Monate",
+      "wert": 29,
+      "einheit": "Prozent",
+      "jahr": 2022,
+      "quelleUrl": "https://www.destatis.de/DE/Presse/Pressemitteilungen/Zensus2022-Pressemitteilungen/PM_zenus2022_46.html",
+      "quelleTitel": "Statistisches Bundesamt (Destatis), Zensus 2022",
+      "erlaeuterung": "29% des Berliner Leerstands bestand seit mindestens 12 Monaten – deutlich niedriger als der Bundesdurchschnitt (ueber 50%)."
+    },
+    {
+      "label": "Anteil bundesweiter Leerstand ueber 12 Monate",
+      "wert": 50,
+      "einheit": "Prozent",
+      "jahr": 2022,
+      "quelleUrl": "https://www.destatis.de/DE/Presse/Pressemitteilungen/Zensus2022-Pressemitteilungen/PM_zenus2022_46.html",
+      "quelleTitel": "Statistisches Bundesamt (Destatis), Zensus 2022",
+      "erlaeuterung": "Ueber die Haelfte aller leerstehenden Wohnungen deutschlandweit stand seit mindestens einem Jahr leer (BBSR beziffert dies praezise auf 55%, in Ostdeutschland 61%)."
+    },
+    {
+      "label": "Anteil bundesweiter Leerstand unter 3 Monate",
+      "wert": 20,
+      "einheit": "Prozent",
+      "jahr": 2022,
+      "quelleUrl": "https://www.destatis.de/DE/Presse/Pressemitteilungen/Zensus2022-Pressemitteilungen/PM_zenus2022_46.html",
+      "quelleTitel": "Statistisches Bundesamt (Destatis), Zensus 2022",
+      "erlaeuterung": "Rund 20% der bundesweit leerstehenden Wohnungen standen weniger als 3 Monate leer; Quellen variieren leicht (teils bis zu 38%/700.000 Wohnungen genannt), Grundtendenz aber konsistent: kurzfristiger Leerstand ist bundesweit seltener als in Berlin."
+    },
+    {
+      "label": "Notwendige Fluktuationsreserve fuer funktionierenden Wohnungsmarkt",
+      "wert": 3,
+      "einheit": "Prozent",
+      "jahr": null,
+      "quelleUrl": "https://wohnungswirtschaft.online/leerstand/",
+      "quelleTitel": "wohnungswirtschaft.online, unter Bezug auf BBSR (Wohnungs- und Immobilienmaerkte 2016, S. 46)",
+      "erlaeuterung": "Eine akzeptable Fluktuationsreserve auf einem ausgeglichenen Wohnungsmarkt wird bei ca. 2-3% angesetzt; Berlins Zensus-Quote von 2,0% liegt am unteren Rand bzw. teils unterhalb dieser Spanne."
+    },
+    {
+      "label": "Marktaktiver Leerstand Deutschland (CBRE-empirica-Index)",
+      "wert": 2.2,
+      "einheit": "Prozent",
+      "jahr": 2024,
+      "quelleUrl": "https://www.empirica-regio.de/news/251216_cbre_empirica_leerstandsindex_2025/",
+      "quelleTitel": "CBRE-empirica-Leerstandsindex 2025 (empirica regio)",
+      "erlaeuterung": "Nur 2,2% bzw. rund 522.000 Wohnungen bundesweit gelten Ende 2024 als 'marktaktiv' (kurz- bis mittelfristig vermietbar); dies entspricht nur rund 40% des gesamten Zensus-erfassten Leerstands von 963.000 Wohnungen in Mehrfamilienhaeusern – der Rest ist strukturell nicht marktverfuegbar (u.a. Ruinen, unbrauchbare Objekte)."
+    },
+    {
+      "label": "Anteil 'sonstiger Gruende' am Leerstand (Hessen, als Naeherung fuer moeglichen spekulativen Anteil)",
+      "wert": 0.8,
+      "einheit": "Prozent des Wohnungsbestands",
+      "jahr": 2022,
+      "quelleUrl": "https://www.verbaende.com/news/pressemitteilung/keine-anzeichen-fuer-spekulativen-leerstand-in-signifikantem-umfang-161511/",
+      "quelleTitel": "VhU (Vereinigung der hessischen Unternehmerverbaende), Pressemitteilung 11.07.2024, auf Basis Hessisches Statistisches Landesamt / Zensus 2022",
+      "erlaeuterung": "Nur rund 25.000 von 122.000 leerstehenden Wohnungen in Hessen (0,8% des Gesamtwohnungsbestands) fielen in die Kategorie 'sonstige Gruende', unter die auch spekulativer Leerstand fallen koennte. Zitat: 'Spekulativer Leerstand ist die krasse Ausnahme am Wohnungsmarkt.'"
+    },
+    {
+      "label": "Anteil Leerstand wegen laufender/geplanter Baumassnahmen (bundesweit)",
+      "wert": 25,
+      "einheit": "Prozent",
+      "jahr": 2022,
+      "quelleUrl": "https://www.zensus2022.de/DE/Aktuelles/PM_Zensus_2022_Ergebnisveroeffentlichung_Wohnungen_Leerstand.html",
+      "quelleTitel": "Statistisches Bundesamt / Zensus 2022",
+      "erlaeuterung": "Bei knapp einem Viertel der leerstehenden Wohnungen deutschlandweit waren laufende oder geplante Baumassnahmen (Sanierung etc.) der Leerstandsgrund – ein Sachgrund, kein spekulativer."
+    },
+    {
+      "label": "Jaehrlicher Neubaubedarf Berlin (Senatsangabe)",
+      "wert": 20000,
+      "einheit": "Wohnungen/Jahr",
+      "jahr": 2026,
+      "quelleUrl": "https://www.berlin.de/zuhause/berlin-braucht-wohnungen/",
+      "quelleTitel": "Land Berlin, 'Berlin braucht Wohnungen'",
+      "erlaeuterung": "Der Senat beziffert den zusaetzlichen jaehrlichen Neubaubedarf auf rund 20.000 Wohnungen, um u.a. 200.000 erwartete Neu-Berliner bis 2040 unterzubringen – zusaetzlich zu ueber 100.000 Wohnungen, die zur Entspannung des aktuellen Marktes noetig waeren. Das relativiert den quantitativen Hebel des Leerstandsabbaus (40.681 Wohnungen einmalig) gegenueber dem laufenden Neubaubedarf."
+    },
+    {
+      "label": "Marktaktiver Leerstand Berlin (Mehrfamilienhäuser), CBRE/Berlin-Hyp Wohnmarktreport",
+      "wert": 0.3,
+      "einheit": "Prozent",
+      "jahr": 2024,
+      "quelleTitel": "CBRE/Berlin Hyp Wohnmarktreport Berlin 2026",
+      "quelleUrl": "https://www.cbre.de/press-releases/berlin-hyp-und-cbre-wohnmarktreport-berlin-2026",
+      "erlaeuterung": "Anteil sofort oder mittelfristig vermietbarer leerer Wohnungen in Mehrfamilienhäusern am Bestand; unverändert zum Vorjahr, seit 2018 um 0,4 Prozentpunkte gesunken. Als 'gesunder', ausgeglichener Markt gelten 2-3 Prozent."
+    },
+    {
+      "label": "Marktaktiver Leerstand Berlin laut Tagesspiegel/empirica (alternative Erhebung)",
+      "wert": 1.1,
+      "einheit": "Prozent",
+      "jahr": null,
+      "quelleTitel": "Tagesspiegel: Wohnungsnot: Leerstand in Berlin? Alles Spekulation",
+      "quelleUrl": "https://www.tagesspiegel.de/berlin/wohnungsnot-leerstand-in-berlin-alles-spekulation/22590984.html",
+      "erlaeuterung": "Entspricht rund 18.000 Wohnungen; laut empirica-Experte Reiner Braun handelt es sich um marktaktiven Leerstand von Mehrfamilienhäusern, nicht um Ruinen/Schrotthäuser. Erhebungsjahr im Artikel nicht exakt spezifiziert, Quelle CBRE/Berlin-Hyp-Wohnmarktreport."
+    },
+    {
+      "label": "Marktaktiver Leerstand Deutschland gesamt (Mehrfamilienhäuser), CBRE-empirica-Leerstandsindex",
+      "wert": 2.2,
+      "einheit": "Prozent",
+      "jahr": 2024,
+      "quelleTitel": "CBRE-empirica-Leerstandsindex 2025",
+      "quelleUrl": "https://www.empirica-regio.de/news/251216_cbre_empirica_leerstandsindex_2025/",
+      "erlaeuterung": "Entspricht rund 522.000 Wohnungen bundesweit; Rückgang um rund 45.000 Einheiten gegenüber 2023 (zweitgrößter Rückgang seit 22 Jahren Indexgeschichte)."
+    },
+    {
+      "label": "Marktaktiver Leerstand Ostdeutschland ohne Berlin (Mehrfamilienhäuser)",
+      "wert": 5.4,
+      "einheit": "Prozent",
+      "jahr": 2024,
+      "quelleTitel": "CBRE-empirica-Leerstandsindex 2025",
+      "quelleUrl": "https://www.empirica-regio.de/news/251216_cbre_empirica_leerstandsindex_2025/",
+      "erlaeuterung": "Vergleichswert zeigt starkes Ost-West-Gefälle; Berlin liegt trotz Lage in Ostdeutschland weit darunter, auf West-Niveau."
+    },
+    {
+      "label": "Marktaktiver Leerstand Westdeutschland (Mehrfamilienhäuser)",
+      "wert": 1.7,
+      "einheit": "Prozent",
+      "jahr": 2024,
+      "quelleTitel": "CBRE-empirica-Leerstandsindex 2025",
+      "quelleUrl": "https://www.empirica-regio.de/news/251216_cbre_empirica_leerstandsindex_2025/",
+      "erlaeuterung": "Vergleichswert West; Berlin (0,3-1,1%) liegt sogar unter diesem West-Durchschnitt."
+    },
+    {
+      "label": "Dauerhaft leerstehende Wohnungen Berlin, Zensus 2022",
+      "wert": 40500,
+      "einheit": "Wohnungen",
+      "jahr": 2022,
+      "quelleTitel": "Statistisches Bundesamt: Zensus 2022 - 4,3% aller Wohnungen stehen leer",
+      "quelleUrl": "https://www.destatis.de/DE/Presse/Pressemitteilungen/Zensus2022-Pressemitteilungen/PM_zenus2022_46.html",
+      "erlaeuterung": "Stichtag 15. Mai 2022; entspricht Wohnraum für knapp 77.000 Personen. Umfasst alle Leerstandsarten (auch friktionell/sanierungsbedingt), nicht nur spekulativen Leerstand. 61% davon waren innerhalb von 3 Monaten wieder beziehbar."
+    },
+    {
+      "label": "Anteil langfristig (12+ Monate) leerstehender Wohnungen an allen leeren Wohnungen Berlin",
+      "wert": 29,
+      "einheit": "Prozent",
+      "jahr": 2022,
+      "quelleTitel": "Zensus 2022 Auswertung",
+      "quelleUrl": "https://www.destatis.de/DE/Presse/Pressemitteilungen/Zensus2022-Pressemitteilungen/PM_zenus2022_46.html",
+      "erlaeuterung": "Deutlich unter dem Durchschnitt anderer Bundesländer; zeigt, dass der Großteil des Berliner Leerstands kurzfristig/friktionell ist, nicht dauerhaft dem Markt entzogen."
+    },
+    {
+      "label": "Von Senatsverwaltung genannte historische Leerstandsspanne Berlin",
+      "wert": 2,
+      "einheit": "Prozent (obere Spanne von 0,8-2%)",
+      "jahr": null,
+      "quelleTitel": "taz: Spekulativer Leerstand in Berlin: Leer ist lukrativer",
+      "quelleUrl": "https://taz.de/Spekulativer-Leerstand-in-Berlin/!5749397/",
+      "erlaeuterung": "Senatsangabe '0,8 bis 2 Prozent', entspricht rechnerisch ca. 15.000-40.000 Wohnungen; zum Vergleich Zensus 2011: 66.000 Wohnungen (3,5%)."
+    },
+    {
+      "label": "Baugenehmigungen Berlin 2024 (niedrigster Stand seit 2012)",
+      "wert": 9772,
+      "einheit": "Wohnungen",
+      "jahr": 2024,
+      "quelleTitel": "IBB Wohnungsmarktbericht 2025",
+      "quelleUrl": "https://www.ibb.de/media/dokumente/publikationen/berliner-wohnungsmarkt/wohnungsmarktbericht/2025/ibb-wmb-2025-zusammenfassung_de.pdf",
+      "erlaeuterung": "Rückgang um 38,5% ggü. 2023; erstmals seit 2012 unter 10.000 Einheiten - zeigt den Neubau-Engpass als eigentlichen Hebel gegen Wohnungsknappheit."
+    },
+    {
+      "label": "Neubaubedarf Berlin bis 2040 laut StEP Wohnen",
+      "wert": 222000,
+      "einheit": "Wohnungen",
+      "jahr": 2040,
+      "quelleTitel": "IBB Wohnungsmarktbericht 2025",
+      "quelleUrl": "https://www.ibb.de/media/dokumente/publikationen/berliner-wohnungsmarkt/wohnungsmarktbericht/2025/ibb-wmb-2025-zusammenfassung_de.pdf",
+      "erlaeuterung": "Berechneter Bedarf laut Stadtentwicklungsplan Wohnen 2040, plus zusätzliche Flächenreserve für 50.000 weitere Wohnungen. Zeigt Größenordnung des Neubauhebels im Vergleich zu wenigen zehntausend spekulativ/dauerhaft leerstehenden Wohnungen."
+    },
+    {
+      "label": "Wohnungsbestand Berlin gesamt 2024",
+      "wert": 2058666,
+      "einheit": "Wohnungen",
+      "jahr": 2024,
+      "quelleTitel": "IBB Wohnungsmarktbericht 2025",
+      "quelleUrl": "https://www.ibb.de/media/dokumente/publikationen/berliner-wohnungsmarkt/wohnungsmarktbericht/2025/ibb-wmb-2025-zusammenfassung_de.pdf",
+      "erlaeuterung": "Referenzgröße für Einordnung: 40.500 Zensus-Leerstand entsprechen rund 2% des Gesamtbestands, marktaktiver Leerstand (0,3-1,1%) entspricht nur 6.000-23.000 Wohnungen."
+    },
+    {
+      "label": "Senatsziel Neubau Berlin (bis zu, inkl. 5.000 gefoerdert)",
+      "wert": 20000,
+      "einheit": "Wohnungen/Jahr",
+      "jahr": 2026,
+      "quelleUrl": "https://www.berliner-zeitung.de/mensch-metropole/berliner-wohnungsmarkt-senat-haelt-an-ziel-von-20000-neuen-wohnungen-pro-jahr-fest-li.368749",
+      "quelleTitel": "Berliner Zeitung: Senat haelt an Ziel von 20.000 neuen Wohnungen pro Jahr fest",
+      "erlaeuterung": "Politisches Zielwert aus dem Koalitionsvertrag, seit Jahren nicht erreicht."
+    },
+    {
+      "label": "Baufertigstellungen Berlin 2024",
+      "wert": 15362,
+      "einheit": "Wohnungen",
+      "jahr": 2024,
+      "quelleUrl": "https://www.statistik-berlin-brandenburg.de/070-2025/",
+      "quelleTitel": "Amt fuer Statistik Berlin-Brandenburg, Pressemitteilung 070-2025",
+      "erlaeuterung": "3,8% weniger als 2023; davon 14.632 in Neubauten, 730 durch Umbau/Umnutzung bestehender Gebaeude."
+    },
+    {
+      "label": "Baufertigstellungen Berlin 2023",
+      "wert": 16000,
+      "einheit": "Wohnungen",
+      "jahr": 2023,
+      "quelleUrl": "https://www.tagesspiegel.de/berlin/angespannte-lage-berlin-verfehlt-wohnungsbauziel-2025-deutlich-13596682.html",
+      "quelleTitel": "Tagesspiegel: Berlin verfehlt Wohnungsbauziel 2025 deutlich",
+      "erlaeuterung": "Vergleichswert zum Ziel von 20.000/Jahr."
+    },
+    {
+      "label": "Baugenehmigungen Berlin 2024 (Tiefststand)",
+      "wert": 9772,
+      "einheit": "Wohnungen",
+      "jahr": 2024,
+      "quelleUrl": "https://www.statistik-berlin-brandenburg.de/presse/2026/50-baugenehmigungen-2025-berlin/",
+      "quelleTitel": "Amt fuer Statistik Berlin-Brandenburg, Pressemitteilung zu Baugenehmigungen 2025",
+      "erlaeuterung": "-38,5% ggue. 2023; achtes Rueckgangsjahr in Folge, erstmals seit 2012 unter 10.000."
+    },
+    {
+      "label": "Baugenehmigungen Berlin 2025",
+      "wert": 13754,
+      "einheit": "Wohnungen",
+      "jahr": 2025,
+      "quelleUrl": "https://www.statistik-berlin-brandenburg.de/presse/2026/50-baugenehmigungen-2025-berlin/",
+      "quelleTitel": "Amt fuer Statistik Berlin-Brandenburg, Pressemitteilung zu Baugenehmigungen 2025",
+      "erlaeuterung": "+40,7% ggue. 2024; erster Anstieg nach acht Rueckgangsjahren, aber weiterhin deutlich unter dem 20.000er-Ziel."
+    },
+    {
+      "label": "Bauueberhang Berlin (genehmigt, nicht fertiggestellt) 2024",
+      "wert": 50408,
+      "einheit": "Wohnungen",
+      "jahr": 2024,
+      "quelleUrl": "https://www.ibb.de/de/ueber-uns/presse/ibb-wohnungsmarktbericht-2025-stagnierende-angebotsmieten-moderate-bestandsmieten-und-ansehnliche-neubaubilanz.html",
+      "quelleTitel": "IBB Wohnungsmarktbericht 2025, Pressemitteilung",
+      "erlaeuterung": "2023 lag der Wert noch bei 58.925; Realisierungsquote laut IBB rund 88,8%."
+    },
+    {
+      "label": "Wohnungsbestand Berlin Ende 2024",
+      "wert": 2058666,
+      "einheit": "Wohnungen",
+      "jahr": 2024,
+      "quelleUrl": "https://www.statistik-berlin-brandenburg.de/f-i-1-j/",
+      "quelleTitel": "Amt fuer Statistik Berlin-Brandenburg, Fortschreibung Wohngebaeude- und Wohnungsbestand",
+      "erlaeuterung": "Gesamtzahl der Wohnungen im Bestand laut amtlicher Fortschreibung."
+    },
+    {
+      "label": "Leerstandsquote Berlin (Zensus 2022)",
+      "wert": 1.97,
+      "einheit": "Prozent",
+      "jahr": 2022,
+      "quelleUrl": "https://www.destatis.de/DE/Presse/Pressemitteilungen/Zensus2022-Pressemitteilungen/PM_zenus2022_46.html",
+      "quelleTitel": "Statistisches Bundesamt: Zensus 2022 - 4,3% aller Wohnungen stehen leer (bundesweit)",
+      "erlaeuterung": "40.681 leerstehende Wohnungen in Berlin zum Zensusstichtag; eine der niedrigsten Quoten unter deutschen Grossstaedten (bundesweiter Durchschnitt 4,3%)."
+    },
+    {
+      "label": "Versorgungsluecke barrierefreier/-armer Wohnraum (Wohnraumbedarfsbericht 2025)",
+      "wert": 57000,
+      "einheit": "Wohnungen",
+      "jahr": 2025,
+      "quelleUrl": "https://www.berlin.de/sen/stadt/presse/pressemeldungen/pressemitteilung.1552348.php",
+      "quelleTitel": "Senatsverwaltung fuer Stadtentwicklung, Bauen und Wohnen: Wohnraumbedarfsbericht 2025 (Pressemitteilung)",
+      "erlaeuterung": "Rechnerische Luecke fuer barrierefreien/-armen Wohnraum, eine Teilzielgruppe des Gesamtberichts."
+    },
+    {
+      "label": "Wohnungslose Haushalte Berlin (Wohnraumbedarfsbericht 2025)",
+      "wert": 34720,
+      "einheit": "Haushalte",
+      "jahr": 2025,
+      "quelleUrl": "https://www.berlin.de/sen/stadt/presse/pressemeldungen/pressemitteilung.1552348.php",
+      "quelleTitel": "Senatsverwaltung fuer Stadtentwicklung, Bauen und Wohnen: Wohnraumbedarfsbericht 2025 (Pressemitteilung)",
+      "erlaeuterung": "Aktuell wohnungslose Haushalte mit und ohne Fluchthintergrund laut Senatsbericht."
+    },
+    {
+      "label": "Geschaetztes Wohnungsdefizit Berlin (Pestel-Institut)",
+      "wert": 56000,
+      "einheit": "Wohnungen",
+      "jahr": 2025,
+      "quelleUrl": "https://www.tagesspiegel.de/berlin/berliner-wirtschaft/berliner-immobilienmarkt-laut-studie-fehlen-56000-wohnungen-14764520.html",
+      "quelleTitel": "Tagesspiegel: Laut Studie fehlen 56.000 Wohnungen",
+      "erlaeuterung": "Unabhaengige Studie des Pestel-Instituts (Auftraggeber: Bundesverband Deutscher Baustoff-Fachhandel), Stand November 2025; nennt zugleich Neubaubedarf von rund 16.400 Wohnungen/Jahr bis 2030."
+    },
+    {
+      "label": "Bevoelkerungsprognose Berlin bis 2040",
+      "wert": 4006000,
+      "einheit": "Einwohner",
+      "jahr": 2040,
+      "quelleUrl": "https://www.berlin.de/sen/sbw/_assets/stadtdaten/stadtwissen/bevoelkerungsprognose-2024-2040/bericht_bevoelkerungsprognose-fuer-berlin-und-die-bezirke-2024-2040.pdf",
+      "quelleTitel": "Senatsverwaltung fuer Stadtentwicklung, Bauen und Wohnen: Bevoelkerungsprognose fuer Berlin und die Bezirke 2024-2040",
+      "erlaeuterung": "Rund 109.000 zusaetzliche Einwohner gegenueber dem Ausgangswert; Prognose zuletzt im November 2025 aktualisiert."
+    },
+    {
+      "label": "Baufertigstellungen Berlin kumuliert 2014-2023",
+      "wert": 149981,
+      "einheit": "Wohnungen",
+      "jahr": 2023,
+      "quelleUrl": "https://www.berlin.de/sen/stadt/presse/pressemeldungen/pressemitteilung.1552348.php",
+      "quelleTitel": "Senatsverwaltung fuer Stadtentwicklung, Bauen und Wohnen: Wohnraumbedarfsbericht 2025 (Pressemitteilung)",
+      "erlaeuterung": "Hoechststand 2019 mit 18.999 Wohnungen; seit 2020 rund 16.000 Wohneinheiten jaehrlich."
+    },
+    {
+      "label": "StEP Wohnen 2030: zusaetzlicher Wohnungsbedarf bis 2030",
+      "wert": 194000,
+      "einheit": "Wohnungen",
+      "jahr": 2030,
+      "quelleUrl": "https://www.tagesspiegel.de/berlin/neuer-stadtentwicklungsplan-an-diesen-orten-will-berlin-bis-2030-199-000-wohnungen-bauen/24078904.html",
+      "quelleTitel": "Tagesspiegel: Neuer Stadtentwicklungsplan - An diesen Orten will Berlin bis 2030 199.000 Wohnungen bauen",
+      "erlaeuterung": "Vom Senat 2019 beschlossener Stadtentwicklungsplan Wohnen 2030; identifiziert Flaechenpotenzial fuer rund 200.000 Wohnungen, davon soll mindestens die Haelfte gemeinwohlorientiert sein."
+    },
+    {
+      "label": "Personal berlinweit für Zweckentfremdungsverbot-Vollzug (Ferienwohnungen)",
+      "wert": 69,
+      "einheit": "besetzte Stellen",
+      "jahr": 2024,
+      "quelleUrl": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-21276.pdf",
+      "quelleTitel": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/21276 (Antwort SenStadt, 28.01.2025)",
+      "erlaeuterung": "Laut Antwort zu Frage 9 waren zum 30.09.2024 berlinweit 69 Personalstellen in den Bezirksämtern für den Vollzug des Zweckentfremdungsverbots bei Ferienwohnungen eingesetzt (Summe über 12 Bezirke, z.B. Charlottenburg-Wilmersdorf 13, Mitte 11, Friedrichshain-Kreuzberg 7)."
+    },
+    {
+      "label": "Personal Tempelhof-Schöneberg für gesamte Zweckentfremdungsstelle",
+      "wert": 11,
+      "einheit": "Mitarbeitende",
+      "jahr": 2026,
+      "quelleUrl": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-24689.pdf",
+      "quelleTitel": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689 (Antwort SenStadt, 22.01.2026)",
+      "erlaeuterung": "Der Bezirk Tempelhof-Schöneberg gibt an, dass 11 Mitarbeitende für alle Formen der Zweckentfremdung (gewerbliche Nutzung, Leerstand, Ferienwohnungen) zuständig sind - keine gesonderten Personalstellen nur für Leerstand."
+    },
+    {
+      "label": "Wegen Leerstand wieder dem Wohnungsmarkt zugeführte Wohnungen, Tempelhof-Schöneberg 2023",
+      "wert": 812,
+      "einheit": "Wohnungen",
+      "jahr": 2023,
+      "quelleUrl": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-24689.pdf",
+      "quelleTitel": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689 (Antwort SenStadt, 22.01.2026)",
+      "erlaeuterung": "Größter Einzelbezirk in der bezirksweisen Aufschlüsselung (Frage 7); sank auf 656 (2024) und 513 (2025, Stand Ende September)."
+    },
+    {
+      "label": "Wegen Leerstand wieder dem Wohnungsmarkt zugeführte Wohnungen, Neukölln 2023-2025",
+      "wert": 219,
+      "einheit": "Wohnungen (Summe 2023-2025)",
+      "jahr": 2025,
+      "quelleUrl": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-24689.pdf",
+      "quelleTitel": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689 (Antwort SenStadt, 22.01.2026)",
+      "erlaeuterung": "Neukölln: 146 (2023), 46 (2024), 27 (2025) - starker Rückgang trotz gleichbleibender Personalnot; laut Bezirk mit vorhandenen personellen Kapazitäten nicht mehr leistbar."
+    },
+    {
+      "label": "Wegen Ferienwohnungsnutzung seit 2016 dem Wohnungsmarkt zugeführte Wohnungen (kumuliert)",
+      "wert": 7751,
+      "einheit": "Wohnungen",
+      "jahr": 2024,
+      "quelleUrl": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-21276.pdf",
+      "quelleTitel": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/21276 (Antwort SenStadt, 28.01.2025)",
+      "erlaeuterung": "Kumulierte Zahl seit 2016 (Stand 30.09.2024), separate Kategorie von Leerstands-Rückführungen. Entspricht rechnerisch rund 970/Jahr im Schnitt über 8 Jahre, mit sinkender Tendenz in den letzten Jahren (Zuwachs 2023->2024 nur 525 Wohnungen)."
+    },
+    {
+      "label": "Zwangsgelder wegen Leerstand, Bezirk Mitte 2025",
+      "wert": 502753.5,
+      "einheit": "Euro (Bußgeldsumme)",
+      "jahr": 2025,
+      "quelleUrl": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-24689.pdf",
+      "quelleTitel": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689 (Antwort SenStadt, 22.01.2026)",
+      "erlaeuterung": "21 Bußgeldbescheide mit insgesamt 502.753,50 Euro in Mitte 2025 (2024: 17 Bescheide, 101.174,50 Euro) - einziger Bezirk mit dezidierten Bußgeldsummen in der Antwort."
+    },
+    {
+      "label": "Berliner Wohnungsbestand Ende 2025",
+      "wert": 2069432,
+      "einheit": "Wohnungen",
+      "jahr": 2025,
+      "quelleUrl": "https://www.statistik-berlin-brandenburg.de/091-2025/",
+      "quelleTitel": "Amt für Statistik Berlin-Brandenburg, Pressemitteilung 091-2025",
+      "erlaeuterung": "Gesamtbestand Ende 2025, plus 10.766 Wohnungen (+0,5%) gegenüber Vorjahr."
+    },
+    {
+      "label": "Fertiggestellte Wohnungen Berlin 2024 (Neubau + Bestandsmaßnahmen)",
+      "wert": 15362,
+      "einheit": "Wohnungen/Jahr",
+      "jahr": 2024,
+      "quelleUrl": "https://www.statistik-berlin-brandenburg.de/070-2025/",
+      "quelleTitel": "Amt für Statistik Berlin-Brandenburg, Pressemitteilung 070-2025/071-2025",
+      "erlaeuterung": "14.632 Wohnungen in Neubauten plus 730 durch Baumaßnahmen an bestehenden Gebäuden; 3,8% weniger als 2023 (15.965)."
+    },
+    {
+      "label": "Zensus-Leerstand Berlin gesamt (Stichtag 15.5.2022)",
+      "wert": 40681,
+      "einheit": "Wohnungen",
+      "jahr": 2022,
+      "quelleUrl": "https://www.statistik-berlin-brandenburg.de/095-2024/",
+      "quelleTitel": "Amt für Statistik Berlin-Brandenburg, Zensus 2022 Ergebnisse",
+      "erlaeuterung": "Entspricht 1,97% des Berliner Wohnungsbestands (marktüblicher Leerstand inkl. Sanierungs-/Fluktuationsleerstand); davon 11.764 Wohnungen seit einem Jahr oder länger leerstehend. Deutlich unter Bundesdurchschnitt von 4,3%."
+    },
+    {
+      "label": "Eingeleitete Amtsverfahren wegen Ferienwohnungsnutzung, kumuliert seit Gesetz",
+      "wert": 13183,
+      "einheit": "Verfahren",
+      "jahr": 2024,
+      "quelleUrl": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-21276.pdf",
+      "quelleTitel": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/21276 (Antwort SenStadt, 28.01.2025)",
+      "erlaeuterung": "Stand 30.09.2024, seit Inkrafttreten des ZwVbG; zeigt hohen Verwaltungsaufwand für die Ferienwohnungs-Kontrolle relativ zur Zahl der tatsächlich zurückgeführten Wohnungen (7.751)."
+    },
+    {
+      "label": "Zensus-Leerstand Berlin gesamt (permanent leerstehende Wohnungen) 2022",
+      "wert": 40681,
+      "einheit": "Wohnungen",
+      "jahr": 2022,
+      "quelleUrl": "https://www.zensus2022.de/DE/Aktuelles/PM_Zensus_2022_Ergebnisveroeffentlichung_Wohnungen_Leerstand.html",
+      "quelleTitel": "Statistisches Bundesamt / Zensus 2022",
+      "erlaeuterung": "Entspricht einer Leerstandsquote von 1,97% des Berliner Wohnungsbestands laut Zensus 2022 (Stichtag 15.5.2022); Basis fuer die Einordnung des tatsaechlichen strukturellen Leerstands in Berlin."
+    },
+    {
+      "label": "Zensus-Leerstandsquote Deutschland gesamt 2022",
+      "wert": 4.3,
+      "einheit": "Prozent",
+      "jahr": 2022,
+      "quelleUrl": "https://www.destatis.de/DE/Presse/Pressemitteilungen/Zensus2022-Pressemitteilungen/PM_zenus2022_46.html",
+      "quelleTitel": "Statistisches Bundesamt, Zensus 2022",
+      "erlaeuterung": "Rund 1,9 Mio. leerstehende Wohnungen deutschlandweit; zeigt im Vergleich zur Berliner Quote (1,97%) die deutliche regionale Konzentration des Leerstands ausserhalb der angespannten Grossstadtmaerkte."
+    },
+    {
+      "label": "Marktaktiver Leerstand Deutschland (CBRE-empirica-Leerstandsindex), Ende 2024",
+      "wert": 522000,
+      "einheit": "Wohnungen",
+      "jahr": 2024,
+      "quelleUrl": "https://www.empirica-regio.de/news/251216_cbre_empirica_leerstandsindex_2025/",
+      "quelleTitel": "empirica regio / CBRE-empirica-Leerstandsindex 2025",
+      "erlaeuterung": "Entspricht bundesweit 2,2%; der groesste Rueckgang seit Beginn der 24-jaehrigen Indexreihe. Marktaktiver Leerstand = kurzfristig vermietbare bzw. mittelfristig aktivierbare Wohnungen in Mehrfamilienhaeusern."
+    },
+    {
+      "label": "Marktaktive Leerstandsquote in deutschen Grossstaedten (CBRE-empirica) 2024",
+      "wert": 1.2,
+      "einheit": "Prozent",
+      "jahr": 2024,
+      "quelleUrl": "https://www.haufe.de/immobilien/entwicklung-vermarktung/marktanalysen/cbre-empirica-leerstandsindex_84324_612148.html",
+      "quelleTitel": "Haufe / CBRE-empirica-Leerstandsindex",
+      "erlaeuterung": "Grossstaedte: 1,2% (ruecklaeufig von 1,3%); Wachstumsregionen insgesamt 1,4% -- Werte, die laut empirica 'weit entfernt von einem ausgeglichenen Wohnungsmarkt' liegen und die extreme Verknappung in den Ballungsraeumen belegen, wo kaum aktivierbarer Leerstand existiert."
+    },
+    {
+      "label": "Marktaktive Leerstandsquote in Schrumpfungsregionen/Ostdeutschland (ohne Berlin) 2024",
+      "wert": 6.9,
+      "einheit": "Prozent",
+      "jahr": 2024,
+      "quelleUrl": "https://www.haufe.de/immobilien/entwicklung-vermarktung/marktanalysen/cbre-empirica-leerstandsindex_84324_612148.html",
+      "quelleTitel": "Haufe / CBRE-empirica-Leerstandsindex",
+      "erlaeuterung": "Ostdeutschland ohne Berlin: 5,4%; Schrumpfungsregionen insgesamt 6,9% gegenueber 1,4% in Wachstumsregionen -- zeigt die raeumliche Entkopplung von Leerstand (laendlich/schrumpfend) und Wohnungsknappheit (staedtisch/wachsend)."
+    },
+    {
+      "label": "Fertiggestellte Wohnungen Deutschland 2024",
+      "wert": 251900,
+      "einheit": "Wohnungen/Jahr",
+      "jahr": 2024,
+      "quelleUrl": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2025/05/PD25_183_31121.html",
+      "quelleTitel": "Statistisches Bundesamt, Pressemitteilung Nr. 183/2025",
+      "erlaeuterung": "14,4% weniger als im Vorjahr und weit entfernt vom politischen Zielwert von 400.000 Wohnungen/Jahr; zitiert im ifo Schnelldienst 10/2025 als zentraler Beleg fuer das strukturelle Angebotsdefizit, das den eigentlichen Engpass darstellt."
+    },
+    {
+      "label": "Politisches Neubauziel der Bundesregierung (verfehlt)",
+      "wert": 400000,
+      "einheit": "Wohnungen/Jahr",
+      "jahr": 2024,
+      "quelleUrl": "https://www.ifo.de/publikationen/2025/aufsatz-zeitschrift/mieten-wachstumshemmnis-und-sozialer-sprengstoff",
+      "quelleTitel": "ifo Schnelldienst 10/2025",
+      "erlaeuterung": "Ziel der vorherigen Bundesregierung; wird seit Jahren verfehlt (2024 nur rd. 250.000 Fertigstellungen), was ifo-Forscher als Kernursache der Wohnungsknappheit in Grossstaedten benennen, waehrend Leerstandsaktivierung nur einen kleinen Zusatzbeitrag leisten kann."
+    },
+    {
+      "label": "GdW-Mitgliederbestand (Anteil am deutschen Mietwohnungsmarkt)",
+      "wert": 30,
+      "einheit": "Prozent",
+      "jahr": 2019,
+      "quelleUrl": "https://www.gdw.de/pressecenter/pressemeldungen/gdw-zur-enteignungsdiskussion-wir-brauchen-eine-wirksame-wohnraumoffensive-statt-schaedlicher-scheinloesungen/",
+      "quelleTitel": "GdW Bundesverband deutscher Wohnungs- und Immobilienunternehmen",
+      "erlaeuterung": "Rund 3.000 Wohnungsunternehmen mit ca. 6 Mio. Wohnungen; Kontext fuer die GdW-Position, dass Enteignung/Leerstandsdebatte keinen Beitrag zur Wohnungsknappheit leistet und stattdessen Neubauinvestitionen entscheidend seien."
+    },
+    {
+      "label": "Leerstandsquote als 'ausgeglichener' Referenzwert (Fluktuationsreserve)",
+      "wert": 3,
+      "einheit": "Prozent",
+      "jahr": null,
+      "quelleUrl": "https://de.wikipedia.org/wiki/Leerstand",
+      "quelleTitel": "Marktueblicher Referenzwert Fluktuationsreserve",
+      "erlaeuterung": "In der Wohnungswirtschaft gilt eine Leerstandsreserve von ca. 2-3% als notwendig fuer einen funktionierenden, flexiblen Wohnungsmarkt; die tatsaechlichen Werte in deutschen Grossstaedten (1,1-1,4%) liegen deutlich darunter, was auf einen strukturellen Angebotsmangel statt auf ungenutztes Leerstandspotenzial hindeutet."
+    }
+  ],
+  "befunde": [
+    {
+      "these": "Der Zensus-Leerstand in Berlin liegt mit 2,0% bereits unterhalb der gängigen Fluktuationsreserve, ist also statistisch eher ein Zeichen von Wohnungsknappheit als von Überangebot.",
+      "beleg": "Berlin hatte laut Zensus 2022 40.681 leerstehende Wohnungen, entsprechend einer Leerstandsquote von 1,97%. Eine Quote von ca. 2-3% gilt als notwendige Fluktuationsreserve fuer einen funktionierenden Wohnungsmarkt, die Umzuege und normale Marktbewegung ermoeglicht. Berlin liegt damit am unteren Rand oder sogar unterhalb dieser Reserve, was fuer einen angespannten statt eines entspannten Marktes spricht.",
+      "quelleUrl": "https://www.destatis.de/DE/Presse/Pressemitteilungen/Zensus2022-Pressemitteilungen/PM_zenus2022_46.html"
+    },
+    {
+      "these": "Ein Grossteil des Berliner Zensus-Leerstands ist kurzfristige Fluktuation, nicht dauerhafter Leerstand.",
+      "beleg": "In Berlin standen 41% der leerstehenden Wohnungen weniger als 3 Monate leer (bundesweit deutlich weniger), waehrend 29% laenger als 12 Monate leer standen – ein deutlich guenstigerer Wert als im Bundesdurchschnitt (bundesweit ueber 50% seit mindestens 12 Monaten leer). Das deutet darauf hin, dass ein erheblicher Teil des gemessenen Leerstands normale Mieterfluktuation (Umzug, Renovierung, Vermietungsvorbereitung) abbildet.",
+      "quelleUrl": "https://www.destatis.de/DE/Presse/Pressemitteilungen/Zensus2022-Pressemitteilungen/PM_zenus2022_46.html"
+    },
+    {
+      "these": "Statistikaemter und Verbaende betonen explizit, dass der Zensus-Leerstand nicht mit spekulativem Leerstand gleichzusetzen ist.",
+      "beleg": "Auf Basis der Zensus-2022-Daten des Hessischen Statistischen Landesamts erklaerte die Vereinigung der hessischen Unternehmerverbaende (VhU): 'Spekulativer Leerstand ist die krasse Ausnahme am Wohnungsmarkt.' Nur rund 25.000 von 122.000 leerstehenden Wohnungen in Hessen (0,8% des Gesamtbestands) fielen unter 'sonstige Gruende', worunter potenziell auch spekulative Faelle fallen koennten – die ueberwiegende Mehrheit hat nachvollziehbare Sachgruende wie Baumassnahmen, Verkauf, Erbschaft oder Finanzierung.",
+      "quelleUrl": "https://www.verbaende.com/news/pressemitteilung/keine-anzeichen-fuer-spekulativen-leerstand-in-signifikantem-umfang-161511/"
+    },
+    {
+      "these": "Auch unabhaengige Marktanalysen (CBRE/empirica) zeigen, dass nur ein Teil des Gesamtleerstands ueberhaupt fuer den Markt verfuegbar ('marktaktiv') ist – der Rest ist strukturell blockiert (z.B. Ruinen, unbrauchbare Objekte).",
+      "beleg": "Laut CBRE-empirica-Leerstandsindex waren Ende 2024 bundesweit nur rund 40% des Gesamtleerstands (671.000 von 963.000 Wohnungen in Mehrfamilienhaeusern) 'marktaktiv', also kurzfristig bis mittelfristig vermietbar; die uebrigen 60% gelten als 'sonstiger Leerstand'. Das relativiert die Vorstellung, dass Zensus-Leerstandszahlen automatisch sofort nutzbaren Wohnraum bedeuten.",
+      "quelleUrl": "https://www.empirica-regio.de/news/251216_cbre_empirica_leerstandsindex_2025/"
+    },
+    {
+      "these": "Fachliteratur unterscheidet vier Leerstandsarten – nur eine davon ist spekulativ – und ordnet die Fluktuationsreserve explizit als notwendigen Bestandteil eines gesunden Marktes ein.",
+      "beleg": "Nach BBSR-Systematik (Wohnungs- und Immobilienmaerkte 2016) wird zwischen marktbedingtem, fluktuationsbedingtem, baubedingtem und spekulativem Leerstand unterschieden. Fluktuationsbedingter Leerstand beruht auf normalen Mieterwechseln unabhaengig von der Marktlage; eine akzeptable Fluktuationsreserve auf einem ausgeglichenen Wohnungsmarkt wird bei ca. 2-3% angesetzt. Spekulativer Leerstand ist nur eine von vier Kategorien und macht laut Praxisdaten (siehe Hessen-Beispiel) einen kleinen Bruchteil aus.",
+      "quelleUrl": "https://wohnungswirtschaft.online/leerstand/"
+    },
+    {
+      "these": "Der marktaktive Leerstand in Berlin ist einer der niedrigsten unter allen deutschen Großstädten und liegt weit unter dem Niveau eines 'gesunden' Marktes.",
+      "beleg": "Laut CBRE/Berlin-Hyp Wohnmarktreport 2026 lag der marktaktive Leerstand in Mehrfamilienhäusern in Berlin 2024 (Erhebung 2025) bei 0,3 Prozent, unverändert zum Vorjahr, und ist seit 2018 um insgesamt 0,4 Prozentpunkte gesunken. Ein ausgeglichener Wohnungsmarkt gilt bei einer Leerstandsquote von zwei bis drei Prozent als gegeben – Berlin liegt damit weit darunter, auf Augenhöhe mit Hamburg und Stuttgart.",
+      "quelleUrl": "https://www.cbre.de/press-releases/berlin-hyp-und-cbre-wohnmarktreport-berlin-2026"
+    },
+    {
+      "these": "Selbst der etwas grosszügiger gefasste marktaktive Leerstand (inkl. mittelfristig aktivierbarer Bestand) bewegt sich laut CBRE-empirica-Leerstandsindex bundesweit auf niedrigem Niveau und sinkt weiter, mit Ost-West-Gefälle, das Berlin nicht mit den neuen Bundesländern teilt.",
+      "beleg": "Der CBRE-empirica-Leerstandsindex 2025 weist fuer Deutschland zum Jahresende 2024 einen marktaktiven Leerstand von 2,2 Prozent bzw. rund 522.000 Wohnungen in Mehrfamilienhäusern aus (Rückgang um rund 45.000 Einheiten ggü. 2023, zweitgrößter Rückgang seit 20 Jahren). Dabei betrug der marktaktive Leerstand in Mehrfamilienhäusern in Ostdeutschland ohne Berlin 5,4 Prozent, im Westen nur 1,7 Prozent – Berlin wird methodisch separat und deutlich niedriger ausgewiesen als der Ost-Durchschnitt.",
+      "quelleUrl": "https://www.empirica-regio.de/news/251216_cbre_empirica_leerstandsindex_2025/"
+    },
+    {
+      "these": "Fachleute (empirica) stellen explizit klar: Die aktuelle Berliner Wohnungsnot wird nicht durch spekulativen Leerstand verursacht.",
+      "beleg": "Der Tagesspiegel zitiert den empirica-Experten Reiner Braun mit Bezug auf den CBRE/Berlin-Hyp-Wohnmarktreport: Der ausgewiesene marktaktive Leerstand von 1,1 Prozent (rund 18.000 Wohnungen) betreffe 'marktaktiven Leerstand von Mehrfamilienhäusern, also keine Ruinen'; kaum noch Schrotthäuser seien in Berlin übrig. Wörtliches Fazit: 'Spekulativer Leerstand ist nicht die Ursache der aktuellen Wohnungsnot.' Der Artikel widerlegt zugleich die seit Jahren kursierende Zahl von '100.000 leerstehenden Wohnungen', die frühere Senatsvertreter (u.a. unter Bausenatorin Junge-Reyer) zur Begründung gegen Neubau anführten; eine IBB-Analyse von 2011 fand zwar 130.000 leere Wohnungen, davon war aber der Großteil unvermietbar und nur 1,7 Prozent 'marktgängiger' Leerstand.",
+      "quelleUrl": "https://www.tagesspiegel.de/berlin/wohnungsnot-leerstand-in-berlin-alles-spekulation/22590984.html"
+    },
+    {
+      "these": "Der Berliner Senat selbst bezifferte den spekulativen/dauerhaften Leerstand historisch nur auf 0,8 bis 2 Prozent des Bestands – ein Bruchteil des jährlichen Neubaubedarfs.",
+      "beleg": "Laut taz-Recherche gab die Senatsverwaltung den Leerstand mit '0,8 bis 2 Prozent' an, was rechnerisch rund 15.000 bis 40.000 Wohnungen entspricht (bei damaligem Bestand); der Zensus 2011 hatte für Berlin 66.000 leerstehende Wohnungen (3,5 Prozent) ermittelt, eine grobe Mikrozensus-Schätzung 2018 kam auf bis zu 150.000 (6,8 Prozent) unbewohnte Wohnungen – die Bandbreite der Schätzungen ist also groß, während die belastbarste, marktbezogene Kennziffer (CBRE/empirica) durchgehend unter 2 Prozent liegt.",
+      "quelleUrl": "https://taz.de/Spekulativer-Leerstand-in-Berlin/!5749397/"
+    },
+    {
+      "these": "Der Zensus 2022 zaehlt zwar rund 40.500 dauerhaft leerstehende Wohnungen in Berlin, aber ein Grossteil davon ist kurzfristig reaktivierbar und keine dauerhafte Marktentnahme im Sinne von 'Geisterhäusern'.",
+      "beleg": "Nach dem Zensus 2022 (Stichtag 15. Mai 2022) gab es in Berlin rund 40.500 dauerhaft leerstehende Wohnungen, rechnerisch Wohnraum für knapp 77.000 Menschen. Zugleich waren laut Zensus-Auswertung 61 Prozent der leerstehenden Berliner Wohnungen innerhalb der nächsten drei Monaten wieder beziehbar und nur rund 29 Prozent standen 12 Monate oder länger leer – deutlich unter dem Anteil in anderen Bundesländern, was auf einen hohen Anteil friktioneller (umzugs-/sanierungsbedingter) statt spekulativer Leerstände hindeutet.",
+      "quelleUrl": "https://www.destatis.de/DE/Presse/Pressemitteilungen/Zensus2022-Pressemitteilungen/PM_zenus2022_46.html"
+    },
+    {
+      "these": "Der IBB Wohnungsmarktbericht 2025 belegt, dass der eigentliche Engpass beim Neubau liegt, nicht bei zurückgehaltenem Bestand: Baugenehmigungen sind 2024 auf den niedrigsten Stand seit 2012 gefallen.",
+      "beleg": "Laut IBB Wohnungsmarktbericht 2025 wurden in Berlin 2024 nur noch 9.772 Wohnungen genehmigt (-38,5 % ggü. 2023) – erstmals seit 2012 unter 10.000 Einheiten, bei einem Bestand von 2.058.666 Wohnungen und einem bis 2040 auf StEP-Wohnen-Basis berechneten Neubaubedarf von 222.000 Wohnungen. Der Bericht findet zudem beim Bauüberhang (50.408 genehmigte, noch nicht fertiggestellte Wohnungen) 'keine Hinweise auf langjährig verzögerte oder durch Spekulation betroffene Bauvorhaben' – die Realisierungsquote liegt bei 88,8 Prozent.",
+      "quelleUrl": "https://www.ibb.de/media/dokumente/publikationen/berliner-wohnungsmarkt/wohnungsmarktbericht/2025/ibb-wmb-2025-zusammenfassung_de.pdf"
+    },
+    {
+      "these": "Berlin verfehlt sein eigenes Neubauziel von 20.000 Wohnungen/Jahr seit Jahren deutlich – die tatsächlichen Fertigstellungen liegen bei etwa drei Vierteln bis vier Fuenfteln des Ziels und sinken zuletzt.",
+      "beleg": "2022 wurden rund 17.300 Wohnungen fertiggestellt, 2023 rund 16.000, 2024 15.362 (−3,8% ggü. Vorjahr laut Amt fuer Statistik Berlin-Brandenburg). Fuer 2025 rechnete Bausenator Gaebler mit rund 15.000 Einheiten. Das Koalitionsziel von bis zu 20.000 Wohnungen/Jahr (inkl. bis zu 5.000 gefoerderte) wurde damit in keinem der letzten Jahre erreicht.",
+      "quelleUrl": "https://www.statistik-berlin-brandenburg.de/070-2025/"
+    },
+    {
+      "these": "Baugenehmigungen sind bis 2024 auf ein historisches Tief eingebrochen und erst 2025 wieder gestiegen – der Genehmigungs-Ueberhang zeigt aber, dass viele genehmigte Projekte gar nicht gebaut werden.",
+      "these_note": "",
+      "beleg": "2024 wurden nur 9.772 Wohnungen genehmigt (−38,5% ggü. 2023, achtes Rueckgangsjahr in Folge, erstmals seit 2012 unter 10.000). 2025 stieg die Zahl auf 13.754 Genehmigungen (+40,7%). Gleichzeitig lag der 'Bauueberhang' (genehmigt, aber noch nicht fertiggestellt) 2024 bei 50.408 Wohnungen.",
+      "quelleUrl": "https://www.statistik-berlin-brandenburg.de/presse/2026/50-baugenehmigungen-2025-berlin/"
+    },
+    {
+      "these": "Der offizielle Wohnraumbedarfsbericht des Senats (2025) beziffert Versorgungsluecken fuer spezifische, besonders vulnerable Zielgruppen in fuenfstelliger Groessenordnung – deutlich groesser als die Zahl leerstehender 'Schrott-Immobilien'.",
+      "beleg": "Der Bericht der Senatsverwaltung fuer Stadtentwicklung, Bauen und Wohnen (2025) nennt u.a. eine rechnerische Versorgungsluecke von rund 57.000 Wohnungen fuer barrierefreien/barrierearmen Wohnraum sowie rund 34.720 aktuell wohnungslose Haushalte (mit und ohne Fluchthintergrund). Nur 25% (23.500 von rund 94.000 prognostizierten Angeboten) der Neuvermietungsangebote gelten als angemessen fuer Bedarfsgemeinschaften; fuer Haushalte mit 60% des Medianeinkommens sind nur 4,8% der Angebote erschwinglich.",
+      "quelleUrl": "https://www.berlin.de/sen/stadt/presse/pressemeldungen/pressemitteilung.1552348.php"
+    },
+    {
+      "these": "Die Leerstandsquote in Berlin ist laut Zensus 2022 eine der niedrigsten unter deutschen Grossstaedten – das unterstuetzt die These, dass spekulativer Leerstand fuer die gesamtstaedtische Wohnungsknappheit nur eine kleine Rolle spielt.",
+      "beleg": "Laut Zensus 2022 (Statistisches Bundesamt) standen in Berlin 40.681 Wohnungen leer, das entspricht einer Leerstandsquote von 1,97% (rund 2%) – einer der niedrigsten Werte bundesweit, vergleichbar mit Muenster, Kiel und Rosenheim. Rund 29% der leerstehenden Wohnungen in Berlin standen 12 Monate oder laenger leer.",
+      "quelleUrl": "https://www.destatis.de/DE/Presse/Pressemitteilungen/Zensus2022-Pressemitteilungen/PM_zenus2022_46.html"
+    },
+    {
+      "these": "Unabhaengige Studien (Pestel-Institut) kommen fuer 2025 auf ein staedtisches Gesamtdefizit von rund 56.000 Wohnungen und einen jaehrlichen Neubaubedarf von rund 16.400 Einheiten bis 2030 – deutlich unter dem 100.000er-Niveau frueherer Schaetzungen, aber weiterhin ueber der tatsaechlichen Bautaetigkeit.",
+      "beleg": "Das Pestel-Institut (im Auftrag des Bundesverbandes Deutscher Baustoff-Fachhandel) bezifferte im November 2025 das Berliner Wohnungsdefizit auf rund 56.000 Einheiten und den jaehrlichen Neubaubedarf bis 2030 auf rund 16.400 Wohnungen; im ersten Halbjahr 2025 wurden aber nur 6.560 Baugenehmigungen erteilt.",
+      "quelleUrl": "https://www.tagesspiegel.de/berlin/berliner-wirtschaft/berliner-immobilienmarkt-laut-studie-fehlen-56000-wohnungen-14764520.html"
+    },
+    {
+      "these": "Die tatsächliche jährliche Rückführung wegen (spekulativem) Leerstand liegt bezirksweise nur im niedrigen zwei- bis dreistelligen Bereich und ist seit 2023 stark rückläufig.",
+      "beleg": "Laut Antwort auf Schriftliche Anfrage 19/24689 (Frage 7) sanken die wegen Leerstand zurückgeführten Wohnungen z.B. in Tempelhof-Schöneberg von 812 (2023) auf 656 (2024) auf 513 (2025, teils Prognose); in Neukölln von 146 auf 46 auf 27; in Friedrichshain-Kreuzberg von 86 auf 60 auf 21. Mehrere Bezirke (Marzahn-Hellersdorf, Steglitz-Zehlendorf) führen gar keine gesonderte Leerstandsstatistik oder melden 'entfällt'.",
+      "quelleUrl": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-24689.pdf"
+    },
+    {
+      "these": "Der Verwaltungsaufwand für die Zweckentfremdungskontrolle ist in fast allen Bezirken als personell unterausgestattet dokumentiert, mit einem geschätzten Mehrbedarf von wenigen (2-3) zusätzlichen Stellen pro Bezirk.",
+      "beleg": "Lichtenberg: aktuell 2 Mitarbeitende, benötigt mindestens 3. Neukölln: Mehrbedarf von 2-3 Stellen geschätzt. Reinickendorf: Personalaufwuchs von 2 Vollzeitäquivalenten für notwendig erklärt. Friedrichshain-Kreuzberg: 'Eine Verdopplung des Personals würde eine deutlich effizientere Verfolgung von Leerstand ermöglichen.' Charlottenburg-Wilmersdorf: 'nicht ausreichend mit Personal ausgestattet'.",
+      "quelleUrl": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-24689.pdf"
+    },
+    {
+      "these": "Selbst bei voller Wirkung ist der Ertrag des Zweckentfremdungsverbots verschwindend klein im Verhältnis zum jährlichen Neubauvolumen: die kumulierten Leerstands-Rückführungen der meldenden Bezirke für 2023 (rund 1.700 WE) entsprechen gut einem Zehntel der jährlichen Neubaufertigstellungen.",
+      "beleg": "Summe der von den Bezirken in Antwort zu Frage 7 gemeldeten Leerstands-Rückführungen 2023 (Tempelhof-Schöneberg 812 + Charlottenburg-Wilmersdorf 356 + Spandau 199 + Neukölln 146 + Friedrichshain-Kreuzberg 86 + Mitte 82 + Lichtenberg 12 = 1.693, ohne Pankow/Marzahn-Hellersdorf/Steglitz-Zehlendorf/Reinickendorf, die keine belastbaren Zahlen liefern konnten) gegenüber 15.965 Wohnungsfertigstellungen Berlin 2023 laut Amt für Statistik Berlin-Brandenburg.",
+      "quelleUrl": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-24689.pdf"
+    },
+    {
+      "these": "Der Zensus-Leerstand in Berlin liegt mit 1,97% deutlich unter dem Bundesdurchschnitt (4,3%) und besteht laut Bezirksangaben überwiegend aus normalem Fluktuations-/Sanierungsleerstand, nicht aus spekulativem Leerstand.",
+      "beleg": "Zensus 2022: 40.681 leerstehende Wohnungen (1,97% des Bestands von rund 2,03 Mio.), davon 11.764 seit einem Jahr oder länger leer. In der Schriftlichen Anfrage 19/24689 (Frage 9) nennen praktisch alle Bezirke als Hauptgrund für Leerstand Instandsetzungs-, Sanierungs- oder Modernisierungsarbeiten; spekulativer Leerstand wird nur 'in einzelnen Fällen' vermutet (Pankow) bzw. ist nicht separat statistisch erfassbar.",
+      "quelleUrl": "https://www.statistik-berlin-brandenburg.de/095-2024/"
+    },
+    {
+      "these": "Die Kontrolle von Ferienwohnungen bindet mit 13.183 kumulierten Amtsverfahren und 69 Personalstellen erheblich Verwaltungsressourcen, erbrachte aber über acht Jahre nur rund 7.751 zurückgeführte Wohnungen, mit deutlich abnehmender Zuwachsrate in den letzten Jahren.",
+      "beleg": "Laut Schriftlicher Anfrage 19/21276: 13.183 eingeleitete Amtsverfahren wegen Ferienwohnungen (Stand 30.09.2024) gegenüber kumuliert 7.751 tatsächlich zurückgeführten Ferienwohnungen; der Zuwachs sank von teils über 1.000/Jahr in früheren Jahren auf nur noch 525 Wohnungen zwischen 31.12.2023 und 30.09.2024 (9 Monate).",
+      "quelleUrl": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-21276.pdf"
+    },
+    {
+      "these": "Der Sachverständigenrat und mehrere Wohnungsmarktforscher (ifo/IW, DIW) sehen den Neubaumangel, nicht die Aktivierung von Leerstand, als zentralen Hebel gegen die Wohnungsknappheit in Grossstaedten.",
+      "beleg": "Der ifo-Beitrag 'Mieten – Wachstumshemmnis und sozialer Sprengstoff in Grossstaedten?' (Falck/Krause/Zamorski, ifo Schnelldienst 10/2025) kommt zum Schluss: 'Die Engpaesse am Wohnungsmarkt resultieren auch daraus, dass zu wenig gebaut wird.' 2024 wurden nur rund 250.000 Wohnungen fertiggestellt statt der Zielmarke von 400.000. Fazit des Beitrags: 'Angesichts der anhaltend hohen Nachfrage nach staedtischem Wohnraum waere es fuer die Politik entscheidend, den Fokus staerker auf eine Ausweitung des Angebots zu legen.'",
+      "quelleUrl": "https://www.ifo.de/publikationen/2025/aufsatz-zeitschrift/mieten-wachstumshemmnis-und-sozialer-sprengstoff"
+    },
+    {
+      "these": "IAB-Oekonom Andreas Mense (DIW-nahes Forschungsumfeld) argumentiert explizit, dass Neubau – nicht Objekt-/Leerstandsfoerderung – die entscheidende Stellschraube ist, weil Neubau auf breiter Front die Neuvertragsmieten senkt, selbst wenn im Luxussegment gebaut wird.",
+      "beleg": "Im Beitrag 'Steigende Wohnkosten belasten das System der sozialen Sicherung' (ifo Schnelldienst 10/2025) schreibt Mense: 'Mindestens genauso wichtig ist jedoch, in den Ballungsraeumen fuer ein hoeheres Angebot an Wohnraum zu sorgen... Denn die Neuvertragsmieten am unteren Ende des Marktes sinken in jedem Fall, wenn neu gebaut wird – und zwar sogar dann, wenn es sich bei den neu gebauten Einheiten um Einfamilienhaeuser oder hochwertige Eigentumswohnungen handelt (Mense 2025). Dadurch wuerden nicht nur die Mieterinnen und Mieter entlastet. Es wuerden auch staatliche Mittel frei werden, weil die Wohnraumfoerderung dann weniger kostet.' Zudem attestiert er der Objektfoerderung 'lange Planungshorizonte' als Nachteil gegenueber schneller wirksamer Angebotsausweitung.",
+      "quelleUrl": "https://www.ifo.de/publikationen/2025/aufsatz-zeitschrift/steigende-wohnkosten-belasten-das-system-der-sozialen-sicherung"
+    },
+    {
+      "these": "GdW-Praesident Axel Gedaschko (Spitzenverband der Wohnungswirtschaft) weist die Enteignungs-/Leerstandsdebatte explizit als wirkungslos gegen die Wohnungsknappheit zurueck und stellt Neubauinvestition als einzig wirksamen Hebel dagegen.",
+      "beleg": "In der GdW-Pressemeldung zur Enteignungsdiskussion (9. April 2019) sagt Gedaschko: 'Durch eine Enteignung entsteht kein einziger Quadratmeter neuer Wohnraum' und 'jeder Euro in Enteignungen [ist] totes Kapital', waehrend 'jeder Euro in Neubau reale Werte und Wohnraum' schaffe. Der GdW vertritt rund 3.000 Wohnungsunternehmen mit ca. 6 Millionen Wohnungen (rund 30% aller deutschen Mietwohnungen).",
+      "quelleUrl": "https://www.gdw.de/pressecenter/pressemeldungen/gdw-zur-enteignungsdiskussion-wir-brauchen-eine-wirksame-wohnraumoffensive-statt-schaedlicher-scheinloesungen/"
+    },
+    {
+      "these": "empirica/CBRE zeigen mit dem bundesweiten Leerstandsindex, dass der marktaktive, tatsaechlich fuer eine Vermietung verfuegbare Leerstand in Wachstumsregionen (wo die Wohnungsknappheit besteht) verschwindend klein ist und strukturell unter dem als 'ausgeglichen' geltenden Niveau liegt – der ueberwiegende Leerstand konzentriert sich stattdessen auf schrumpfende, laendliche Regionen, wo kein Nachfrageueberhang besteht.",
+      "beleg": "Laut CBRE-empirica-Leerstandsindex 2025 lag der marktaktive Leerstand Ende 2024 bei 522.000 Wohnungen bzw. 2,2% bundesweit, in Grossstaedten aber nur bei 1,2% (Wachstumsregionen 1,4%) – gegenueber 6,9% in Schrumpfungsregionen und 5,4% in Ostdeutschland ohne Berlin. Werte unter 1,4% werden von empirica als 'weit entfernt von einem ausgeglichenen Wohnungsmarkt' eingestuft, was gerade in den Ballungsraeumen mit der groessten Wohnungsknappheit eine extreme Verknappung anzeigt, nicht ausreichend nutzbaren Leerstand.",
+      "quelleUrl": "https://www.empirica-regio.de/news/251216_cbre_empirica_leerstandsindex_2025/"
+    },
+    {
+      "these": "IW Koeln (Voigtlaender/Henger) zeigt, dass Leerstand und Wohnungsmangel in Deutschland strukturell entkoppelt sind: Leerstand entsteht ueberwiegend in schrumpfenden laendlichen Regionen, waehrend der Mangel in den Grossstaedten herrscht – eine Aktivierung des laendlichen Leerstands kann das staedtische Defizit daher kaum lindern.",
+      "beleg": "Laut IW-Studie 'Wohnungsmangel in den Staedten, Leerstand auf dem Land' reicht das Neubauvolumen (rd. 306.000 Wohnungen) nicht dorthin, wo Bedarf besteht: 'Auf dem Land wird der Leerstand von morgen gebaut', so IW-Immobilienoekonom Michael Voigtlaender. In Koeln etwa konnte der Neubau den Bedarf zuletzt nur zu 40% decken, waehrend in laendlichen Schrumpfungsregionen Leerstandsquoten von teils ueber 10% bestehen.",
+      "quelleUrl": "https://www.iwkoeln.de/studien/iw-kurzberichte/beitrag/philipp-deschermeier-ralph-henger-bjoern-seipelt-michael-voigtlaender-wohnungsmangel-in-den-staedten-leerstand-auf-dem-land-342975.html"
+    }
+  ]
+}

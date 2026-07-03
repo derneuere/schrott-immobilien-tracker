@@ -13,18 +13,19 @@ import {
   statWert,
   totalUnits,
 } from '../lib/design-data'
-import { AMBER, ANTHRA, DEEP, ORANGE, PAPER, RUST, display, statusChip } from '../lib/campaign'
+import { AMBER, ANTHRA, DEEP, ORANGE, PAPER, RUST, SAND, display, statusChip } from '../lib/campaign'
+import { EINORDNUNG, EINORDNUNG_ZITATE } from '../lib/einordnung'
 import BerlinSvgMap from '../components/BerlinSvgMap'
 import SitLogo from '../components/SitLogo'
 
 export const Route = createFileRoute('/')({
   head: () => ({
     meta: [
-      { title: 'Schrott-Immobilien-Tracker Berlin — Wo Häuser verrotten, fehlt Wohnraum.' },
+      { title: 'Schrott-Immobilien-Tracker Berlin — Echte Ärgernisse. Kein Ersatz für Neubau.' },
       {
         name: 'description',
         content:
-          'Geister-Häuser, Ruinen und Spekulationsleerstand in Berlin: dokumentierte Schrott-Immobilien mit Quellen, Karte und amtlichen Leerstandszahlen.',
+          'Geisterhäuser und Schrott-Immobilien in Berlin, dokumentiert mit Quellen und Karte — plus Einordnung: Verfall ist ein echtes Ärgernis im Kiez, die Wohnungsnot löst aber nur Neubau.',
       },
     ],
     links: [
@@ -124,6 +125,7 @@ function KampagnePage() {
               <a href="#bezirke" className="no-underline hover:text-[#E8590C]">Bezirke</a>
               <a href="#karte" className="no-underline hover:text-[#E8590C]">Karte</a>
               <a href="#objekte" className="no-underline hover:text-[#E8590C]">Objekte</a>
+              <a href="#einordnung" className="no-underline hover:text-[#E8590C]">Einordnung</a>
               <a href="#zahlen" className="no-underline hover:text-[#E8590C]">Amtliche Zahlen</a>
             </div>
             <a
@@ -157,12 +159,15 @@ function KampagnePage() {
               letterSpacing: '-0.01em',
             }}
           >
-            Wo Häuser verrotten, fehlt Wohnraum.
+            Echte Ärgernisse. Kein Ersatz für Neubau.
           </h1>
-          <p className="mt-8 max-w-xl text-lg font-bold leading-snug text-white sm:text-2xl">
+          <p className="mt-8 max-w-2xl text-lg font-bold leading-snug text-white sm:text-2xl">
             {fmt(aktive.length)} Schrott-Immobilien und Geister-Häuser in Berlin, dokumentiert mit Quellen.
-            <br />
-            Dieser Tracker zeigt, wo Wohnraum verfällt — und was die Ämter dagegen tun.
+            Jedes einzelne ein Ärgernis für seinen Kiez — Eigentum verpflichtet.
+          </p>
+          <p className="mt-4 max-w-2xl text-base font-semibold leading-snug text-white/70 sm:text-lg">
+            Aber die Wohnungsnot lösen diese Häuser nicht: Dafür fehlt schlicht Neubau.
+            Dieser Tracker zeigt beides — die Fälle und ihre <a href="#einordnung" className="underline decoration-2 underline-offset-4" style={{ color: AMBER }}>Einordnung</a>.
           </p>
         </div>
         <a
@@ -429,6 +434,224 @@ function KampagnePage() {
         </div>
       </section>
 
+      {/* Einordnung */}
+      <section id="einordnung" className="px-5 py-20 sm:px-8" style={{ backgroundColor: SAND }}>
+        <div className="mx-auto max-w-6xl">
+          <div className="h-2 w-44" style={{ backgroundColor: RUST }} />
+          <h2 className="mt-5" style={{ ...display, color: DEEP, fontSize: 'clamp(2.2rem, 6vw, 4.2rem)', lineHeight: 1 }}>
+            Einordnung: Wie groß ist<br />das Problem wirklich?
+          </h2>
+          <p className="mt-4 max-w-2xl text-base font-semibold text-black/70">
+            Jedes Geisterhaus ist ein Ärgernis für seinen Kiez — und ein Fall für konsequentes
+            Verwaltungshandeln. Für die gesamtstädtische Wohnungsknappheit spielt Leerstand
+            aber nur eine kleine Rolle. Die Zahlen, jeweils mit Quelle.
+          </p>
+
+          {/* a) Zensus-Leerstand richtig lesen */}
+          <div className="mt-12 border-2 bg-white p-6 sm:p-8" style={{ borderColor: DEEP }}>
+            <h3 style={{ ...display, color: DEEP, fontSize: 'clamp(1.2rem, 3vw, 1.7rem)' }}>
+              Zensus-Leerstand ≠ Geisterhäuser.
+            </h3>
+            <div className="mt-6 grid gap-10 lg:grid-cols-2">
+              <div>
+                <p className="text-sm font-semibold leading-relaxed text-black/70">
+                  Der Zensus 2022 zählt <strong>jede</strong> am Stichtag leere Wohnung — auch die
+                  zwischen zwei Mietverträgen und die auf der Baustelle. Berlins Quote von{' '}
+                  <strong>{String(EINORDNUNG.zensusQuoteBerlin.wert).replace('.', ',')} %</strong> liegt
+                  sogar <strong>unter</strong> der Fluktuationsreserve von 2–3 %, die als gesund für
+                  einen funktionierenden Markt gilt — und ist einer der niedrigsten Werte bundesweit.
+                  Eine niedrige Leerstandsquote ist ein Zeichen von Knappheit, nicht von Spekulation.
+                </p>
+                <div className="mt-6 space-y-3">
+                  <QuoteBalken label="Berlin (Zensus 2022)" wert={EINORDNUNG.zensusQuoteBerlin.wert} max={EINORDNUNG.zensusQuoteBund.wert} color={RUST} />
+                  <QuoteBalken label="Gesunde Fluktuationsreserve (BBSR)" wert={EINORDNUNG.fluktuationsreserveMax.wert} max={EINORDNUNG.zensusQuoteBund.wert} color="#C9B49A" anzeige="2–3 %" />
+                  <QuoteBalken label="Deutschland (Zensus 2022)" wert={EINORDNUNG.zensusQuoteBund.wert} max={EINORDNUNG.zensusQuoteBund.wert} color={ANTHRA} />
+                </div>
+              </div>
+              <div>
+                <p className="text-[11px] font-extrabold uppercase tracking-[0.2em] text-black/50">
+                  Woraus die {fmt(EINORDNUNG.zensusLeerBerlin.wert)} leeren Wohnungen bestehen
+                </p>
+                <div className="mt-3 flex h-12 w-full overflow-hidden">
+                  <div className="flex items-center justify-center" style={{ width: '41%', backgroundColor: '#C9B49A' }}>
+                    <span className="text-xs font-black" style={{ color: DEEP }}>41 %</span>
+                  </div>
+                  <div className="flex items-center justify-center" style={{ width: '30%', backgroundColor: ORANGE }}>
+                    <span className="text-xs font-black text-white">30 %</span>
+                  </div>
+                  <div className="flex items-center justify-center" style={{ width: '29%', backgroundColor: RUST }}>
+                    <span className="text-xs font-black text-white">29 %</span>
+                  </div>
+                </div>
+                <div className="mt-3 space-y-1.5 text-xs font-bold text-black/70">
+                  <p className="flex items-center gap-2">
+                    <span className="h-2.5 w-2.5 shrink-0" style={{ backgroundColor: '#C9B49A' }} />
+                    unter 3 Monate leer — normale Fluktuation beim Mieterwechsel
+                  </p>
+                  <p className="flex items-center gap-2">
+                    <span className="h-2.5 w-2.5 shrink-0" style={{ backgroundColor: ORANGE }} />
+                    3–12 Monate leer — u.&nbsp;a. Sanierung und Verkauf
+                  </p>
+                  <p className="flex items-center gap-2">
+                    <span className="h-2.5 w-2.5 shrink-0" style={{ backgroundColor: RUST }} />
+                    über 12 Monate leer — bundesweit sind es über 50 %
+                  </p>
+                </div>
+                <p className="mt-4 text-sm font-semibold leading-relaxed text-black/70">
+                  Nur hinter dem kleinsten Segment können Geisterhäuser stecken — bundesweit
+                  entfällt zudem rund ein Viertel des Leerstands auf laufende oder geplante
+                  Baumaßnahmen. Marktanalysen beziffern den tatsächlich{' '}
+                  <em>marktaktiven</em> Leerstand in Berlin auf nur{' '}
+                  <strong>0,3–1,1 %</strong>.
+                </p>
+              </div>
+            </div>
+            <p className="mt-6 text-[11px] font-semibold text-black/40">
+              Quellen:{' '}
+              <a href={EINORDNUNG.zensusQuoteBerlin.quelleUrl} target="_blank" rel="noopener noreferrer" className="underline">Zensus 2022 (Destatis)</a>
+              {' · '}
+              <a href={EINORDNUNG.fluktuationsreserveMax.quelleUrl} target="_blank" rel="noopener noreferrer" className="underline">BBSR-Fluktuationsreserve</a>
+              {' · '}
+              <a href={EINORDNUNG.anteilBaumassnahmen.quelleUrl} target="_blank" rel="noopener noreferrer" className="underline">Leerstandsgründe (Zensus)</a>
+              {' · '}
+              <a href={EINORDNUNG.marktaktivBerlinCbre.quelleUrl} target="_blank" rel="noopener noreferrer" className="underline">CBRE/Berlin Hyp</a>
+              {' · '}
+              <a href={EINORDNUNG.marktaktivBerlinEmpirica.quelleUrl} target="_blank" rel="noopener noreferrer" className="underline">empirica/Tagesspiegel</a>
+            </p>
+          </div>
+
+          {/* b) Größenvergleich */}
+          <div className="mt-8 border-2 bg-white p-6 sm:p-8" style={{ borderColor: DEEP }}>
+            <h3 style={{ ...display, color: DEEP, fontSize: 'clamp(1.2rem, 3vw, 1.7rem)' }}>
+              Der Maßstab heißt Neubau.
+            </h3>
+            <p className="mt-3 max-w-2xl text-sm font-semibold leading-relaxed text-black/70">
+              Selbst wenn morgen jede hier dokumentierte Schrott-Immobilie saniert und der gesamte
+              marktaktive Leerstand vermietet wäre — am Wohnungsmangel würde sich wenig ändern.
+              Die Größenordnungen im Vergleich:
+            </p>
+            <div className="mt-7 space-y-5">
+              <MassstabBalken
+                label="Wohnungen in den hier dokumentierten Fällen"
+                anzeige={`≈ ${fmt(betroffeneWE)}`}
+                wert={betroffeneWE}
+                max={EINORDNUNG.neubaubedarf2040.wert}
+                color={ORANGE}
+                sub="Summe der belegten Wohneinheiten in den ungelösten Fällen dieses Trackers"
+              />
+              <MassstabBalken
+                label="Marktaktiver Leerstand in ganz Berlin"
+                anzeige={`≈ ${fmt(EINORDNUNG.marktaktivBerlinWohnungen.wert)}`}
+                wert={EINORDNUNG.marktaktivBerlinWohnungen.wert}
+                max={EINORDNUNG.neubaubedarf2040.wert}
+                color={RUST}
+                sub="0,3–1,1 % des Bestands je nach Erhebung (CBRE/Berlin Hyp bzw. empirica)"
+              />
+              <MassstabBalken
+                label="Neubaubedarf pro Jahr (Senatsziel)"
+                anzeige={fmt(EINORDNUNG.neubauZielProJahr.wert)}
+                wert={EINORDNUNG.neubauZielProJahr.wert}
+                max={EINORDNUNG.neubaubedarf2040.wert}
+                color={ANTHRA}
+                sub={`tatsächlich fertiggestellt 2024: ${fmt(EINORDNUNG.fertigstellungen2024.wert)} — genehmigt 2024 nur ${fmt(EINORDNUNG.genehmigungen2024.wert)} (Tiefstand seit 2012)`}
+              />
+              <MassstabBalken
+                label="Neubaubedarf bis 2040 (StEP Wohnen / IBB)"
+                anzeige={fmt(EINORDNUNG.neubaubedarf2040.wert)}
+                wert={EINORDNUNG.neubaubedarf2040.wert}
+                max={EINORDNUNG.neubaubedarf2040.wert}
+                color={DEEP}
+                sub={`akutes Defizit laut Pestel-Institut bereits heute: ≈ ${fmt(EINORDNUNG.defizitPestel.wert)} Wohnungen`}
+              />
+            </div>
+            <p className="mt-6 text-[11px] font-semibold text-black/40">
+              Quellen:{' '}
+              <a href={EINORDNUNG.neubauZielProJahr.quelleUrl} target="_blank" rel="noopener noreferrer" className="underline">Senatsziel 20.000/Jahr</a>
+              {' · '}
+              <a href={EINORDNUNG.fertigstellungen2024.quelleUrl} target="_blank" rel="noopener noreferrer" className="underline">Fertigstellungen 2024</a>
+              {' · '}
+              <a href={EINORDNUNG.genehmigungen2024.quelleUrl} target="_blank" rel="noopener noreferrer" className="underline">Baugenehmigungen</a>
+              {' · '}
+              <a href={EINORDNUNG.neubaubedarf2040.quelleUrl} target="_blank" rel="noopener noreferrer" className="underline">IBB / StEP Wohnen 2040</a>
+              {' · '}
+              <a href={EINORDNUNG.defizitPestel.quelleUrl} target="_blank" rel="noopener noreferrer" className="underline">Pestel-Institut</a>
+            </p>
+          </div>
+
+          {/* c) Zweckentfremdungs-Bilanz + d) Zitate */}
+          <div className="mt-8 grid gap-8 lg:grid-cols-2">
+            <div className="border-2 bg-white p-6 sm:p-8" style={{ borderColor: DEEP }}>
+              <h3 style={{ ...display, color: DEEP, fontSize: 'clamp(1.2rem, 3vw, 1.7rem)' }}>
+                Zweckentfremdungsverbot: Werkzeug, kein Wohnungsbauprogramm.
+              </h3>
+              <div className="mt-6 space-y-5">
+                <MassstabBalken
+                  label="Wegen Leerstands zurückgeführte Wohnungen 2023"
+                  anzeige={`≈ ${fmt(EINORDNUNG.zweckentfremdungRueckfuehrung2023.wert)}`}
+                  wert={EINORDNUNG.zweckentfremdungRueckfuehrung2023.wert}
+                  max={EINORDNUNG.fertigstellungen2023.wert}
+                  color={RUST}
+                  sub="Summe aller Bezirke mit belastbaren Zahlen — Tendenz seit 2023 stark rückläufig"
+                />
+                <MassstabBalken
+                  label="Im selben Jahr fertiggestellte Wohnungen"
+                  anzeige={fmt(EINORDNUNG.fertigstellungen2023.wert)}
+                  wert={EINORDNUNG.fertigstellungen2023.wert}
+                  max={EINORDNUNG.fertigstellungen2023.wert}
+                  color={DEEP}
+                  sub="Baufertigstellungen Berlin 2023"
+                />
+              </div>
+              <p className="mt-6 text-sm font-semibold leading-relaxed text-black/70">
+                Das Zweckentfremdungsverbot ist ein wichtiges Instrument gegen Missstände im
+                Einzelfall — als Wohnungsbauprogramm taugt es nicht: Sein gesamter Jahresertrag
+                entspricht rund einem Zehntel der Fertigstellungen. Die zuständigen Stellen der
+                Bezirksämter sind zudem chronisch unterbesetzt. Konsequenter Vollzug dort, wo
+                Häuser verfallen — aber ohne die Illusion, so entstünde neuer Wohnraum.
+              </p>
+              <p className="mt-4 text-[11px] font-semibold text-black/40">
+                Quelle:{' '}
+                <a href={EINORDNUNG.zweckentfremdungRueckfuehrung2023.quelleUrl} target="_blank" rel="noopener noreferrer" className="underline">
+                  Abgeordnetenhaus, Schriftliche Anfrage 19/24689
+                </a>
+                {' · '}
+                <a href={EINORDNUNG.fertigstellungen2023.quelleUrl} target="_blank" rel="noopener noreferrer" className="underline">
+                  Amt für Statistik Berlin-Brandenburg
+                </a>
+              </p>
+            </div>
+
+            <div className="flex flex-col justify-between gap-6">
+              {EINORDNUNG_ZITATE.map((z) => (
+                <blockquote key={z.quelleUrl} className="border-l-4 bg-white p-6" style={{ borderColor: ORANGE }}>
+                  <p className="text-base font-bold leading-snug" style={{ color: DEEP }}>
+                    „{z.zitat}"
+                  </p>
+                  <footer className="mt-3 text-xs font-semibold text-black/50">
+                    {z.wer} —{' '}
+                    <a href={z.quelleUrl} target="_blank" rel="noopener noreferrer" className="underline">
+                      {z.quelleTitel} ↗
+                    </a>
+                  </footer>
+                </blockquote>
+              ))}
+            </div>
+          </div>
+
+          {/* Kernbotschaft */}
+          <div className="mt-10 px-6 py-8 text-center sm:px-10" style={{ backgroundColor: DEEP }}>
+            <p className="mx-auto max-w-3xl" style={{ ...display, color: AMBER, fontSize: 'clamp(1.3rem, 3.5vw, 2rem)', lineHeight: 1.15 }}>
+              Konsequenter Vollzug im Einzelfall. Neubau im großen Maßstab.
+            </p>
+            <p className="mx-auto mt-4 max-w-2xl text-sm font-semibold leading-relaxed text-white/70">
+              Wer Leerstandsaktivierung als Lösung der Wohnungsnot verkauft, lenkt vom eigentlichen
+              Problem ab: zu wenige Genehmigungen, zu wenige Fertigstellungen. Beides gehört auf
+              die Tagesordnung — aber nur eines schafft neue Wohnungen.
+            </p>
+          </div>
+        </div>
+      </section>
+
       {/* Amtliche Zahlen */}
       <section id="zahlen" className="px-5 py-20 sm:px-8" style={{ backgroundColor: PAPER }}>
         <div className="mx-auto max-w-6xl">
@@ -437,8 +660,11 @@ function KampagnePage() {
             Was die Ämter zählen.
           </h2>
           <p className="mt-4 max-w-2xl text-base font-semibold text-black/70">
-            Die dokumentierten Fälle sind nur die sichtbare Spitze — der Zensus 2022 und
-            die Berichte zum Zweckentfremdungsverbot zeigen das Ausmaß des Leerstands.
+            Der Zensus 2022 zählt jede am Stichtag leere Wohnung — auch zwischen zwei
+            Mietverträgen oder während der Sanierung. Diese Zahlen beziffern also{' '}
+            <strong>nicht</strong> das Ausmaß an Geisterhäusern (siehe{' '}
+            <a href="#einordnung" className="underline" style={{ color: RUST }}>Einordnung</a>).
+            Die Berichte zum Zweckentfremdungsverbot zeigen, was die Bezirksämter daraus machen.
           </p>
 
           {/* Zensus-Kacheln */}
@@ -449,7 +675,9 @@ function KampagnePage() {
                   {fmt(zensusLeer)}
                 </div>
                 <div className="mt-2 text-sm font-extrabold uppercase tracking-[0.15em] text-white">Leerstehende Wohnungen</div>
-                <div className="mt-1 text-xs font-bold text-white/50">in Berlin laut Zensus 2022</div>
+                <div className="mt-1 text-xs font-bold text-white/50">
+                  Berlin, Zensus 2022 — inkl. Mieterwechsel und Sanierungen, keine Geisterhaus-Zahl
+                </div>
               </div>
             )}
             {zensusQuote != null && (
@@ -459,7 +687,9 @@ function KampagnePage() {
                 </div>
                 <div className="mt-2 text-sm font-extrabold uppercase tracking-[0.15em] text-white">Leerstandsquote Berlin</div>
                 <div className="mt-1 text-xs font-bold text-white/60">
-                  {zensusQuoteDe != null ? `bundesweit: ${String(zensusQuoteDe).replace('.', ',')}%` : 'Zensus 2022'}
+                  {zensusQuoteDe != null
+                    ? `unter der gesunden Reserve von 2–3 % — bundesweit: ${String(zensusQuoteDe).replace('.', ',')}%`
+                    : 'unter der gesunden Fluktuationsreserve von 2–3 %'}
                 </div>
               </div>
             )}
@@ -472,7 +702,7 @@ function KampagnePage() {
                   länger als 12 Monate leer
                 </div>
                 <div className="mt-1 text-xs font-bold" style={{ color: 'rgba(20,21,24,0.6)' }}>
-                  Anteil am Berliner Leerstand, Zensus 2022
+                  Anteil am Berliner Leerstand (bundesweit: über 50 %), Zensus 2022
                 </div>
               </div>
             )}
@@ -507,13 +737,48 @@ function KampagnePage() {
       >
         <div className="mx-auto h-2 w-44" style={{ backgroundColor: ORANGE }} />
         <h2 className="mx-auto mt-6 max-w-3xl" style={{ ...display, color: AMBER, fontSize: 'clamp(2rem, 6vw, 4rem)', lineHeight: 1.02 }}>
-          Leerstand verschwindet nicht durch Wegsehen.
+          Hinsehen im Einzelfall.<br />Bauen im großen Maßstab.
         </h2>
         <p className="mx-auto mt-6 max-w-xl text-sm font-semibold leading-relaxed text-white/60">
-          Dieses Projekt dokumentiert verwahrloste Häuser, Ruinen und spekulativen
-          Leerstand in Berlin — Fall für Fall, mit öffentlich zugänglichen Quellen.
-          Es ist ein journalistisches Rechercheprojekt, keine amtliche Statistik.
+          Dieses Projekt dokumentiert verwahrloste Häuser, Ruinen und Problem-Leerstand
+          in Berlin — Fall für Fall, mit öffentlich zugänglichen Quellen. Es ist ein
+          Rechercheprojekt über belegte Einzelfälle, keine amtliche Statistik und keine
+          Hochrechnung auf den Gesamtmarkt.
         </p>
+
+        {/* Was daraus folgt */}
+        <div className="mx-auto mt-12 grid max-w-4xl gap-6 text-left sm:grid-cols-3">
+          <div className="border-t-2 pt-4" style={{ borderColor: AMBER }}>
+            <h3 className="text-[11px] font-black uppercase tracking-[0.2em]" style={{ color: AMBER }}>
+              Vollzug im Einzelfall
+            </h3>
+            <p className="mt-2 text-xs font-semibold leading-relaxed text-white/50">
+              Wo Häuser verfallen, müssen Bezirksämter konsequent handeln: Auflagen,
+              Zwangsgelder, Ersatzvornahme — und wo nötig ein Treuhänder. Dafür brauchen
+              die zuständigen Stellen endlich ausreichend Personal.
+            </p>
+          </div>
+          <div className="border-t-2 pt-4" style={{ borderColor: AMBER }}>
+            <h3 className="text-[11px] font-black uppercase tracking-[0.2em]" style={{ color: AMBER }}>
+              Eigentum verpflichtet
+            </h3>
+            <p className="mt-2 text-xs font-semibold leading-relaxed text-white/50">
+              Wer sein Haus verrotten lässt, schadet Nachbarschaft und Stadtbild — dagegen
+              hilft geltendes Recht, kein Enteignungssymbol. Wer saniert, vermietet und baut,
+              verdient schnelle Verfahren statt Generalverdacht.
+            </p>
+          </div>
+          <div className="border-t-2 pt-4" style={{ borderColor: AMBER }}>
+            <h3 className="text-[11px] font-black uppercase tracking-[0.2em]" style={{ color: AMBER }}>
+              Vor allem: Bauen
+            </h3>
+            <p className="mt-2 text-xs font-semibold leading-relaxed text-white/50">
+              Der große Hebel gegen die Wohnungsnot ist Neubau: schnellere Genehmigungen,
+              beschleunigte Bebauungspläne, Aufstockung und Umnutzung. 2024 wurden nur
+              9.772 Wohnungen genehmigt — der Tiefstand seit 2012.
+            </p>
+          </div>
+        </div>
 
         {/* Transparenz & Methodik */}
         <div className="mx-auto mt-12 grid max-w-4xl gap-6 text-left sm:grid-cols-3">
@@ -556,6 +821,68 @@ function KampagnePage() {
         .kampagne-marquee { animation: kampagne-marquee 40s linear infinite; }
         html { scroll-behavior: smooth; }
       `}</style>
+    </div>
+  )
+}
+
+/** Kleiner horizontaler Vergleichsbalken für Prozentquoten (Einordnung, Block a). */
+function QuoteBalken({
+  label,
+  wert,
+  max,
+  color,
+  anzeige,
+}: {
+  label: string
+  wert: number
+  max: number
+  color: string
+  anzeige?: string
+}) {
+  return (
+    <div>
+      <div className="flex items-baseline justify-between gap-3">
+        <span className="text-[11px] font-extrabold uppercase tracking-[0.12em] text-black/60">{label}</span>
+        <span className="shrink-0 text-xs font-black tabular-nums" style={{ color: DEEP }}>
+          {anzeige ?? `${String(wert).replace('.', ',')} %`}
+        </span>
+      </div>
+      <div className="mt-1 h-4 w-full" style={{ backgroundColor: 'rgba(20,21,24,0.06)' }}>
+        <div className="h-4" style={{ width: `${Math.min(100, (wert / max) * 100)}%`, backgroundColor: color }} />
+      </div>
+    </div>
+  )
+}
+
+/** Proportionaler Größenvergleichs-Balken für absolute Wohnungszahlen (Einordnung, Blöcke b/c). */
+function MassstabBalken({
+  label,
+  anzeige,
+  wert,
+  max,
+  color,
+  sub,
+}: {
+  label: string
+  anzeige: string
+  wert: number
+  max: number
+  color: string
+  sub?: string
+}) {
+  return (
+    <div>
+      <div className="flex items-baseline justify-between gap-3">
+        <span className="text-[12px] font-extrabold uppercase tracking-[0.1em] text-black/70">{label}</span>
+        <span className="shrink-0 text-sm font-black tabular-nums" style={{ color: DEEP }}>{anzeige}</span>
+      </div>
+      <div className="mt-1.5 h-6 w-full" style={{ backgroundColor: 'rgba(20,21,24,0.06)' }}>
+        <div
+          className="h-6"
+          style={{ width: `${Math.max(0.4, Math.min(100, (wert / max) * 100))}%`, backgroundColor: color }}
+        />
+      </div>
+      {sub && <p className="mt-1 text-[11px] font-semibold text-black/45">{sub}</p>}
     </div>
   )
 }
