@@ -1,0 +1,15 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "dev",
+      "runtimeExecutable": "cmd.exe",
+      "runtimeArgs": [
+        "/c",
+        "set PATH=C:\\Users\\Niaz\\AppData\\Roaming\\fnm\\node-versions\\v22.22.3\\installation;%PATH% && npm run dev"
+      ],
+      "port": 3000,
+      "autoPort": false
+    }
+  ]
+}

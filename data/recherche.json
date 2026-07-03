@@ -1,0 +1,1963 @@
+{
+  "objekte": [
+    {
+      "titel": "Geisterhaus am KaDeWe (Ansbacher Straße 33/35)",
+      "adresse": "Ansbacher Straße 33 und 35, 10787 Berlin",
+      "bezirk": "Tempelhof-Schöneberg",
+      "status": "verwahrlost",
+      "beschreibung": "Das Doppelhaus aus den 1950er-Jahren direkt hinter dem KaDeWe steht seit rund zehn Jahren (Stand 2026) grossteils leer und verwahrlost: vernagelte Türen, eingeschlagene Fenster, Graffiti, Müll und verlassene Einkaufswagen prägen das Bild; Nr. 33 war laut Bericht vom Juli 2025 nur noch mit zwei Wohnungen belegt. Eigentümer ist der Projektentwickler JAAS (Geschäftsführer Alexander Scheinin), der auf dem rund 1.200 qm grossen, im Milieuschutzgebiet liegenden Grundstück einen Neubau (Wohnungen, teils mit Gewerbe-/Büroanteil) plant; ein Abriss war trotz Zweckentfremdungsverbots lange nicht genehmigt. Laut Checkpoint-Bericht (2026) wurde inzwischen ein städtebaulicher Vertrag geschlossen, der faktisch als Abrissgenehmigung fungiert, weshalb keine weiteren Zwangsgelder gegen den Eigentümer verhängt wurden; als Ersatz für die bisherigen 14 mietpreisgebundenen Einheiten sind 47 neue Wohnungen vorgesehen. Die Grüne Fraktion in der BVV Tempelhof-Schöneberg stellte im April 2026 eine Grosse Anfrage zu Bussgeldern, Gerichtsverfahren, Bauaufsichtsmassnahmen sowie moeglichen Instrumenten wie Treuhändermodell oder Ersatzvornahme; das Bezirksamt antwortete Ende April 2026 mit Hinweis auf die bevorstehenden Veränderungen, ohne im zugänglichen Auszug alle Details zu Bussgeldhöhen zu nennen.",
+      "quellen": [
+        {
+          "url": "https://www.tagesspiegel.de/berlin/berliner-wirtschaft/das-geisterhaus-am-kadewe-wie-berlin-beim-wohnungsleerstand-machtlos-ist-10720066.html",
+          "titel": "Das Geisterhaus am KaDeWe: Ein Beispiel zeigt, wie machtlos Berlin beim Wohnungsleerstand ist - Tagesspiegel"
+        },
+        {
+          "url": "https://www.tagesspiegel.de/berlin/bezirke/tempelhof-schoeneberg/geisterhaus-am-kadewe-seit-jahren-leer-stehendes-wohnhaus-in-berlin-schoneberg-soll-abgerissen-werden-15527784.html",
+          "titel": "Geisterhaus am KaDeWe: Seit Jahren leer stehendes Wohnhaus soll abgerissen werden - Tagesspiegel (27.4.2026)"
+        },
+        {
+          "url": "https://checkpoint.tagesspiegel.de/langmeldung/7oAgE071FqeduSHi7MFaHu",
+          "titel": "Update zum Geisterhaus am KaDeWe: Leerstand bleibt, Abriss rueckt naeher - Tagesspiegel Checkpoint"
+        },
+        {
+          "url": "https://gruene-fraktion-ts.de/2026/04/17/zehn-jahre-leerstand-in-der-ansbacher-strasse-33-35-gruene-fraktion-fordert-aufklaerung-und-konsequenzen/",
+          "titel": "Zehn Jahre Leerstand in der Ansbacher Strasse 33/35 - Gruene Fraktion Tempelhof-Schoeneberg (17.4.2026)"
+        },
+        {
+          "url": "https://wem-gehoert.berlin/karte/artikel/ansbacher-strasse-33-und-35-10789-berlin",
+          "titel": "Wem gehoert Berlin - Ansbacher Strasse 33 und 35"
+        },
+        {
+          "url": "https://www.tagesspiegel.de/direkt-hinter-dem-luxuskaufhaus-kadewe-warum-steht-hier-ein-geisterhaus-seit-sechs-jahren-leer-10716106.html",
+          "titel": "Direkt hinter dem Luxuskaufhaus KaDeWe: Warum steht hier ein Geisterhaus seit sechs Jahren leer - Tagesspiegel"
+        }
+      ],
+      "verifiziert": true,
+      "lat": 52.5004581,
+      "lng": 13.3416359,
+      "eigentuemer": "JAAS (Projektentwickler; Geschaeftsfuehrer Alexander Scheinin)",
+      "leerstandSeit": "ca. 2016 (Nr. 35 komplett; Nr. 33 stark ueberbelegt/verwahrlost, Stand Juli 2025 nur noch 2 bewohnte Wohnungen)",
+      "wohneinheiten": 14,
+      "massnahmen": "Zweckentfremdungsverbot galt, wurde aber laut Berichten kaum durchgesetzt (\"stumpfes Schwert\"); keine Verhaengung von Zwangsgeldern zuletzt, da staedtebaulicher Vertrag mit dem Eigentuemer geschlossen wurde, der faktisch als Abrissgenehmigung dient (trotz Milieuschutz/Erhaltungssatzung, per Ausnahmegenehmigung). Neubau sieht 47 Wohnungen als Ersatz fuer die 14 Bestandseinheiten vor. Grosse Anfrage der Gruenen-Fraktion in der BVV (April 2026) zu Bussgeldern, Gerichtsverfahren, Bauaufsichtssperrungen sowie Treuhaendermodell/Ersatzvornahme; Bezirksamt antwortete Ende April 2026.",
+      "konfidenz": "hoch"
+    },
+    {
+      "titel": "Geisterhaus Wedding (Burgsdorfstraße 1) – Abriss abgeschlossen",
+      "adresse": "Burgsdorfstraße 1, 13353 Berlin",
+      "bezirk": "Mitte (Ortsteil Wedding)",
+      "status": "saniert_oder_geloest",
+      "beschreibung": "Die seit 2017 als einsturzgefährdet gesperrte Schrottimmobilie in der Burgsdorfstraße 1 wurde von Sommer 2025 bis in die erste Jahreshälfte 2026 im Wege der Ersatzvornahme durch das Bezirksamt Mitte abgerissen, nachdem die Eigentümerin trotz jahrelanger Aufforderungen weder saniert noch gesichert hatte. Die Kosten von rund 800.000 Euro trug zunächst der Bezirk und will sie von der Eigentümerin zurückfordern; der Rückbau verzögerte sich mehrfach durch Artenschutzauflagen (brütende Haussperlinge, Mauersegler, Fledermäuse) und winterliche Witterung. Laut Berichten vom Dezember 2025 und Juni 2026 stehen inzwischen nur noch Reste der Außenwände, eine künftige Nutzung des Grundstücks ist öffentlich nicht bekannt und liegt in der Verantwortung der Eigentümerin. Das Objekt gilt damit als geklärt/erledigt und ist für den laufenden Tracker nicht mehr als aktive Schrottimmobilie zu führen.",
+      "eigentuemer": "In den ausgewerteten Quellen wird die Eigentümerin namentlich nicht genannt.",
+      "leerstandSeit": "Straßensperrung seit Oktober 2017 (Nebengebäude bereits 2004 gesperrt); Abriss durch Ersatzvornahme des Bezirksamts Mitte ab Sommer 2025, laut aktuellsten Berichten (Juni 2026) fast abgeschlossen",
+      "massnahmen": "Ersatzvornahme des Bezirksamts Mitte: Abriss auf Kosten des Bezirks (ca. 800.000 Euro) nach jahrelangem Rechtsstreit und Untätigkeit der Eigentümerin, mit Rückforderungsabsicht der Kosten von der Eigentümerin; Verzögerungen durch Artenschutzvorgaben (Vogel- und Fledermausbrut) sowie Witterung.",
+      "wohneinheiten": null,
+      "lat": 52.5433549,
+      "lng": 13.3631759,
+      "verifiziert": true,
+      "konfidenz": "hoch",
+      "quellen": [
+        {
+          "url": "https://www.tagesspiegel.de/berlin/bezirke/mitte/geisterhaus-in-berlin-wedding-schrottimmobilie-legte-uber-acht-jahre-strasse-lahm--erst-jetzt-folgt-der-abriss-15407901.html",
+          "titel": "Tagesspiegel: Geisterhaus in Berlin-Wedding – Schrottimmobilie legte über acht Jahre Straße lahm (27.3.2026)"
+        },
+        {
+          "url": "https://www.entwicklungsstadt.de/abriss-in-der-burgsdorfstrasse-1-ruine-in-wedding-fast-vollstaendig-verschwunden/",
+          "titel": "Entwicklungsstadt: Abriss in der Burgsdorfstraße 1 – Ruine in Wedding fast vollständig verschwunden (4.12.2025)"
+        },
+        {
+          "url": "https://www.entwicklungsstadt.de/burgsdorfstrasse-ruine-in-wedding-verschwindet-nach-jahrelangem-streit/",
+          "titel": "Entwicklungsstadt: Burgsdorfstraße – Ruine in Wedding verschwindet nach jahrelangem Streit (19.6.2026)"
+        },
+        {
+          "url": "https://weddingweiser.de/endlich-abriss-in-der-burgsdorfstrasse/",
+          "titel": "Weddingweiser: Abriss in der Burgsdorfstraße verzögert sich"
+        },
+        {
+          "url": "https://www.berliner-kurier.de/berlin/geisterhaus-ruine-von-wedding-hundert-ratten-verlieren-ihr-zuhause-li.2339115",
+          "titel": "Berliner Kurier: Berliner Ratten-Ruine – Bezirk reißt Geisterhaus für 800.000 Euro ab"
+        }
+      ]
+    },
+    {
+      "titel": "Geisterhaus Steglitz / Gardeschützenweg 3",
+      "adresse": "Gardeschützenweg 3, Ecke Hindenburgdamm 72, 12203 Berlin (Lichterfelde)",
+      "bezirk": "Steglitz-Zehlendorf",
+      "status": "verwahrlost",
+      "beschreibung": "Das Gründerzeit-Mietshaus mit elf Wohnungen an der Ecke Gardeschützenweg/Hindenburgdamm steht seit rund 20 Jahren leer und ist stark verwahrlost (bröckelnde Fassade, kaputtes Dach, eingeschlagene Fenster, herabfallende Fassadenteile führten bereits zu Verletzungen). Der Bezirk Steglitz-Zehlendorf verfolgt seit 2019 ein Treuhänder-Modell nach dem Zweckentfremdungsverbotsgesetz, konnte jedoch laut einer Senatsmitteilung vom April 2025 bis heute keinen Treuhänder einsetzen; ein Gutachten sollte im Wege der Ersatzvornahme erstellt werden. Stand März 2025 (StadtrandNachrichten) ist das Gebäude weiterhin eingezäunt, unbewohnt und ungesichert genug, dass Obdachlose eindringen konnten – eine Lösung ist weiterhin nicht in Sicht.",
+      "eigentuemer": "In den ausgewerteten Quellen nicht namentlich bestätigt (laut rbb-Recherche soll es sich um einen Berliner Arzt handeln, der weitere verwahrloste Objekte besitzt, u.a. Kameruner Str./Lüderitzstraße in Wedding; dies konnte in den hier abgerufenen Quellen nicht unabhängig verifiziert werden, daher kein Name übernommen)",
+      "leerstandSeit": "ca. 2004-2006 (seit rund 20 Jahren, Stand 2025)",
+      "wohneinheiten": 11,
+      "massnahmen": "Seit 2019 verfolgt der Bezirk (im Rahmen eines Senats-Pilotprojekts mit zwei weiteren Bezirken) ein Treuhänder-Verfahren nach § 4a Zweckentfremdungsverbot-Gesetz zur befristeten Entziehung der Verfügungsgewalt des Eigentümers und Sanierung auf dessen Kosten. Laut Senatsmitteilung vom 11.04.2025 wurde in keinem der drei Pilotbezirke bislang tatsächlich ein Treuhänder eingesetzt (rechtliche Bedenken der Bezirke). Zusätzlich soll im Wege der Ersatzvornahme ein Gutachten zum Bauzustand erstellt werden (Stand März 2025 laut Bezirksstadtrat Tim Richter). Das Gebäude ist mit Stacheldraht gesichert.",
+      "lat": 52.4492049,
+      "lng": 13.3148526,
+      "konfidenz": "hoch",
+      "verifiziert": true,
+      "quellen": [
+        {
+          "url": "https://www.tagesspiegel.de/berlin/enteignung-in-berlin-so-verheerend-ist-die-lage-im-geisterhaus/24443018.html",
+          "titel": "Enteignung in Berlin: So verheerend ist die Lage im Geisterhaus (Tagesspiegel)"
+        },
+        {
+          "url": "https://www.tagesspiegel.de/berlin/bezirk-hat-weder-geld-noch-know-how-das-geisterhaus-droht-weiter-zu-verrotten-472758.html",
+          "titel": "Bezirk hat weder Geld noch Know-how: Geisterhaus droht weiter zu verrotten (Tagesspiegel)"
+        },
+        {
+          "url": "https://linksfraktion-sz.de/presseerklaerungen/detail/news/weiterhin-leerstand-im-geisterhaus-gardeschuetzenweg-3-in-steglitz",
+          "titel": "Weiterhin Leerstand im Geisterhaus Gardeschützenweg 3 (Linksfraktion BVV Steglitz-Zehlendorf, 29.01.2021)"
+        },
+        {
+          "url": "https://stadtrand-nachrichten.de/stillstand-und-neuanfang-am-hindenburgdamm/",
+          "titel": "Stillstand und Neuanfang am Hindenburgdamm (StadtrandNachrichten, 14.03.2025)"
+        },
+        {
+          "url": "https://www.presseportal.de/pm/51580/6011763",
+          "titel": "Stadtentwicklungssenator Christian Gaebler drängt auf mehr Tempo beim Kampf gegen leerstehende Geisterhäuser (Senatsverwaltung, 11.04.2025)"
+        },
+        {
+          "url": "https://wem-gehoert.berlin/karte/artikel/gardeschuetzenweg-3-ecke-hindenburgdamm-12203-berlin",
+          "titel": "Wem gehört Berlin - Gardeschützenweg 3, Ecke Hindenburgdamm"
+        },
+        {
+          "url": "https://www.berlin-live.de/freizeit/erlebnisse/lost-places-berlin-geisterhaus-steglitz-mitten-id244258.html",
+          "titel": "Lost Places in Berlin: Geisterhaus mitten in Steglitz (berlin-live.de)"
+        }
+      ]
+    },
+    {
+      "titel": "Geisterhaus Flora Friedenau (Ecke Odenwald-/Stubenrauchstraße)",
+      "adresse": "Odenwaldstraße 1 / Stubenrauchstraße 69, 12161 Berlin (Friedenau)",
+      "bezirk": "Tempelhof-Schöneberg",
+      "status": "verwahrlost",
+      "beschreibung": "Das im Jugendstil errichtete Eckhaus mit 16 Wohnungen (Platz für rund 40-50 Personen) steht seit 2004/2005 leer, also seit rund 21 Jahren - laut mehreren Quellen der längste dokumentierte Leerstandsfall Berlins. Das Gebäude verfällt zunehmend: bröckelnder Putz, undichtes Dach mit Wassereintritt, fehlende Absturzsicherungen im Treppenhaus sowie abgestellte Versorgungsleitungen; ein Fuchs und Fledermäuse haben sich eingenistet, gilt laut Fachleuten aber noch als strukturell stabil. Das Bezirksamt Tempelhof-Schöneberg verhängte bereits Bußgelder von über 200.000 Euro und gewann 2019 vor dem Verwaltungsgericht Berlin eine Klage der Eigentümerin gegen das Zweckentfremdungsverbot; ein seit Ende 2022 laufendes Senats-Pilotprojekt zur Einsetzung eines Treuhänders kam wegen ungeklärter Rechtsfragen zwischen designiertem Treuhänder und Bezirksamt lange nicht voran, laut Berichten vom Dezember 2025 ist die Finanzierung des Treuhänder-Pilotprojekts inzwischen gesichert. Eine Nachbarschaftsinitiative (\"Die Unbeugsamen\", überwiegend pensionierte Frauen) engagiert sich seit über einem Jahrzehnt mit Protestaktionen und Unterschriftensammlungen für den Erhalt des Hauses.",
+      "eigentuemer": "Nicht namentlich bekannt - laut übereinstimmenden Medienberichten (Berliner Kurier, Tagesspiegel) eine ältere Frau, die mehrere Leerstandsobjekte in Berlin besitzt, öffentlich nicht in Erscheinung tritt und auf Presseanfragen nicht reagiert.",
+      "leerstandSeit": "2004/2005 (ca. 21 Jahre, Stand 2025/2026)",
+      "wohneinheiten": 16,
+      "massnahmen": "Zweckentfremdungsverfahren seit 2015 (Anordnung zur Instandsetzung), Bußgelder/Zwangsgelder von insgesamt über 200.000 Euro, 2019 gerichtlich bestätigtes Zweckentfremdungsverbot (VG Berlin, Klage der Eigentümerin abgewiesen), Aufnahme in Senats-Pilotprojekt zur Treuhänder-Einsetzung Ende 2022 (bislang keine tatsächliche Treuhänder-Bestellung vollzogen, Stand Juni 2025 laut nd-aktuell), laut Berichten vom Dezember 2025 Finanzierung des Treuhänder-Pilotprojekts gesichert.",
+      "lat": 52.4689111,
+      "lng": 13.326195,
+      "quellen": [
+        {
+          "url": "https://www.berliner-kurier.de/berlin/die-rentner-hausbesetzer-von-friedenau-geisterhaus-flora-verwahrlost-li.2347836",
+          "titel": "Geisterhaus in Friedenau – Rentnerinnen kämpfen für Jugendstilgebäude (Berliner Kurier)"
+        },
+        {
+          "url": "https://www.nd-aktuell.de/artikel/1192030.leerstand-das-geisterhaus-flora-jahre-leerstand-in-friedenau.html",
+          "titel": "Das Geisterhaus Flora: 21 Jahre Leerstand in Friedenau (nd-aktuell, 19.06.2025)"
+        },
+        {
+          "url": "https://www.tagesspiegel.de/berlin/geisterhaus-in-friedenau-gericht-weist-klage-der-eigentuemerin-ab/25169994.html",
+          "titel": "Geisterhaus in Friedenau: Berliner Gericht sieht auch bei Altfällen kein Recht auf Leerstand (Tagesspiegel, 30.10.2019)"
+        },
+        {
+          "url": "https://www.wem-gehoert-kreuzberg.de/index.php/presse/9564-tagesspiegel-19-06-2024-das-geisterhaus-von-berlin-friedenau-nach-jahrelangem-leerstand-und-verfall-tut-sich-nun-was",
+          "titel": "Das Geisterhaus von Berlin-Friedenau: Nach jahrelangem Leerstand und Verfall tut sich nun was (Tagesspiegel, 19.06.2024)"
+        },
+        {
+          "url": "https://www.tagesspiegel.de/berlin/bezirke/tempelhof-schoeneberg/wie-geht-es-weiter-mit-flora-treuhander-soll-geisterhaus-in-berlin-friedenau-retten-15016776.html",
+          "titel": "Wie geht es weiter mit „Flora“? Treuhänder soll Geisterhaus in Berlin-Friedenau retten (Tagesspiegel)"
+        }
+      ],
+      "verifiziert": true,
+      "konfidenz": "hoch"
+    },
+    {
+      "titel": "Schrottimmobilie Nogatstraße 1 / Kirchhofstraße 14-15, Neukölln",
+      "adresse": "Nogatstraße 1 / Kirchhofstraße 14-15, 12051 Berlin-Neukölln",
+      "bezirk": "Neukölln",
+      "status": "verwahrlost",
+      "beschreibung": "Das Eckhaus Nogatstraße 1 / Kirchhofstraße 14-15 im Körner-/Richardkiez (Neukölln) gilt seit mindestens 2020 als eine der bekanntesten Berliner \"Schrottimmobilien\". Presseberichte (Tagesspiegel, taz) dokumentieren Müll, Ungeziefer, Überbelegung und mutmaßlich illegale Geschäfte im Haus bei gleichzeitig überteuerter Vermietung insbesondere an rumänische Familien. Als Eigentümer wird der frühere CDU-Funktionär Thilo Peter (bis 2020 Vorstand CDU Charlottenburg-Nord, danach zurückgetreten) zusammen mit seinem Bruder genannt; das Bezirksamt Neukölln erklärte den Umgang mit Schrottimmobilien zur \"Chefsache\", ist als Behörde gegenüber dem Privateigentümer aber auf die Durchsetzung gesetzlicher Mindeststandards beschränkt. Ein Artikel des Berliner Mietervereins vom Januar 2025 (\"Nogatstraße 1 – Kündigungswelle im Schrotthaus\") deutet darauf hin, dass die Problematik bis mindestens 2025 fortbestand.",
+      "eigentuemer": "Thilo Peter (ehem. CDU-Funktionär, Vorstand CDU Charlottenburg-Nord bis 2020) gemeinsam mit seinem Bruder – laut Presseberichten (Tagesspiegel, taz); nicht durch Grundbuchauszug verifiziert.",
+      "leerstandSeit": "mind. seit ca. 2019/2020 als Problemimmobilie bekannt, Missstände laut Mieterverein-Bericht bis Anfang 2025 fortbestehend",
+      "wohneinheiten": null,
+      "massnahmen": "Bezirksamt Neukölln erklärte Schrottimmobilien 2021/2022 zur \"Chefsache\" (siehe Pressemitteilung des Bezirksamts); als Behörde bei Privateigentum aber nur eingeschränkte Eingriffsmöglichkeiten (Durchsetzung von Bau-, Ordnungs- und Hygienevorschriften). Konkrete Zweckentfremdungsverfahren oder Einsetzung eines Treuhänders für dieses spezifische Objekt sind in den gesichteten Quellen nicht belegt.",
+      "verifiziert": true,
+      "konfidenz": "hoch",
+      "lat": 52.4702278,
+      "lng": 13.4394156,
+      "quellen": [
+        {
+          "url": "https://www.tagesspiegel.de/berlin/bezirke/klagen-uber-katastrophale-situation-in-neukollner-schrottimmobilie-5131660.html",
+          "titel": "Müll, Ungeziefer, illegale Geschäfte: Klagen über katastrophale Situation in Neuköllner „Schrottimmobilie“ (Tagesspiegel)"
+        },
+        {
+          "url": "https://leute.tagesspiegel.de/neukoelln/macher/2021/05/05/170146/schrottimmobilie-in-der-nogatstrasse-cdu-will-nun-probleme-um-haus-eines-frueheren-cdu-funktionaers-loesen/",
+          "titel": "Schrottimmobilie in der Nogatstraße: CDU will nun Probleme um Haus eines früheren CDU-Funktionärs lösen (Tagesspiegel Leute Neukölln)"
+        },
+        {
+          "url": "https://www.tagesspiegel.de/berlin/nach-bericht-ueber-schrottimmobilien-in-berlin-vermieter-thilo-peter-legt-cdu-amt-in-charlottenburg-nieder/26084400.html",
+          "titel": "Nach Bericht über Elendshäuser in Berlin: Eigentümer von Problemimmobilien legt CDU-Amt in Charlottenburg nieder (Tagesspiegel)"
+        },
+        {
+          "url": "http://www.taz.de/!5443468/",
+          "titel": "taz-Artikel zur Schrottimmobilie Nogatstraße"
+        },
+        {
+          "url": "https://www.berliner-mieterverein.de/magazin/mmo/mietermagazin-0523.pdf",
+          "titel": "Berliner Mieterverein – MieterMagazin (Referenz auf 'Nogatstraße 1 – Kündigungswelle im Schrotthaus')"
+        },
+        {
+          "url": "https://de.wikipedia.org/wiki/Thilo_Peter",
+          "titel": "Thilo Peter – Wikipedia"
+        },
+        {
+          "url": "https://www.berlin.de/ba-neukoelln/aktuelles/pressemitteilungen/pressemitteilung.358720.php",
+          "titel": "Pressemitteilung Bezirksamt Neukölln (Link liefert 404, ggf. veraltete URL/verschoben)"
+        }
+      ]
+    },
+    {
+      "titel": "Verwahrlostes Haus Kameruner Straße 5 / Ecke Lüderitzstraße (heute Cornelius-Fredericks-Straße), Wedding",
+      "adresse": "Kameruner Straße 5, 13351 Berlin (Ecke Cornelius-Fredericks-Straße, ehem. Lüderitzstraße, Afrikanisches Viertel)",
+      "bezirk": "Mitte",
+      "status": "verwahrlost",
+      "beschreibung": "Das Eckhaus wurde im Mai 2018 von der Polizei mit rund 120 Beamten in Schutzanzügen geräumt (Rattenbefall, kein Wasser, Müllberge, überbelegte Zimmer für bis zu 700 Euro/Monat). Seit April 2018 steht das rund 45 Wohneinheiten umfassende Gebäude leer und verfällt sichtbar weiter (zerstörte Fenster, beschädigter Eingang). Das Bezirksamt Mitte hat 2024 eine Ersatzvornahme durchgesetzt und ein 1.200-seitiges Gutachten (Juli 2025) erzwungen; seit November 2025 laufen rund 45 Einzelanhörungen zu den Wohnungen als Vorstufe zu einem geplanten Treuhändermodell zur Zwangssanierung – ein von der Senatsverwaltung beobachteter Pilotfall. Der Eigentümer Santosh A., ein pensionierter Chefarzt, besitzt laut Presseberichten mehrere weitere verfallende Immobilien in Berlin (u.a. Friedenau, Wilmersdorf, Charlottenburg, Moabit, Lichterfelde).",
+      "eigentuemer": "Santosh A. (voller Name in Presseberichten aus Persönlichkeitsschutzgründen abgekürzt), pensionierter Chefarzt einer Klinik für Nuklearmedizin",
+      "leerstandSeit": "April 2018 (Räumung Mai 2018), Stand Januar 2026 weiterhin leerstehend",
+      "wohneinheiten": 45,
+      "massnahmen": "2018: Prüfung Zwangsverwaltung, Absicht Ankauf durch Wohnungsbaugesellschaft, Anwendung Zweckentfremdungsverbotsgesetz. 2020: Aufforderung zur Gutachtenvorlage. 2024: Ersatzvornahme durchgesetzt, Gutachtenkosten (ca. 30.000 Euro) beim Eigentümer beigetrieben. Juli 2025: 1.200-seitiges Gutachten vorgelegt. November 2025: Anhörungsverfahren für ca. 45 Wohnungen eingeleitet. Geplanter nächster Schritt: Einsetzung eines Treuhänders zur Zwangssanierung (Pilotprojekt, rechtliches Neuland laut Bezirksamt).",
+      "lat": 52.5513846,
+      "lng": 13.3478961,
+      "konfidenz": "hoch",
+      "verifiziert": true,
+      "quellen": [
+        {
+          "url": "https://www.entwicklungsstadt.de/leerstand-seit-2018-was-aus-dem-wohnhaus-in-der-kameruner-strasse-5-werden-soll/",
+          "titel": "Leerstand seit 2018: Was aus dem Wohnhaus in der Kameruner Straße 5 werden soll (entwicklungsstadt.de, 14. Januar 2026)"
+        },
+        {
+          "url": "https://leute.tagesspiegel.de/mitte/macher/2018/04/20/42285/bezirk-prueft-zwangsverwaltung-von-horrorhaus-in-der-kameruner-strasse/",
+          "titel": "Bezirk prüft Zwangsverwaltung von 'Horrorhaus' in der Kameruner Straße (Tagesspiegel LEUTE Mitte, 2018)"
+        },
+        {
+          "url": "https://www.berliner-zeitung.de/mensch-metropole/wedding-luederitzstrasse-eigentuemer-laesst-haus-verwahrlosen-bezirk-ist-machtlos-li.62579",
+          "titel": "Wedding Lüderitzstraße: Eigentümer lässt Haus verwahrlosen, Bezirk ist machtlos (Berliner Zeitung)"
+        },
+        {
+          "url": "https://www.berliner-kurier.de/berlin/polizei-und-justiz/muell--ratten--gestank-polizei-raeumt-ekelhaus-in-schutzanzuegen-und-atemmasken-30023994",
+          "titel": "Müll, Ratten, Gestank: Polizei räumt Ekelhaus in Schutzanzügen und Atemmasken (Berliner Kurier)"
+        },
+        {
+          "url": "https://www.tagesspiegel.de/gesellschaft/panorama/berlin-mitte-bezirk-will-horrorhaus-kaufen/21201436.html",
+          "titel": "Berlin-Mitte: Bezirk will 'Horrorhaus' kaufen (Tagesspiegel)"
+        },
+        {
+          "url": "https://www.tagesspiegel.de/berlin/polizei-justiz/prekaere-wohnsituation-in-berlin-unbewohnbar-polizei-raeumt-verwahrlostes-haus-in-wedding/21178608.html",
+          "titel": "Unbewohnbar: Polizei räumt verwahrlostes Haus in Wedding (Tagesspiegel)"
+        },
+        {
+          "url": "http://www.taz.de/!5443468/",
+          "titel": "Schrottimmobilien in Berlin: Ein dreckiges Geschäft (taz)"
+        },
+        {
+          "url": "https://weddingweiser.de/schrotthaeuser/",
+          "titel": "Verfall Kameruner Straße 5: Warten auf Sanierung (Weddingweiser)"
+        }
+      ]
+    },
+    {
+      "titel": "Ella-Kay-Heim, Kladow (Ruine abgerissen, Neubau-Grundstück liegt weiter brach)",
+      "adresse": "Ella-Kay-Straße / gegenüber Kladower Damm, 14089 Berlin-Kladow",
+      "bezirk": "Spandau",
+      "status": "saniert_oder_geloest",
+      "beschreibung": "Das ehemalige Heimgebäude (bis 2010 im Besitz des Bezirks Neukölln, ab 2017 Unterkunft für unbegleitete minderjährige Geflüchtete, seit Ende 2021 ungenutzt) verwilderte jahrelang als \"vergessene Ruine\". Anfang 2025 begannen Rodungsarbeiten, die rund 90 Jahre alte, stark baufällige Villa wurde inzwischen abgerissen. Laut Tagesspiegel-Bericht vom 16. Juni 2026 liegt das rund 20.000 m² große Grundstück jedoch weiterhin brach und ist \"verwaist und mit Unkraut bewachsen\"; die geplante Kita für 120 Kinder wurde etwa im Dezember 2025 aus dem Konzept gestrichen, die Bebauung mit Jugendclub und rund 70 Wohnungen für Landesbedienstete kommt nur schleppend voran und soll erst bis 2029/2030 abgeschlossen sein. Entwickelt wird das landeseigene Grundstück von der Berlinovo gemeinsam mit dem Bezirksamt Spandau.",
+      "eigentuemer": "Land Berlin, Entwicklung durch die landeseigene Berlinovo Immobilien Gesellschaft in Abstimmung mit dem Bezirksamt Spandau",
+      "leerstandSeit": "Gebäude ungenutzt seit Ende 2021 (zuvor ab 2017 Flüchtlingsunterkunft), zuvor bereits Verwahrlosung seit 2010; Grundstück nach Abriss der Villa (2025) weiterhin unbebaut/brachliegend Stand Juli 2026",
+      "wohneinheiten": null,
+      "massnahmen": "Kein Zweckentfremdungsverfahren/Treuhänder bekannt, da landeseigene Liegenschaft. Grundstücksübertragung an Berlinovo und Entwicklungskonzept bedurften Zustimmung des Abgeordnetenhauses. 2015 abgebrochenes Bieterverfahren; ab Anfang 2025 Rodung, danach Abriss der baufälligen Villa; Neubauprojekt (Jugendclub, Wohnungen) laut Stand Juni 2026 verzögert, Kita-Baustein gestrichen, Fertigstellung nun erst 2029/2030 avisiert.",
+      "lat": 52.4559751,
+      "lng": 13.1469648,
+      "konfidenz": "mittel",
+      "verifiziert": true,
+      "quellen": [
+        {
+          "url": "https://www.tagesspiegel.de/berlin/bezirke/spandau/weckt-dornroschen-neuer-baustart-fur-berliner-landesimmobilie-in-bester-lage-15718048.html",
+          "titel": "Weckt Dornröschen: Neuer Baustart für Berliner Landesimmobilie in bester Lage (Tagesspiegel, 16.06.2026)"
+        },
+        {
+          "url": "https://www.tagesspiegel.de/berlin/bezirke/kettensagen-in-berlin-kladow-nach-jahrelanger-debatte-wird-am-ella-kay-heim-gerodet-13190404.html",
+          "titel": "Kettensägen in Berlin-Kladow: Nach jahrelanger Debatte wird am Ella-Kay-Heim gerodet"
+        },
+        {
+          "url": "https://www.tagesspiegel.de/berlin/bezirke/schrottimmobilie-in-bester-berlin-lage-so-werden-abriss-und-rodung-2025-am-ella-kay-heim-geplant-13140823.html",
+          "titel": "Schrottimmobilie in bester Berlin-Lage: So werden Abriss und Rodung 2025 am Ella-Kay-Heim geplant"
+        },
+        {
+          "url": "https://www.berlin.de/ba-spandau/aktuelles/pressemitteilungen/pressemitteilung.1322063.php",
+          "titel": "Berlinovo und Bezirksamt entwickeln das Ella-Kay-Heim (Berlin.de, Bezirksamt Spandau)"
+        },
+        {
+          "url": "https://www.berliner-woche.de/kladow/c-bauen/bieterverfahren-zum-ella-kay-heim-wurde-abgebrochen_a59621",
+          "titel": "Bieterverfahren zum Ella-Kay-Heim wurde abgebrochen (Berliner Woche)"
+        },
+        {
+          "url": "https://fragdenstaat.de/anfrage/rechtstrager-ella-kay-heim-in-berlin-kladow/",
+          "titel": "Rechtsträger Ella-Kay-Heim in Berlin-Kladow (FragDenStaat-Anfrage)"
+        },
+        {
+          "url": "https://entwicklungsstadt.de/platz-fuer-neues-rodung-des-ella-kay-heims-beginnt-2025/",
+          "titel": "Platz für Neues: Rodung des Ella-Kay-Heims beginnt 2025 (entwicklungsstadt.de)"
+        }
+      ]
+    },
+    {
+      "titel": "Hafenplatz-Häuser Kreuzberg (Hedera-Gruppe / Gamma Invest, Ioannis Moraitis)",
+      "adresse": "Hafenplatz 5-7, Köthener Straße 28-33, Bernburger Straße 20-21, 10963 Berlin",
+      "bezirk": "Friedrichshain-Kreuzberg",
+      "status": "verwahrlost",
+      "beschreibung": "Das Pyramiden-Wohnensemble am Hafenplatz mit rund 720 Wohneinheiten (ca. 400-900 Bewohner, teils Geflüchtete) gilt laut Baustadtrat als \"am Rande der Unbewohnbarkeit\": defekte Aufzüge, marode Heizung ohne Wartung durch Fachfirmen. Eigentümerin ist die Projektgesellschaft Gamma Invest Berlin GmbH aus der Hedera-Bauwert-Gruppe um Ioannis Moraitis, gegen den und drei Hedera-Projektgesellschaften mehrere Insolvenzverfahren laufen; im März 2026 meldete das Amtsgericht Charlottenburg ein vorläufiges Insolvenzverfahren gegen Gamma Invest. Der Bezirk verhinderte 2025 mit einer Vorauszahlung von 70.000 Euro eine Wassersperre, leitete eine Ersatzvornahme ein und bereitet eine vollständige Treuhänderschaft vor; im November 2025 erging eine Erhaltungsanordnung gegen den geplanten Abriss. Das Finanzamt Friedrichshain-Kreuzberg hat wegen unbezahlter Grundsteuer drei Zwangsvollstreckungsverfahren eingeleitet.",
+      "eigentuemer": "Gamma Invest Berlin GmbH (Hedera Bauwert-Gruppe), Geschäftsführer/Investor Ioannis Moraitis",
+      "leerstandSeit": "seit ca. 2021 (Kauf durch Gamma Invest) zunehmende Verwahrlosung; akute Krise seit Sommer 2025",
+      "wohneinheiten": 720,
+      "massnahmen": "Bezirk zahlte 70.000 Euro Wasserrechnung vor (Sommer/Spätsommer 2025), leitete Ersatzvornahme ein, weist Mieter an, Nebenkosten auf Treuhandkonto zu zahlen, prüft/bereitet vollständige Treuhänderschaft vor; Erhaltungsanordnung gegen Abriss (November 2025); Finanzamt Friedrichshain-Kreuzberg hat drei Zwangsvollstreckungsverfahren wegen Grundsteuerrückständen eingeleitet; Amtsgericht Charlottenburg eröffnete im März 2026 vorläufiges Insolvenzverfahren gegen Projektgesellschaft Gamma Invest Berlin GmbH.",
+      "quellen": [
+        {
+          "url": "https://www.tagesspiegel.de/berlin/berliner-wirtschaft/das-haus-steht-am-rande-der-unbewohnbarkeit-hafenplatz-hauser-in-berlin-kreuzberg-zwischen-treuhanderschaft-und-zwangsversteigerung-15108689.html",
+          "titel": "Das Haus steht am Rande der Unbewohnbarkeit - Tagesspiegel"
+        },
+        {
+          "url": "https://www.tagesspiegel.de/berlin/berliner-wirtschaft/projektgesellschaft-fur-kreuzberger-hafenplatz-wahrscheinlich-insolvent-finanzamt-hat-zwangsvollstreckung-beantragt-15368182.html",
+          "titel": "Projektgesellschaft für Kreuzberger Hafenplatz wahrscheinlich insolvent - Tagesspiegel (17.03.2026)"
+        },
+        {
+          "url": "https://taz.de/Immobilieninvestor-Ioannis-Moraitis/!6018051/",
+          "titel": "Immobilieninvestor Ioannis Moraitis: Untergang am Hafenplatz - taz"
+        },
+        {
+          "url": "https://www.iz.de/projekte/news/-aukera-stellt-insolvenzantrag-gegen-hafenplatz-gesellschaft-von-hedera-2000042299",
+          "titel": "Aukera stellt Insolvenzantrag gegen Hafenplatz-Gesellschaft von Hedera - Immobilien Zeitung"
+        },
+        {
+          "url": "https://www.nd-aktuell.de/artikel/1186796.immobilienspekulation-in-berlin-hafenplatz-wie-wohnraum-in-kreuzberg-zu-schrott-gefahren-wird.html",
+          "titel": "Immobilienspekulation in Berlin - Hafenplatz: Wie Wohnraum in Kreuzberg zu Schrott gefahren wird - nd-aktuell"
+        },
+        {
+          "url": "https://www.berlin.de/ba-friedrichshain-kreuzberg/aktuelles/pressemitteilungen/2024/pressemitteilung.1457263.php",
+          "titel": "Priorität für Mieter*innenschutz am Hafenplatz - Pressemitteilung Bezirksamt Friedrichshain-Kreuzberg"
+        }
+      ],
+      "verifiziert": true,
+      "konfidenz": "hoch",
+      "lat": 52.503711,
+      "lng": 13.3773614
+    },
+    {
+      "titel": "Ehem. Geisterhaus Lichtenrader Damm 241 — inzwischen abgerissen, Neubau im Bau",
+      "adresse": "Lichtenrader Damm 241 (heute Teil von Lichtenrader Damm 227/241), 12309 Berlin (Lichtenrade)",
+      "bezirk": "Tempelhof-Schöneberg",
+      "status": "saniert_oder_geloest",
+      "beschreibung": "Das zweigeschossige Wohnhaus stand seit 1992 leer und verfiel jahrzehntelang (bröckelnde Fassade, notdürftig gesichertes Dach, einsturzgefährdeter Seiteneingang). Der Investor Bonava erwarb das rund 6.000 m² große Areal (Lichtenrader Damm 227/241) und begann im Frühjahr 2025 mit dem Abriss des Gebäudes für das Neubauprojekt \"Lichtenrader Bogen\" (79 Eigentumswohnungen plus 2 Gewerbeeinheiten, davon 55 Mietwohnungen an die landeseigene degewo verkauft). Presseberichte vom Dezember 2025 und Mai 2026 belegen, dass die Baustelle inzwischen in der Hochbauphase ist (Kran, aufsteigende Gebäudekörper); Bezug ab Mitte 2027, Gesamtfertigstellung Ende 2028. Zum Stichtag 3. Juli 2026 handelt es sich somit nicht mehr um einen Leerstand/eine Ruine, sondern um eine aktive Neubau-Baustelle.",
+      "eigentuemer": "Bonava Deutschland GmbH (Investor/Vorhabenträger seit Grundstückserwerb; ursprünglicher Eigentümer der Ruine in Quellen nicht namentlich genannt)",
+      "leerstandSeit": "1992 bis Abriss Frühjahr 2025 (ca. 33 Jahre Leerstand, inzwischen beendet)",
+      "wohneinheiten": 134,
+      "massnahmen": "Kein dokumentiertes Zweckentfremdungsverfahren oder Treuhänderbestellung in den verfügbaren Quellen; Bebauungsplan 7-98VE (2019) fuer das Areal Lichtenrader Damm 227, 229/241, 243/251; Grundstücksverkauf an Bonava, Abriss der Ruine Frühjahr 2025, seither reguläre Bautätigkeit.",
+      "lat": 52.3908615,
+      "lng": 13.4072461,
+      "konfidenz": "hoch",
+      "verifiziert": true,
+      "quellen": [
+        {
+          "url": "https://www.zeit-fuer-berlin.de/ruine-lichtenrader-damm/",
+          "titel": "Das Geisterhaus vom Lichtenrader Damm - Zeit-fuer-Berlin.de"
+        },
+        {
+          "url": "https://mein-berlin.net/berlin/tempelhof-schoeneberg/geisterhaus-am-lichtenrader-damm-geschichte-und-neubauplaene-in-berlin",
+          "titel": "Geisterhaus am Lichtenrader Damm: Geschichte und Neubaupläne in Berlin"
+        },
+        {
+          "url": "https://www.bonava.de/immobilien/berlin/lichtenrade/lichtenrader-bogen",
+          "titel": "Lichtenrader Bogen - Neubau in Lichtenrade - Bonava"
+        },
+        {
+          "url": "https://www.bonava.de/ueber-uns/presse/pressemitteilungen/2025/12/bonava-startet-beim-wohnquartier-in-lichtenrade-in-die-hochbauphase",
+          "titel": "Bonava startet beim Wohnquartier in Lichtenrade in die Hochbauphase (11.12.2025)"
+        },
+        {
+          "url": "https://www.entwicklungsstadt.de/grosskran-praegt-baustelle-wohnquartier-in-lichtenrade-nimmt-form-an/",
+          "titel": "Großkran prägt Baustelle: Wohnquartier in Lichtenrade nimmt Form an (10.05.2026)"
+        },
+        {
+          "url": "https://www.entwicklungsstadt.de/lichtenrader-bogen-degewo-kauft-55-mietwohnungen-baustart-noch-anfang-2026/",
+          "titel": "Lichtenrader Bogen: degewo baut Bestand im Berliner Süden aus"
+        },
+        {
+          "url": "https://hierbautberlin.de/map?details=2763&detailsType=geo_item",
+          "titel": "Hier Baut Berlin - B-Plan 7-98VE Lichtenrader Damm 227, 229/241, 243/251"
+        }
+      ]
+    },
+    {
+      "titel": "Geisterhaus Hasenheide 119 (mittlerweile saniert – Nena Apartments)",
+      "adresse": "Hasenheide 119, 10967 Berlin",
+      "bezirk": "Neukölln",
+      "status": "saniert_oder_geloest",
+      "beschreibung": "Das viergeschossige Wohnhaus mit ca. 25 Wohnungen (~2500 qm) direkt am Hermannplatz stand seit spätestens 2012 leer und war seit 2013 auf Leerstandsmelder.de gelistet; Eigentümerin war zuletzt die Familie Barta. 2015 wurde eine Zweckentfremdungsanzeige beim Bezirksamt Neukölln gestellt, danach vermarktete die Hiva Hochbau GmbH das Gebäude als \"Boardinghouse\"-Umbauprojekt mit rund 125 möblierten Apartments. Das Objekt ist inzwischen fertiggestellt und wird als \"Nena Apartments Hermannplatz\" (Aparthotel/Serviced Apartments) an derselben Adresse aktiv vermietet und beworben. Der Fall ist damit als gelöst/saniert einzustufen und sollte im Tracker nicht mehr als aktueller Leerstand geführt werden.",
+      "eigentuemer": "Familie Barta (bis mindestens 2015/2016 im Alleineigentum der Witwe von Hans Barta); spätere/aktuelle Eigentümerverhältnisse nach Verkauf/Umbau durch Hiva Hochbau GmbH nicht mit Primärquelle belegt",
+      "leerstandSeit": "2012–ca. 2018/2019 (seither umgebaut und in Betrieb als Nena Apartments)",
+      "wohneinheiten": 25,
+      "massnahmen": "Herbst 2015 Zweckentfremdungsanzeige beim Bezirksamt Neukölln; Eigentümerin trug Verkaufsabsicht ins Grundbuch ein; anschließend Umbau/Vermarktung durch Hiva Hochbau GmbH als Boardinghouse mit ca. 125 möblierten Apartments (kein fester Zeitpunkt der Fertigstellung mit Primärquelle belegt, jedoch heute als Nena Apartments in Betrieb)",
+      "lat": 52.4862488,
+      "lng": 13.4238853,
+      "konfidenz": "mittel",
+      "verifiziert": true,
+      "quellen": [
+        {
+          "url": "https://facettenneukoelln.wordpress.com/2016/02/07/geisterhaus_hasenheide-leerstand-schrottimmobilien-neukoelln/",
+          "titel": "Das Erbe der Bartas | FACETTEN-Magazin Neukölln"
+        },
+        {
+          "url": "https://reportagenschreiber.com/2016/02/29/das-geisterhaus-vom-hermannplatz/",
+          "titel": "Das Geisterhaus vom Hermannplatz – Karl Grünberg"
+        },
+        {
+          "url": "https://mobil.berliner-kurier.de/berlin/kiez---stadt/seit-vier-jahren-leer-das-geisterhaus-vom-hermannplatz--23492508",
+          "titel": "Seit vier Jahren leer: Das Geisterhaus vom Hermannplatz | Berliner Kurier"
+        },
+        {
+          "url": "http://www.mietenbuendnis.de/leerstand-hasenheide-119/",
+          "titel": "Leerstand Hasenheide 119 | Mietenbündnis Neukölln"
+        },
+        {
+          "url": "https://www.nena-apartments.de/en/locations/berlin/hermannplatz/",
+          "titel": "Nena Hermannplatz - Nena Apartments (aktueller Betrieb am Standort Hasenheide 119)"
+        }
+      ]
+    },
+    {
+      "titel": "Ex-Hotel Georghof",
+      "adresse": "Gürtelstraße 39-41, 10247 Berlin",
+      "bezirk": "Friedrichshain-Kreuzberg",
+      "lat": 52.512082,
+      "lng": 13.475574,
+      "status": "verwahrlost",
+      "beschreibung": "Das ehemalige Hotel/Gästehaus Georghof an der Gürtelstraße, das bis 2017 mit über 200 Zimmern betrieben und danach zeitweise als Notunterkunft für Geflüchtete und Wohnungslose genutzt wurde, steht laut übereinstimmenden Presseberichten seit mindestens 2020, nach anderen Angaben spätestens seit 2022, leer und zunehmend verwahrlost. Der Gebäudekomplex befindet sich in Privatbesitz mehrerer Miteigentümer, zwischen denen es laut Berichterstattung familiäre Konflikte und einen mehrjährigen Gerichtsstreit gab; ein Vorschlag Ende 2019/Anfang 2020, das Gebäude sozial zu nutzen, wurde nicht umgesetzt. Presseberichte vom April 2026 beschreiben eine sich verschärfende Situation mit Müllansammlungen im Hinterhof, Rattenbefall und teils illegaler Nutzung durch Dritte; das Bezirksamt Friedrichshain-Kreuzberg sieht mangels akuter Gefahr und wegen des Privateigentums nur begrenzte Eingriffsmöglichkeiten und verweist die Müllbeseitigung an die Eigentümer.",
+      "eigentuemer": "Nicht namentlich bekannt; laut Berichten mehrere private Miteigentümer/Erbengemeinschaft mit internen Streitigkeiten",
+      "leerstandSeit": "2020 (nach anderen Quellenangaben spätestens 2022), Zustand hält mindestens bis April 2026 an",
+      "wohneinheiten": 60,
+      "massnahmen": "Kein Zweckentfremdungsverfahren oder Treuhänder öffentlich dokumentiert; Bezirksamt Friedrichshain-Kreuzberg verweist auf begrenzte Eingriffsmöglichkeiten bei Privateigentum ohne akute Gefahrenlage, Müllbeseitigung obliegt laut Bezirksamt den Eigentümern; Gerichtsstreit zwischen Miteigentümern lief über mehrere Jahre",
+      "verifiziert": true,
+      "konfidenz": "hoch",
+      "quellen": [
+        {
+          "url": "https://www.tagesspiegel.de/berlin/bezirke/gerichtsstreit-um-gefluchtete-warum-ein-hotel-mitten-in-friedrichshain-seit-jahren-leersteht-12053696.html",
+          "titel": "Gerichtsstreit um Geflüchtete: Warum ein Hotel mitten in Friedrichshain seit Jahren leersteht (Tagesspiegel, 19.07.2024)"
+        },
+        {
+          "url": "https://www.berlin-live.de/freizeit/erlebnisse/lost-places-berlin-friedrichshain-georghof-guertelstrasse-g-id173697.html",
+          "titel": "Lost Places in Berlin: Hotel in bester Lage wird zum Geisterhaus (berlin-live.de)"
+        },
+        {
+          "url": "https://www.tagesspiegel.de/berlin/bezirke/friedrichshain-kreuzberg/riesige-mullhalde-an-der-ringbahn-lasst-fahrgaste-staunen-wir-machen-uns-grosse-sorgen--berliner-hotelareal-verkommt-seit-funf-jahren-15520436.html",
+          "titel": "Riesige Müllhalde an der Ringbahn... Berliner Hotelareal verkommt seit fünf Jahren (Tagesspiegel, 27.04.2026)"
+        },
+        {
+          "url": "https://www.berliner-kurier.de/berlin/verlassenes-hotel-verfaellt-und-wird-zur-muellkippe-li.10031627",
+          "titel": "Verlassenes Hotel verfällt und wird zur Müllkippe (Berliner Kurier, 21.04.2026)"
+        }
+      ]
+    },
+    {
+      "titel": "Geisterhaus Lichtenrader Damm (inzwischen abgerissen – Neubau im Bau)",
+      "adresse": "Lichtenrader Damm 241, 12305 Berlin",
+      "bezirk": "Tempelhof-Schöneberg",
+      "status": "saniert_oder_geloest",
+      "beschreibung": "Das seit 1992 leerstehende, stark verfallene Einfamilienhaus (1930er-Jahre-Bau, Dach provisorisch gesichert, bröckelnde Fassade, einsturzgefährdeter Eingang) stand auf einem Grundstück, das Teil des Bebauungsplans 7-98 VE für die Grundstücke Lichtenrader Damm 227, 229/241 und 243/251 wurde. Investor Bonava hat das rund 6.000 m² große Areal erworben und errichtet dort das Wohnquartier \"Lichtenrader Bogen\" mit 79 Eigentumswohnungen und 2 Gewerbeeinheiten sowie 55 Mietwohnungen für die degewo. Die baureifmachenden Maßnahmen (inkl. Abriss der Bestandsgebäude) sind abgeschlossen; seit Dezember 2025 läuft die Hochbauphase, im Juli 2026 ist die Baustelle mit Baukran und sichtbarem Rohbaufortschritt aktiv. Das Geisterhaus existiert damit nicht mehr; erste Bezüge werden für Mitte 2027, die Gesamtfertigstellung für Ende 2028 erwartet.",
+      "lat": 52.3908615,
+      "lng": 13.4072461,
+      "eigentuemer": "Ursprünglicher Eigentümer des Altbaus nicht namentlich bekannt/veröffentlicht. Areal inzwischen im Eigentum von Bonava (Projektentwickler \"Lichtenrader Bogen\"); 55 Mietwohnungen darin gehen an die degewo.",
+      "leerstandSeit": "1992 bis ca. 2024/2025 (Abriss im Zuge der Baufeldfreimachung für \"Lichtenrader Bogen\")",
+      "wohneinheiten": 1,
+      "massnahmen": "Kein Zweckentfremdungsverfahren o.ä. dokumentiert. Stattdessen regulärer Planungsweg: Bebauungsplan 7-98 VE (vorhabenbezogen) 2019 öffentlich vorgestellt/ausgelegt; Grundstücksverkauf an Investor Bonava, der das Areal seit Ende 2025 bebaut (Hochbauphase seit Dezember 2025, Verkaufsstart 1. Bauabschnitt im Juni, weitgehend verkauft; degewo übernimmt 55 Mietwohnungen der neuen Anlage). Ergebnis: Neubau mit 79 Eigentums- und 55 Mietwohnungen ersetzt den Altbau.",
+      "verifiziert": true,
+      "konfidenz": "hoch",
+      "quellen": [
+        {
+          "url": "https://www.zeit-fuer-berlin.de/ruine-lichtenrader-damm/",
+          "titel": "Das Geisterhaus vom Lichtenrader Damm - Zeit-fuer-Berlin.de"
+        },
+        {
+          "url": "https://mein-berlin.net/berlin/tempelhof-schoeneberg/geisterhaus-am-lichtenrader-damm-geschichte-und-neubauplaene-in-berlin",
+          "titel": "Geisterhaus am Lichtenrader Damm: Geschichte und Neubaupläne in Berlin"
+        },
+        {
+          "url": "https://hierbautberlin.de/map?details=2763&detailsType=geo_item",
+          "titel": "Hier Baut Berlin - Bebauungsplan 7-98 VE für Lichtenrader Damm 227, 229/241 und 243/251"
+        },
+        {
+          "url": "https://www.bonava.de/ueber-uns/presse/pressemitteilungen/2025/12/bonava-startet-beim-wohnquartier-in-lichtenrade-in-die-hochbauphase",
+          "titel": "Bonava startet beim Wohnquartier in Lichtenrade in die Hochbauphase (Dez. 2025)"
+        },
+        {
+          "url": "https://www.entwicklungsstadt.de/grosskran-praegt-baustelle-wohnquartier-in-lichtenrade-nimmt-form-an/",
+          "titel": "Großkran prägt Baustelle: Wohnquartier in Lichtenrade nimmt Form an (Juli 2026)"
+        },
+        {
+          "url": "https://www.bonava.de/immobilien/berlin/lichtenrade/lichtenrader-bogen",
+          "titel": "Lichtenrader Bogen - Neubau in Lichtenrade - Bonava"
+        }
+      ]
+    },
+    {
+      "titel": "Habersaathstraße 40-48 (Block, u.a. Nr. 46)",
+      "adresse": "Habersaathstraße 40-48, 10115 Berlin",
+      "bezirk": "Mitte",
+      "lat": 52.5321754,
+      "lng": 13.3788118,
+      "status": "teilleerstand",
+      "beschreibung": "Das ehemalige Schwesternwohnheim der Charité (Baujahr 1983, ca. 106 Wohnungen) wurde 2006 vom Land Berlin privatisiert und 2017 für rund 22 Millionen Euro an die Arcadia Estates Habersaathstraße 40-48 GmbH (Andreas Piechotta) verkauft. Nach jahrelangem spekulativem Leerstand, einer Besetzung durch Wohnungslose Ende 2021 und einem Zweckentfremdungs-/Räumungsstreit erteilte der Bezirk Mitte 2024 eine Abrissgenehmigung mit der Auflage, Ersatzwohnungen im Neubau (91 Wohnungen geplant) zu vergünstigten Mieten (zunächst 7,92 Euro/qm für Alt-Mietparteien, später 11,50-16,50 Euro/qm für den regulären Neubau) bereitzustellen. Am 20. Oktober 2025 räumte die Polizei mit rund 130 Einsatzkräften zwölf noch besetzte bzw. vertragslose Wohnungen; der Komplex ist seither teils leer, teils beschädigt/verwüstet, der schrittweise Abriss bei laufendem Neubau ist im Gange, weitere Räumungen waren zum Zeitpunkt der Berichterstattung angekündigt.",
+      "eigentuemer": "Arcadia Estates Habersaathstraße 40-48 GmbH (Geschäftsführer/Investor: Andreas Piechotta), Erwerb 2017",
+      "leerstandSeit": "2017/2020 (spekulativer Leerstand, verschärft ab 2020; Teilbesetzung ab Dezember 2021; Teilräumung Oktober 2025)",
+      "wohneinheiten": 106,
+      "massnahmen": "Bezirksamt Mitte genehmigte 2024 den Abriss unter Auflage von Ersatzwohnungen im Neubau zu vergünstigten Mieten (Vereinbarung Bezirk-Eigentümer, teils als \"Papageienplatte\"-Deal bezeichnet); polizeiliche Räumung von 12 Wohnungen am 20.10.2025 zur Durchsetzung von Räumungstiteln; geplanter schrittweiser Abriss der fünf Gebäudeteile parallel zum Neubau (91 Wohnungen plus Tiefgarage geplant).",
+      "verifiziert": true,
+      "konfidenz": "hoch",
+      "quellen": [
+        {
+          "url": "https://www.nd-aktuell.de/artikel/1194870.obdachlosigkeit-habersaathstrasse-polizei-raeumt-zwoelf-wohnungen-in-mitte.html",
+          "titel": "Habersaathstraße: Polizei räumt zwölf Wohnungen in Mitte (nd-aktuell, Okt. 2025)"
+        },
+        {
+          "url": "https://www.nd-aktuell.de/artikel/1184737.soziale-stadt-berlin-mitte-bahn-frei-fuer-den-abriss-der-habersaathstrasse.html",
+          "titel": "Bahn frei für den Abriss der Habersaathstraße (nd-aktuell)"
+        },
+        {
+          "url": "https://www.berliner-zeitung.de/mensch-metropole/habersaathstrasse-berlin-mitte-abriss-beschlossen-obdachlose-li.241182",
+          "titel": "Habersaathstraße: Haus darf abgerissen werden (Berliner Zeitung)"
+        },
+        {
+          "url": "https://habersaath46.squat.net/2024/09/23/zur-einigung-zwischen-bezirk-und-spekulant-der-habersaathstr-40a-48/",
+          "titel": "Zur Einigung zwischen Bezirk und Spekulant der Habersaathstr. 40a-48"
+        },
+        {
+          "url": "https://entwicklungsstadt.de/habersaathstrasse-eigentuemer-darf-wohnhaus-in-mitte-abreissen/",
+          "titel": "Habersaathstraße: Eigentümer darf Wohnhaus in Mitte abreissen"
+        },
+        {
+          "url": "https://taz.de/Raeumung-der-Habersaathstrasse-in-Berlin/!6117992/",
+          "titel": "Räumung der Habersaathstraße in Berlin (taz)"
+        }
+      ]
+    },
+    {
+      "titel": "Leerstand Suarezstraße 24-25 (inzwischen Abriss/Neubau)",
+      "adresse": "Suarezstraße 24-25, 14057 Berlin",
+      "bezirk": "Charlottenburg-Wilmersdorf",
+      "lat": 52.5065876,
+      "lng": 13.2948821,
+      "status": "saniert_oder_geloest",
+      "beschreibung": "Das 1960 errichtete sechsgeschossige Mietshaus mit ursprünglich 30 Wohnungen stand jahrelang leer und wurde 2015 im Tagesspiegel-Checkpoint-\"Geisterhaus-Quartett\" (Kategorie \"Zustand\") als eines der 16 gruseligsten Leerstands-Objekte Berlins vorgestellt. Der Eigentümer wollte das Gebäude schon seit mindestens 2018 abreißen; das Bezirksamt Charlottenburg-Wilmersdorf untersagte dies zunächst unter Verweis auf Zweckentfremdungsrecht (Mietobergrenze 7,92 Euro/m² für Ersatzwohnraum), das Verwaltungsgericht Berlin kippte dieses Verbot jedoch 2019 und erlaubte den Ersatzneubau mit 60 statt 30 Wohnungen. In der zweiten Jahreshälfte 2024 genehmigte der Bezirk endgültig Abriss und Neubau (56 Wohnungen plus Gewerbe); der Abriss war Anfang 2025 im Gange. Das Objekt ist damit kein aktueller \"Geisterhaus\"-Leerstand mehr, sondern ein abgeschlossener bzw. in Neubau befindlicher Fall.",
+      "eigentuemer": "In den ausgewerteten Quellen namentlich nicht genannt (nur als \"Investor\"/\"Eigentümer\" bezeichnet)",
+      "leerstandSeit": "mind. seit ca. 2015 (Geisterhaus-Quartett), Streit um Abriss seit 2018; Abriss/Neubau ab 2024/2025",
+      "wohneinheiten": 30,
+      "massnahmen": "Bezirksamt Charlottenburg-Wilmersdorf untersagte Abriss zunächst unter Berufung auf Zweckentfremdungsverbot-Verordnung (Mietobergrenze für Ersatzwohnraum von 7,92 Euro/m²); Verwaltungsgericht Berlin kippte dieses Verbot 2019 (Berufung zum Oberverwaltungsgericht zugelassen); Bezirk genehmigte Abriss und Neubau (56 WE + Gewerbe) in zweiter Jahreshälfte 2024; Abriss lief Anfang 2025.",
+      "verifiziert": true,
+      "konfidenz": "hoch",
+      "quellen": [
+        {
+          "url": "https://checkpoint.tagesspiegel.de/langmeldung/5f8bVNV1vUET4O5xrbp2nP",
+          "titel": "Berliner Geisterhaus-Quartett: das Haus in der Suarezstraße 24-25 - Tagesspiegel Checkpoint"
+        },
+        {
+          "url": "https://www.tagesspiegel.de/berlin/das-berliner-geisterhaus-quartett-warum-wohnungen-in-top-lagen-leer-stehen-12615968.html",
+          "titel": "Das Berliner Geisterhaus-Quartett: Das sind die gruseligsten Wohnhaus-Leerstände der Stadt"
+        },
+        {
+          "url": "https://www.tagesspiegel.de/berlin/bezirke/berliner-wohnungspolitik-investor-reisst-miethaus-in-charlottenburg-nach-langem-streit-mit-den-amtern-ab-13000330.html",
+          "titel": "Berliner Wohnungspolitik: Investor reißt Mietshaus in Charlottenburg nach langem Streit mit den Ämtern ab"
+        },
+        {
+          "url": "https://leute.tagesspiegel.de/charlottenburg-wilmersdorf/macher/2019/08/30/93555/eigentuemer-darf-mietshaus-abreissen/",
+          "titel": "Eigentümer darf Mietshaus abreißen - Tagesspiegel LEUTE Charlottenburg-Wilmersdorf"
+        },
+        {
+          "url": "https://leute.tagesspiegel.de/charlottenburg-wilmersdorf/macher/2018/02/23/35808/wohnhaus-in-der-suarezstrasse-steht-vor-dem-abriss",
+          "titel": "Wohnhaus in der Suarezstraße steht vor dem Abriss - Tagesspiegel LEUTE"
+        },
+        {
+          "url": "https://hierbautberlin.de/map?details=579190&detailsType=geo_item",
+          "titel": "Hier Baut Berlin - Abriss und Neubau Suarezstraße 24-25"
+        }
+      ]
+    },
+    {
+      "titel": "Leerstand Krüllsstraße 12 (Alt-Treptow, \"Geisterhaus\")",
+      "adresse": "Krüllsstraße 12, 12435 Berlin",
+      "bezirk": "Treptow-Köpenick",
+      "lat": 52.492053,
+      "lng": 13.4471112,
+      "status": "spekulationsleerstand",
+      "eigentuemer": "Gijora (Dr. Alon) Padovicz / Padovicz-Unternehmensgruppe (mehrfach unabhängig in Medien- und Watchblog-Quellen genannt, u.a. padowatch.noblogs.org und nd-aktuell.de)",
+      "leerstandSeit": "ca. 2015 (Berichte sprechen 2020/2021 von \"seit sechs Jahren\", DIE LINKE 2024 von \"acht Jahren\" seit erster Meldung an das Bezirksamt)",
+      "wohneinheiten": 19,
+      "massnahmen": "Bezirksamt Treptow-Köpenick führt seit ca. 2018/2019 ein Verfahren nach dem Berliner Zweckentfremdungsverbotsgesetz gegen den Eigentümer. Vom Eigentümer eingereichte Modernisierungs-/Bauanträge (u.a. November 2018) wurden vom Amt als unvollständig bzw. nicht genehmigungsfähig bewertet. DIE LINKE Treptow-Köpenick stellte 2021 einen BVV-Antrag zur beschleunigten Bearbeitung von Zweckentfremdungsfällen. Laut Bezirksamt sollten die Wohnungen spätestens bis Juli/Juni 2024 wieder vermietet sein; ein Abschlussbericht des Bezirksamts nannte diverse Verzögerungsgründe (u.a. fehlerhaft eingereichte Unterlagen). Konkrete Bußgelder oder ein eingesetzter Treuhänder sind in den gesichteten Quellen nicht dokumentiert. Aktuelle (2025/2026) Bestätigung einer abgeschlossenen Sanierung wurde nicht gefunden.",
+      "beschreibung": "Das fünfgeschossige Wohnhaus in der Krüllsstraße 12 (Kunger Kiez, Alt-Treptow) steht seit rund 2015 größtenteils leer; 2020 waren 16 von 19 Wohnungen unbewohnt, betroffene Mieter berichteten von Schwarzschimmelbefall. Eigentümer ist laut mehreren unabhängigen Quellen (Fraktion DIE LINKE, Padovicz-Watchblog, nd-aktuell) Gijora/Alon Padovicz bzw. die Padovicz-Unternehmensgruppe, die 2017 eine Modernisierung ankündigte, seither aber wiederholt unvollständige Bauanträge einreichte. Das Bezirksamt Treptow-Köpenick verfolgt den Fall seit Jahren im Rahmen des Zweckentfremdungsverbotsgesetzes; laut BVV-Fraktion DIE LINKE dauerte die Beseitigung des Leerstands \"acht Jahre\", mit einer vom Amt gesetzten Frist zur Wiedervermietung bis Mitte 2024. Das Haus ist zudem als Karte im Tagesspiegel-\"Geisterhaus-Quartett\" in der Kategorie \"Zustand\" gelistet. Ein Beleg für eine abgeschlossene Sanierung liegt nicht vor, weshalb der Fall weiterhin als ungelöster Spekulationsleerstand einzustufen ist.",
+      "quellen": [
+        {
+          "url": "https://www.linksfraktion-treptow-koepenick.de/aktuelles/detail/news/leerstand-in-der-kruellstrasse-eigentuemer-spekuliert-und-spielt-auf-zeit/",
+          "titel": "Leerstand in der Krüllstraße: Eigentümer spekuliert und spielt auf Zeit (Fraktion DIE LINKE BVV Treptow-Köpenick, 8.11.2020)"
+        },
+        {
+          "url": "https://checkpoint.tagesspiegel.de/langmeldung/2iv5bxPkZSaLZ7N1Rdbkwf",
+          "titel": "Berliner Geisterhaus-Quartett! Spielkarte (16/16): das Wohnhaus in der Krüllsstraße 12 - Tagesspiegel Checkpoint"
+        },
+        {
+          "url": "https://www.dielinke-treptow-koepenick.de/politik/aktuelles/detail/news/beseitigung-von-wohnungsleerstand-dauert-acht-jahre-mehr-personal-im-amt-fuer-schnellere-konsequenze/",
+          "titel": "Beseitigung von Wohnungsleerstand dauert acht Jahre – mehr Personal im Amt für schnellere Konsequenzen nötig (DIE LINKE Treptow-Köpenick)"
+        },
+        {
+          "url": "https://padowatch.noblogs.org/weiterhin-leerstand-in-der-kruellsstrasse/",
+          "titel": "Weiterhin Leerstand in der Krüllsstraße (Padovicz WatchBlog)"
+        },
+        {
+          "url": "https://padowatch.noblogs.org/schwarzschimmel-uebernimmt-kruellsstrasse-12-treptow/",
+          "titel": "Schwarzschimmel übernimmt Krüllsstraße 12 (Treptow) (Padovicz WatchBlog)"
+        },
+        {
+          "url": "https://berliner-abendblatt.de/kiez-news/treptow-koepenick/17-wohnungen-stehen-seit-sechs-jahren-leer-id121665",
+          "titel": "17 Wohnungen stehen seit sechs Jahren leer - Berliner Abendblatt"
+        },
+        {
+          "url": "https://www.gratis-in-berlin.de/component/flexicontent/15-leute-treffen/2052777-gemeingut-statt-leerstand-kruellstrasse-12-12435-berlin-treptow",
+          "titel": "Gemeingut statt Leerstand - Krüllstraße 12, 12435 Berlin-Treptow"
+        }
+      ],
+      "verifiziert": true,
+      "konfidenz": "hoch"
+    },
+    {
+      "titel": "Villa Gertrud, Kommandantenstraße 92",
+      "adresse": "Kommandantenstraße 92, 12205 Berlin (Lichterfelde West)",
+      "bezirk": "Steglitz-Zehlendorf",
+      "status": "verwahrlost",
+      "beschreibung": "Die um 1900 erbaute Villa Gertrud steht laut BVV-Fraktion Die Linke Steglitz-Zehlendorf seit mindestens zehn Jahren leer und ist zunehmend von Wildwuchs überwuchert – aus einem Fenster wächst eine Birke. Ensembleschutz verhindert einen Abriss. 2019 sprachen Verantwortliche von \"glaubhaften Verkaufsbemühungen\", die jedoch zu keinem Ergebnis führten; ungeklärte Erbschaftsverhältnisse werden als Grund für die Blockade genannt. Der Tagesspiegel Checkpoint führt das Haus als Teil seines \"Geisterhaus-Quartetts\" (Kategorie \"Lage\"); laut Bezirksstadtrat Tim Richter (CDU) wurden die Verfahren zur Klärung der Eigentumsverhältnisse bei allen drei betroffenen Villen vor einigen Monaten wieder aufgenommen.",
+      "eigentuemer": "Nicht öffentlich namentlich bekannt; Namensschild \"Knothe\" am Objekt vorhanden, ungeklärte Erbengemeinschaft (Erzählungen über Erben in Südamerika ohne vorliegende Geburtsurkunden), nicht durch seriöse Quelle namentlich bestätigt",
+      "leerstandSeit": "mindestens seit ca. 2015/2016 (seit mind. 10 Jahren, Stand Presseerklärung 2025)",
+      "wohneinheiten": 1,
+      "massnahmen": "Laut Bezirksstadtrat Tim Richter (CDU) wurden bei allen drei betroffenen \"Geistervillen\" in Lichterfelde West die Verfahren zur Klärung der Eigentumsverhältnisse vor einigen Monaten wieder aufgenommen; konkrete Details zu Zweckentfremdungsverfahren, Treuhänder oder Ersatzvornahme speziell für Kommandantenstraße 92 sind in den vorliegenden Quellen nicht genannt.",
+      "quellen": [
+        {
+          "url": "https://linksfraktion-sz.de/presseerklaerungen/detail/warum-drei-geistervillen-seit-jahren-nicht-bewohnt-sind/",
+          "titel": "Warum drei Geistervillen seit Jahren nicht bewohnt sind - DIE LINKE. BVV Steglitz-Zehlendorf"
+        },
+        {
+          "url": "https://checkpoint.tagesspiegel.de/langmeldung/67skC1USoZovXHNTr5co8B",
+          "titel": "Berliner Geisterhaus-Quartett: die Villa in der Kommandantenstraße 92 - Tagesspiegel Checkpoint"
+        },
+        {
+          "url": "https://checkpoint.tagesspiegel.de/newsletter/1BTQS5k0KtEX5IZzWDAG0Q",
+          "titel": "Checkpoint vom Samstag, 26.10.2024 - Tagesspiegel"
+        }
+      ],
+      "verifiziert": true,
+      "konfidenz": "hoch",
+      "lat": 52.4357356,
+      "lng": 13.2933379
+    },
+    {
+      "titel": "Brandruine Weddigenweg 51 (\"Geistervilla\")",
+      "adresse": "Weddigenweg 51, 12205 Berlin-Lichterfelde West",
+      "bezirk": "Steglitz-Zehlendorf",
+      "status": "ruine",
+      "beschreibung": "Die seit mehr als fünf Jahren leerstehende Villa im Weddigenweg 51 wurde von der Linksfraktion in der BVV Steglitz-Zehlendorf im November 2023 als eine von drei \"Geistervillen\" des Bezirks öffentlich benannt (Dach, Fenster und Fassade zerstört, vollgemüllt, Wassereintritt). Nur wenige Tage später, in der Nacht zum 10. Dezember 2023, brannte das leerstehende Gebäude vollständig aus; bis zu 100 Einsatzkräfte der Feuerwehr waren im Einsatz, Teile des Hauses stürzten ein. Die Brandursache wurde vom LKA Berlin untersucht, ein Ergebnis ist öffentlich nicht bekannt. Laut Bezirkspolitik (Stadtrat Tim Richter, CDU) erschweren unklare Eigentumsverhältnisse eine Klärung durch das Bezirksamt; die Verfahren zu allen drei Villen wurden laut Presseerklärung wieder aufgenommen. Nach dem Brand sind keine öffentlich dokumentierten Fortschritte zu Abriss oder Sanierung bekannt, das Grundstück dürfte weiterhin als Brandruine bestehen.",
+      "eigentuemer": "Nicht namentlich bekannt/öffentlich genannt; laut Bezirksamt unklare Eigentumsverhältnisse, die eine Klärung erschweren.",
+      "leerstandSeit": "seit ca. 2018 (mehr als 5 Jahre leerstehend laut Presseerklärung Nov. 2023); seit 10.12.2023 zusätzlich Brandschaden",
+      "wohneinheiten": 1,
+      "massnahmen": "Laut Bezirksstadtrat Tim Richter (CDU) wurden sofortige Sicherungsmaßnahmen angeordnet sowie Verfahren zur Klärung der Eigentumsverhältnisse (im Rahmen des Zweckentfremdungsverbots) wieder aufgenommen. Nach dem Brand im Dezember 2023 ermittelte das LKA Berlin zur Brandursache. Weitergehende Maßnahmen (Treuhänder, Ersatzvornahme, Abriss) sind öffentlich nicht dokumentiert.",
+      "lat": 52.4342601,
+      "lng": 13.2945149,
+      "konfidenz": "hoch",
+      "verifiziert": true,
+      "quellen": [
+        {
+          "url": "https://linksfraktion-sz.de/presseerklaerungen/detail/warum-drei-geistervillen-seit-jahren-nicht-bewohnt-sind/",
+          "titel": "Warum drei Geistervillen seit Jahren nicht bewohnt sind - Die Linke BVV Steglitz-Zehlendorf, 29.11.2023"
+        },
+        {
+          "url": "https://www.tagesspiegel.de/berlin/bezirke/hilflos-gegen-leerstand-in-der-abgebrannten-villa-in-berlin-lichterfelde-ermittelt-das-lka-10935916.html",
+          "titel": "Hilflos gegen Leerstand? In der abgebrannten Villa in Berlin-Lichterfelde ermittelt das LKA - Tagesspiegel"
+        },
+        {
+          "url": "https://www.berlin-live.de/berlin/aktuelles/berlin-villa-brand-feuer-feuerwehr-lichterfelde-id88183.html",
+          "titel": "Berlin: Villa brennt lichterloh - Feuerwehr kämpft stundenlang gegen Flammen - Berlin-live.de"
+        },
+        {
+          "url": "https://berlin.t-online.de/region/berlin/id_100299338/berlin-lichterfelde-villa-brennt-ab-und-stuerzt-teilweise-ein-grosseinsatz.html",
+          "titel": "Berlin-Lichterfelde: Villa brennt ab und stürzt teilweise ein – Großeinsatz - t-online"
+        }
+      ]
+    },
+    {
+      "titel": "Geistervilla Steinäckerstraße 7",
+      "adresse": "Steinäckerstraße 7, 12205 Berlin-Lichterfelde",
+      "bezirk": "Steglitz-Zehlendorf",
+      "lat": 52.4339038,
+      "lng": 13.2904432,
+      "status": "geisterhaus",
+      "beschreibung": "Die um 1893/94 errichtete Villa in der Steinäckerstraße 7 steht seit über 20 Jahren leer und ist damit der am längsten dokumentierte der drei von der Linksfraktion Steglitz-Zehlendorf öffentlich gemachten Leerstandsfälle. Das Gebäude hat massive Wasserschäden erlitten (\"Eiszapfen hingen von der Decke\"), gehört aber als Teil der Villenkolonie Lichterfelde (Ensemble Kommandantenstraße/Steinäckerstraße, Denkmalnummer 09065927) zum Ensembleschutz und darf nicht abgerissen werden. Laut Bezirkspolitik leben die zwei Erben in Südamerika und können keine Geburtsurkunden vorlegen, was Verkauf und Sanierung blockiert; das Bezirksamt Steglitz-Zehlendorf hat nach eigenen Angaben Verfahren zur Klärung der Eigentumsverhältnisse wieder aufgenommen, konkrete Zweckentfremdungs- oder Treuhänder-Maßnahmen sind öffentlich nicht dokumentiert.",
+      "quellen": [
+        {
+          "url": "https://linksfraktion-sz.de/presseerklaerungen/detail/warum-drei-geistervillen-seit-jahren-nicht-bewohnt-sind/",
+          "titel": "Warum drei Geistervillen seit Jahren nicht bewohnt sind - DIE LINKE. in der BVV Steglitz-Zehlendorf"
+        },
+        {
+          "url": "https://de.wikipedia.org/wiki/Liste_der_Kulturdenkmale_in_Berlin-Lichterfelde",
+          "titel": "Liste der Kulturdenkmale in Berlin-Lichterfelde (Wikipedia, mit Verweis auf Denkmaldatenbank Berlin, Obj.-Nr. 09066116 / Ensemble 09065927)"
+        },
+        {
+          "url": "https://denkmaldatenbank.berlin.de/daobj.php?obj_dok_nr=09066112",
+          "titel": "Landesdenkmalamt Berlin - Denkmaldatenbank (Nachbargebäude Steinäckerstraße 3, gleiches Ensemble Villenkolonie Lichterfelde)"
+        }
+      ],
+      "verifiziert": true,
+      "konfidenz": "mittel",
+      "eigentuemer": "Nicht namentlich öffentlich bekannt; laut Bezirkspolitik zwei Erben (Familie), wohnhaft in Südamerika, ungeklärte Erbfolge mangels Geburtsurkunden. Hausname/Klingelschild laut Presse \"Knothe\".",
+      "leerstandSeit": "seit ca. 2004-2006 (mehr als 20 Jahre, Stand Berichterstattung 2024/2025)",
+      "wohneinheiten": 1,
+      "massnahmen": "Laut Bezirksverordnetem Tim Richter (CDU) wurden Verfahren zur Klärung der Eigentumsverhältnisse bei allen drei Villen wieder aufgenommen. Konkrete Zweckentfremdungsverfahren, Treuhänderbestellung oder Bußgelder sind für dieses Objekt in den verfügbaren Quellen nicht belegt; die Linksfraktion fordert eine Verschärfung der Zweckentfremdungsregeln und des Treuhändermodells."
+    },
+    {
+      "titel": "Villa Schönbach, Württembergallee 31 (Berlin-Westend)",
+      "adresse": "Württembergallee 31, 14059 Berlin-Westend",
+      "bezirk": "Charlottenburg-Wilmersdorf",
+      "status": "geisterhaus",
+      "beschreibung": "Die denkmalgeschützte Villa Schönbach wurde 1923/24 vom Architekten Martin Punitzer für den Bankier Alwin Schönbach errichtet; beide mussten während der NS-Zeit als Juden verfolgt emigrieren. Nach letzter Nutzung als Fotostudio und Wohnhaus steht das Gebäude laut Tagesspiegel seit 2018 leer, Teile der Treppenaufgänge sind bereits abgerissen, der einst gepflegte Garten ist verwildert. Das Bezirksamt Charlottenburg-Wilmersdorf lehnte Pläne zur maximalen Nachverdichtung des Grundstücks ab; eine 2021 angekündigte denkmalgerechte Sanierung wurde nicht umgesetzt. Im September 2025 stand die \"marode\" Villa laut Tagesspiegel für 4,3 Millionen Euro zum Verkauf, ein Abschluss oder Sanierungsbeginn ist bislang nicht dokumentiert.",
+      "eigentuemer": "Nicht öffentlich namentlich bekannt (Privateigentum; 2021 kündigte der damalige Eigentümer laut Bezirksamt eine denkmalgerechte Sanierung an, die nicht realisiert wurde; 2025 offenbar zum Verkauf gestellt)",
+      "leerstandSeit": "2018",
+      "wohneinheiten": 1,
+      "massnahmen": "Bezirksamt Charlottenburg-Wilmersdorf lehnte Pläne zur maximalen Nachverdichtung des Grundstücks ab; laut Bezirksamt (Stand 2021) sollte eine denkmalgerechte Sanierung in Abstimmung mit der Denkmalpflege erfolgen, die bislang nicht umgesetzt wurde. Keine öffentlich dokumentierten Zweckentfremdungsverfahren, Treuhänder- oder Ersatzvornahme-Maßnahmen bekannt.",
+      "lat": 52.5099077,
+      "lng": 13.2654268,
+      "quellen": [
+        {
+          "url": "https://www.tagesspiegel.de/berlin/bezirke/geisterhaus-in-berlin-westend-denkmalgeschutzte-villa-steht-noch-immer-leer-11193064.html",
+          "titel": "Geisterhaus in Berlin-Westend: Denkmalgeschützte Villa steht noch immer leer (Tagesspiegel, 14.02.2024)"
+        },
+        {
+          "url": "https://www.tagesspiegel.de/berlin/bezirke/charlottenburg-wilmersdorf/villa-kostet-43-millionen-euro-marodes-geisterhaus-in-berlin-westend-steht-zum-verkauf-14298980.html",
+          "titel": "Villa kostet 4,3 Millionen Euro: Marodes Geisterhaus in Berlin-Westend steht zum Verkauf (Tagesspiegel, 16.09.2025)"
+        },
+        {
+          "url": "https://leute.tagesspiegel.de/charlottenburg-wilmersdorf/talk-of-the-kiez/2021/01/22/154433/",
+          "titel": "Kiezgespräch (Tagesspiegel Leute Charlottenburg-Wilmersdorf, 22.01.2021)"
+        },
+        {
+          "url": "https://denkmaldatenbank.berlin.de/daobj.php?obj_dok_nr=09096504",
+          "titel": "Villa Schönbach - Denkmaldatenbank Berlin (Obj.-Dok.-Nr. 09096504)"
+        },
+        {
+          "url": "https://berlingeschichte.de/abbild/lexikon/chawi/w/wuerttembergallee_409137.htm",
+          "titel": "Villa Schönbach - Illustrierte Berlingeschichte"
+        }
+      ],
+      "verifiziert": true,
+      "konfidenz": "hoch"
+    },
+    {
+      "titel": "Schrotthaus / Horrorhaus Kameruner Straße 5",
+      "adresse": "Kameruner Straße 5 / Ecke Lüderitzstraße 22, 13351 Berlin",
+      "bezirk": "Mitte (Wedding)",
+      "status": "verwahrlost",
+      "beschreibung": "Das Eckhaus an der Kameruner Straße/Lüderitzstraße im Brüsseler Kiez (Wedding) steht seit April 2018 leer, nachdem das Bezirksamt Mitte es wegen gravierender Missstände (kaputte Fenster, Schimmel, Rattenbefall, kein Wasser/Strom nach einem Kellerbrand 2017) für unbewohnbar erklärte. Das Haus ist seit 2022 Pilotprojekt des Bezirks für das Treuhänder-Modell nach dem Zweckentfremdungsverbotsgesetz; nachdem der Eigentümer ein gefordertes Bauzustandsgutachten nicht vorlegte, ließ der Bezirk es 2024/2025 im Wege der Ersatzvornahme erstellen (rund 1.200 Seiten, ca. 30.000 Euro Kosten, dem Eigentümer auferlegt). Seit November 2025 laufen rund 45 wohnungsbezogene Anhörungstermine; ob als nächster Schritt tatsächlich ein Treuhänder eingesetzt wird, ist weiterhin offen und Gegenstand einer Schriftlichen Anfrage der SPD-Fraktion im Abgeordnetenhaus. Der Fall ist damit sieben Jahre nach der Räumung nach wie vor ungelöst.",
+      "eigentuemer": "Santosh A., ehemaliger Chefarzt für Nuklearmedizin im Ruhestand (Nachname in Presseberichten aus Persönlichkeitsschutzgründen abgekürzt)",
+      "leerstandSeit": "April 2018",
+      "wohneinheiten": 45,
+      "massnahmen": "Pilotprojekt Treuhänder-Modell nach Zweckentfremdungsverbotsgesetz seit 2022; Ersatzvornahme 2024/2025 zur Erstellung eines ca. 1.200-seitigen Bauzustandsgutachtens (Kosten ca. 30.000 Euro, dem Eigentümer auferlegt), fertiggestellt Juli 2025; ab November 2025 rund 45 wohnungsbezogene Anhörungstermine; Bestellung eines Treuhänders zur Durchführung der Sanierung im Namen des Eigentümers als möglicher nächster Schritt weiterhin offen; Thema einer Schriftlichen Anfrage der SPD-Fraktion im Abgeordnetenhaus zum Bearbeitungsstand.",
+      "lat": 52.5513846,
+      "lng": 13.3478961,
+      "konfidenz": "hoch",
+      "verifiziert": true,
+      "quellen": [
+        {
+          "url": "https://www.entwicklungsstadt.de/leerstand-seit-2018-was-aus-dem-wohnhaus-in-der-kameruner-strasse-5-werden-soll/",
+          "titel": "Leerstand seit 2018 - Was aus dem Wohnhaus in der Kameruner Straße 5 werden soll (entwicklungsstadt.de)"
+        },
+        {
+          "url": "https://taz.de/Schrottimmobilie-im-Wedding/!5496182/",
+          "titel": "Schrottimmobilie im Wedding: Mitte nutzt neue Mittel (taz.de)"
+        },
+        {
+          "url": "https://taz.de/Schrottimmobilien-in-Berlin/!5443468/",
+          "titel": "Schrottimmobilien in Berlin: Ein dreckiges Geschäft (taz.de)"
+        },
+        {
+          "url": "https://leute.tagesspiegel.de/mitte/macher/2018/04/20/42285/bezirk-prueft-zwangsverwaltung-von-horrorhaus-in-der-kameruner-strasse/",
+          "titel": "Bezirk prüft Zwangsverwaltung von Horrorhaus in der Kameruner Straße (Tagesspiegel)"
+        },
+        {
+          "url": "https://www.berliner-zeitung.de/mensch-metropole/wedding-luederitzstrasse-eigentuemer-laesst-haus-verwahrlosen-bezirk-ist-machtlos-li.62579",
+          "titel": "Wedding: Eigentümer lässt Haus verwahrlosen, Bezirk ist machtlos (Berliner Zeitung)"
+        },
+        {
+          "url": "https://weddingweiser.de/schrotthaeuser/",
+          "titel": "Verfall Kameruner Straße 5: Warten auf Sanierung durch Treuhänder (Weddingweiser)"
+        }
+      ]
+    },
+    {
+      "titel": "Geisterhaus Edelweißstraße 3 (Wilhelmsruh)",
+      "adresse": "Edelweißstraße 3, 13158 Berlin",
+      "bezirk": "Pankow",
+      "status": "verwahrlost",
+      "beschreibung": "Die um 1900 erbaute, im Historismus-Stil erweiterte Villa in Wilhelmsruh gilt seit mindestens Ende April 2021 amtlich als leerstehend; das Bezirksamt Pankow bestätigte dies 2022 in einer Antwort auf eine Schriftliche Anfrage (Drucksache 19/12990) im Abgeordnetenhaus. Die Bauaufsicht ging bauordnungsrechtlich gegen den Eigentümer vor, nachdem Fassadenputz auf ein Nachbargrundstück gefallen war; Bauanträge, eine Bauvoranfrage oder Pläne für Sanierung, Abriss oder Verkauf waren der Behörde nicht bekannt. Nach Recherchen des Blogs \"pankowerchronik\" (Sept. 2022, unter Bezug auf einen Artikel der Berliner Morgenpost vom 14.09.2022) ist das Gebäude allerdings nicht vollständig unbewohnt: Eigentümer Olaf Hoepfner, dessen Familie das Haus nach der Wende zurückerhielt, lebt isoliert in einem einzigen Zimmer im Obergeschoss, während der Rest des Hauses (u.a. seit einem Brand 2016 beschädigtes Erdgeschoss) verfällt; nach der Presseberichterstattung kam es zu mehreren Einbrüchen durch Jugendliche. Neuere Quellen zu Sanierung, Zwangsmaßnahmen oder Verkauf nach 2022 konnten nicht gefunden werden, der Fall gilt daher als weiterhin ungelöst.",
+      "quellen": [
+        {
+          "url": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-12990.pdf",
+          "titel": "Drucksache 19/12990 - Schriftliche Anfrage Torsten Hofer (SPD) an den Senat, 22.08.2022, Antwort 02.09.2022"
+        },
+        {
+          "url": "https://pankowerchronikdotde.wordpress.com/2022/09/16/das-bewohnte-geisterhaus-von-pankow/",
+          "titel": "Das bewohnte Geisterhaus von Pankow - pankowerchronik (Christian Bormann), 16.09.2022"
+        },
+        {
+          "url": "https://www.morgenpost.de/berlin/article236393603/geisterhaus-wilhelmsruh-pankow-eigentuemer-verschollen.html",
+          "titel": "Berliner Morgenpost: 'Richtiges Geisterhaus': Rätsel um verschollenen Besitzer, 14.09.2022 (Originalartikel nicht direkt abrufbar, per Sekundärquellen bestätigt)"
+        }
+      ],
+      "verifiziert": true,
+      "eigentuemer": "Olaf Hoepfner (laut pankowerchronik-Blog/Berliner Morgenpost namentlich genannt; amtlich in der Drucksache nicht namentlich bestätigt)",
+      "leerstandSeit": "seit mindestens Ende April 2021 (amtlich als leerstehend erfasst); teilbewohnt seit ca. 2016 nach Brandschaden",
+      "wohneinheiten": 1,
+      "massnahmen": "Bauaufsichtsamt Pankow ist bauordnungsrechtlich gegen den Eigentümer vorgegangen (wegen herabgefallenem Fassadenputz auf Nachbargrundstück); laut Antwort auf Drucksache 19/12990 keine Kenntnis von Bauanträgen, Bauvoranfragen, Sanierungs-, Abriss- oder Verkaufsplänen; kein Denkmalschutz; keine Versiegelung des Gebäudes bekannt; kein Zweckentfremdungsverfahren oder Treuhänder dokumentiert.",
+      "konfidenz": "mittel",
+      "lat": 52.5859576,
+      "lng": 13.3685342
+    },
+    {
+      "titel": "Geisterhaus Gardeschützenweg 3 / Ecke Hindenburgdamm",
+      "adresse": "Gardeschützenweg 3 / Ecke Hindenburgdamm, 12203 Berlin-Lichterfelde",
+      "bezirk": "Steglitz-Zehlendorf",
+      "status": "verwahrlost",
+      "beschreibung": "Das Gründerzeit-Wohnhaus an der Ecke Gardeschützenweg/Hindenburgdamm in Lichterfelde steht seit rund 20 Jahren leer (Beginn ca. Anfang/Mitte der 2000er Jahre) und ist eines der bekanntesten \"Geisterhäuser\" Berlins. Im Inneren sind laut Presseberichten Fensterscheiben zerstört, Wasserleitungen zerstört und Kupferleitungen gestohlen; die rund elf Wohnungen gelten als unbewohnbar, das Gebäude wird aus Sicherheitsgründen nicht mehr betreten. Der Eigentümer Santosh A. musste 2018 vor dem Verwaltungsgericht Tiergarten ein Bußgeld von 15.000 Euro wegen Zweckentfremdung zahlen; das Bezirksamt Steglitz-Zehlendorf prüft seit 2019/2020 den Einsatz eines Treuhänders nach dem novellierten Zweckentfremdungsverbots-Gesetz, kam laut Berichten (u.a. Linksfraktion, Januar 2021, sowie Tagesspiegel) bei der Umsetzung aber nur schleppend voran. Zum Stand Juli 2026 gibt es keine öffentlich dokumentierte Auflösung des Falls; das Objekt gilt weiterhin als ungelöster Dauerleerstand.",
+      "quellen": [
+        {
+          "url": "https://www.tagesspiegel.de/berlin/das-berliner-geisterhaus-quartett-warum-wohnungen-in-top-lagen-leer-stehen-12615968.html",
+          "titel": "Das Berliner Geisterhaus-Quartett - warum Wohnungen in Top-Lagen leer stehen (Tagesspiegel)"
+        },
+        {
+          "url": "https://www.tagesspiegel.de/berlin/so-verheerend-ist-die-lage-im-geisterhaus-4646791.html",
+          "titel": "Enteignung in Berlin: So verheerend ist die Lage im 'Geisterhaus' (Tagesspiegel)"
+        },
+        {
+          "url": "https://www.tagesspiegel.de/berlin/bezirk-hat-weder-geld-noch-know-how-das-geisterhaus-droht-weiter-zu-verrotten-472758.html",
+          "titel": "Bezirk hat weder Geld noch Know-How: Dieses 'Geisterhaus' droht weiter zu verrotten (Tagesspiegel)"
+        },
+        {
+          "url": "https://stadtrand-nachrichten.de/geisterhaus-gardeschuetzenweg-eigentuemer-15-000-euro-bussgeld/",
+          "titel": "Geisterhaus am Gardeschützenweg: Eigentümer muss 15.000 Euro Bußgeld zahlen (StadtrandNachrichten)"
+        },
+        {
+          "url": "https://www.berliner-woche.de/lichterfelde/c-bauen/spuk-um-geisterhaus-am-gardeschuetzenweg-nimmt-kein-ende_a117761",
+          "titel": "Spuk um Geisterhaus am Gardeschützenweg nimmt kein Ende (Berliner Woche)"
+        },
+        {
+          "url": "https://linksfraktion-sz.de/presseerklaerungen/detail/news/weiterhin-leerstand-im-geisterhaus-gardeschuetzenweg-3-in-steglitz",
+          "titel": "Weiterhin kein Ende des Leerstandes im Geisterhaus Gardeschützenweg 3 - DIE LINKE BVV Steglitz-Zehlendorf"
+        },
+        {
+          "url": "https://wem-gehoert.berlin/karte/artikel/gardeschuetzenweg-3-ecke-hindenburgdamm-12203-berlin",
+          "titel": "Gardeschützenweg 3, Ecke Hindenburgdamm 12203 Berlin - wem-gehoert.berlin"
+        }
+      ],
+      "verifiziert": true,
+      "lat": 52.4492049,
+      "lng": 13.3148526,
+      "eigentuemer": "Santosh A. (Vollname in Presseberichten nicht öffentlich genannt)",
+      "leerstandSeit": "ca. 2005-2006 (rund 20 Jahre Leerstand, Stand 2021/2024 Presseberichte)",
+      "wohneinheiten": 11,
+      "massnahmen": "Bußgeld von 15.000 Euro wegen Zweckentfremdung (Verwaltungsgericht Tiergarten, 2018); Bezirksamt Steglitz-Zehlendorf prüft seit 2019/2020 Treuhänderverfahren nach novelliertem Zweckentfremdungsverbots-Gesetz (Beschlagnahme/Ersatzvornahme angekündigt), Umsetzung laut Presseberichten bis mindestens 2021 nicht vollzogen; Fortschritt danach nicht mehr öffentlich dokumentiert.",
+      "konfidenz": "hoch"
+    },
+    {
+      "titel": "Leerstehende Sozialwohnungen \"Rix\" in der Donaustraße (Neukölln)",
+      "adresse": "Donaustraße 68-70b, 12043 Berlin-Neukölln",
+      "bezirk": "Neukölln",
+      "status": "spekulationsleerstand",
+      "beschreibung": "In dem 1980er-Jahre-Gebäudekomplex \"Rix\" in der Donaustraße 68-70b in Neukölln (Rixdorf) stehen 36 von 40 öffentlich geförderten Wohnungen leer, nur zwei sind vermietet, vier weitere wurden 2022-2024 veräußert. Die Wohnungen unterliegen einer Mietpreis- und Belegungsbindung bis zum 31. Dezember 2027, wurden vom Eigentümer/Bauträger Ziegert nach Sanierung jedoch faktisch als hochpreisige Eigentumswohnungen vermarktet statt an Inhaber eines Wohnberechtigungsscheins vermietet. Das Bezirksamt Neukölln hat ordnungsrechtliche Verfahren wegen Zweckentfremdung eingeleitet und Geldleistungsbescheide in Vorbereitung; laut Senat läuft zudem ein Gerichtsverfahren der Investitionsbank Berlin wegen Verletzung von Mitwirkungspflichten. Grünen-Politikerin Katrin Schmidberger wirft dem Eigentümer vor, gezielt auf Zeit bis zum Auslaufen der Bindung 2027 zu spielen.",
+      "eigentuemer": "Bauträger/Vermarkter \"Ziegert\" (laut Presseberichten); genauer Eigentümer der Objektgesellschaft in den ausgewerteten Quellen nicht namentlich individualisiert",
+      "leerstandSeit": "mindestens seit 2024/2025 dokumentiert (\"seit Jahren leer\"; Situation laut nd-aktuell bereits \"seit mehr als einem Jahr\" bekannt, Stand Berichte Januar 2026)",
+      "wohneinheiten": 36,
+      "massnahmen": "Bezirksamt Neukölln hat ordnungsrechtliche Verfahren wegen Zweckentfremdung eingeleitet, Geldleistungsbescheide sind in Vorbereitung; Investitionsbank Berlin hat laut Senat ein Gerichtsverfahren wegen Verletzung von Mitwirkungspflichten angestrengt. Konkrete Bußgelder waren zum Stand der Berichterstattung (Januar 2026) noch nicht festgesetzt.",
+      "verifiziert": true,
+      "konfidenz": "hoch",
+      "lat": 52.476282,
+      "lng": 13.4458994,
+      "quellen": [
+        {
+          "url": "https://www.tagesspiegel.de/berlin/bezirke/neukoelln/sozialwohnungen-als-spekulationsobjekt-in-neukolln-stehen-36-wohnungen-seit-jahren-leer-15201118.html",
+          "titel": "Sozialwohnungen als Spekulationsobjekt?: In Neukölln stehen 36 Wohnungen seit Jahren leer - Tagesspiegel"
+        },
+        {
+          "url": "https://www.entwicklungsstadt.de/donaustrasse-in-neukoelln-warum-stehen-hier-36-neue-sozialwohnungen-leer/",
+          "titel": "Donaustraße in Neukölln: Warum stehen hier 36 neue Sozialwohnungen leer? - Entwicklungsstadt"
+        },
+        {
+          "url": "https://www.nd-aktuell.de/artikel/1197350.mietenwahnsinn-leere-wohnungen-in-berlin-neukoelln.html",
+          "titel": "Mietenwahnsinn - 36 leere Wohnungen in Berlin-Neukölln - nd-aktuell"
+        },
+        {
+          "url": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-24690.pdf",
+          "titel": "Drucksache 19/24690 - Schriftliche Anfrage Katrin Schmidberger, Abgeordnetenhaus Berlin"
+        },
+        {
+          "url": "https://www.entwicklungsstadt.de/amtsermittlungen-und-zwangsgelder-wie-berlins-bezirke-gegen-wohnungsleerstand-ankaempfen/",
+          "titel": "Amtsermittlungen und Zwangsgelder: Wie Berlins Bezirke gegen Wohnungsleerstand ankämpfen - Entwicklungsstadt"
+        }
+      ]
+    },
+    {
+      "titel": "Ehemaliges Restaurant/Hotel \"Entenkeller\"",
+      "adresse": "Oranienburger Chaussee 45, Ecke Schönfließer Straße, 13465 Berlin-Frohnau",
+      "bezirk": "Reinickendorf",
+      "status": "verwahrlost",
+      "beschreibung": "Das 1924-1926 vom Architekten Franz Vogt errichtete, denkmalgeschützte Ausflugsrestaurant \"Entenkeller\" (Teil der Gesamtanlage Waldsiedlung Frohnau, Denkmal-Nr. 09012200, zusätzlich Erhaltungsverordnung von 1997) steht seit der Betriebsaufgabe 2006 leer und verfällt zusehends. Nach einer Zwangsversteigerung 2013 übernahm ein privater Eigentümer das Haus; Sanierungsversuche scheiterten bislang, ein Bauantrag von etwa 2016 kam mangels Unterlagen nicht zustande. Nach einem bereits nur notdürftig reparierten Dachstuhlbrand 2020 stand das Gebäude am 1. Februar 2026 erneut in Flammen (rund 80 m² Dachfläche), die Polizei vermutet Brandstiftung, da das Haus keinen Stromanschluss mehr hat; das Landeskriminalamt ermittelt. Das Bezirksamt Reinickendorf konnte sich mit den privaten Eigentümern bislang nicht auf eine denkmalverträgliche Lösung einigen, der Frohnauer Bürgerverein fordert strengen Erhalt und eine gartenstadtverträgliche Nutzung.",
+      "eigentuemer": "Nicht zweifelsfrei geklärt: laut älteren Presseberichten (Berliner Woche/RAZ) erwarb der Berliner Unternehmer Abdallah Neeman das Objekt zur Zwangsversteigerung und plante eine Wiedereröffnung als Hotel; aktuelle Berichte zum Brand 2026 (Berliner Kurier) sprechen nur allgemein von \"privaten Eigentümern\", ohne Namensnennung, und vermerken gescheiterte Sanierungsversuche. Die Namenszuordnung zum heutigen Eigentümer gilt daher als unsicher.",
+      "leerstandSeit": "2006 (Betriebsaufgabe), verstärkter Verfall/Verwahrlosung seit Zwangsversteigerung 2013 und Dachstuhlbrand 2020",
+      "wohneinheiten": null,
+      "massnahmen": "Kein Nachweis eines förmlichen Zweckentfremdungsverfahrens oder Treuhänder-/Ersatzvornahme-Verfahrens in den ausgewerteten Quellen. Laut Berliner Woche befand sich das Bezirksamt (Stadträtin Konrinna Stephan) in fortgeschrittenen Gesprächen mit dem Eigentümer über einen Bauantrag (offene Punkte: Barrierefreiheit, Brandschutz), ohne dass bislang eine Baugenehmigung erteilt wurde. Nach dem Brand 2026 bestätigt der Berliner Kurier, dass sich Bezirksamt und private Eigentümer bislang nicht auf eine Lösung einigen konnten; der Bauzaun weist Lücken auf, das Gebäude ist unzureichend gesichert.",
+      "lat": 52.6426572,
+      "lng": 13.3024241,
+      "quellen": [
+        {
+          "url": "https://www.berliner-kurier.de/berlin/feuer-im-ehemaligen-hotel-entenkeller-brandstiftung-vermutet-li.10016953",
+          "titel": "Feuer im ehemaligen Hotel Entenkeller – Brandstiftung vermutet (Berliner Kurier, 1. Februar 2026)"
+        },
+        {
+          "url": "https://www.frohnauer-buergerverein.com/post/brand-im-entenkeller",
+          "titel": "Brand im Entenkeller (Frohnauer Bürgerverein)"
+        },
+        {
+          "url": "https://raz-zeitung.de/dachstuhlbrand-in-frohnauer-entenkeller/",
+          "titel": "Dachstuhlbrand in Frohnauer Entenkeller (RAZ-Zeitung)"
+        },
+        {
+          "url": "https://www.berliner-zeitung.de/news/brand-in-traditionshotel-entenkeller-in-reinickendorf-ausgebrochen-li.10016959",
+          "titel": "Brand in Traditionshotel „Entenkeller“ in Reinickendorf ausgebrochen (Berliner Zeitung)"
+        },
+        {
+          "url": "https://www.tagesspiegel.de/berlin/brand-im-leerstehenden-hotel-in-berlin-frohnau-lucken-im-bauzaun-waren-nicht-gestopft-15205467.html",
+          "titel": "Brand im leerstehenden Hotel in Berlin-Frohnau: Lücken im Bauzaun waren nicht gestopft (Tagesspiegel, zu Brand 2020)"
+        },
+        {
+          "url": "https://raz-zeitung.de/zweites-leben-fuer-den-entenkeller/",
+          "titel": "Zweites Leben für den Entenkeller (RAZ-Zeitung, Sanierungsplan Neeman)"
+        },
+        {
+          "url": "https://die-dorfzeitung.de/zukunft-des-ehemaligen-restaurants-entenkeller/",
+          "titel": "Zukunft des ehemaligen Restaurants Entenkeller (Die Dorfzeitung)"
+        }
+      ],
+      "verifiziert": true,
+      "konfidenz": "hoch"
+    },
+    {
+      "titel": "Geisterhaus am Gardeschützenweg / Hindenburgdamm",
+      "adresse": "Gardeschützenweg 3 / Hindenburgdamm 72, 12203 Berlin-Lichterfelde",
+      "bezirk": "Steglitz-Zehlendorf",
+      "lat": 52.4491538,
+      "lng": 13.3150653,
+      "status": "verwahrlost",
+      "leerstandSeit": "ca. 2003 (seit über 20 Jahren, Stand 2023 bestätigt weiterhin leerstehend)",
+      "wohneinheiten": 11,
+      "eigentuemer": "Laut Tagesspiegel (6. Mai 2022) namentlich als \"Santosh A.\" benannt; ein pensionierter Arzt, der laut Presse ca. ein Dutzend weitere Immobilien in Berlin besitzt, darunter Objekte in der Kameruner Straße 5 und Lüderitzstraße 22 (Mitte)",
+      "massnahmen": "Bezirksamt Steglitz-Zehlendorf verhängte mehrfach Bußgelder wegen Zweckentfremdung (laut Presse zwischen 10.000 und 30.000 Euro, je nach Quelle unterschiedlich beziffert), die der Eigentümer laut Berliner Woche (2017) \"anstandslos\" beglich, ohne dass es zu Sanierung führte. Seit 2018/2019 verfolgt der Bezirk das Ziel, erstmals nach dem novellierten Zweckentfremdungsverbot-Gesetz (Novelle April 2021) einen Treuhänder einzusetzen, um die 11 leerstehenden Wohnungen instand zu setzen und zu vermieten – ein bundesweit erst einmal (in Hamburg) angewandtes Verfahren. Laut Presseerklärungen der Linksfraktion in der BVV Steglitz-Zehlendorf (Januar 2021 und November 2023) kommt die Treuhänder-Bestellung jedoch nicht voran; der Bezirk beklagt fehlendes Personal/Know-how und rechtliche Hürden. Ein Gutachten zum Bauzustand wurde in Auftrag gegeben (laut Stadtrand-Nachrichten, undatiert/neuere Meldung). Stand November 2023 war weiterhin kein Durchbruch erzielt, das Haus dient teils Obdachlosen als Notunterkunft.",
+      "beschreibung": "Die ehemalige Villa an der Ecke Gardeschützenweg/Hindenburgdamm in Berlin-Lichterfelde steht seit rund 20 Jahren leer und ist stark verwahrlost: bröckelnde Fassade, beschädigtes Dach, eingeschlagene Fenster und zerstörte Sanitäranlagen im Inneren. Das Gebäude umfasst 11 Wohnungen; als Eigentümer wird in Presseberichten (Tagesspiegel, Mai 2022) ein \"Santosh A.\" genannt, ein pensionierter Arzt mit rund einem Dutzend weiterer Immobilien in Berlin. Das Bezirksamt Steglitz-Zehlendorf verhängte wiederholt Bußgelder wegen Zweckentfremdung und bemüht sich seit 2018/2019 um die Einsetzung eines Treuhänders zur Sanierung, was jedoch laut BVV-Dokumenten bis mindestens November 2023 nicht vorangekommen ist.",
+      "quellen": [
+        {
+          "url": "https://www.tagesspiegel.de/berlin/bezirk-hat-weder-geld-noch-know-how-das-geisterhaus-droht-weiter-zu-verrotten-472758.html",
+          "titel": "Bezirk hat weder Geld noch Know-How: Dieses „Geisterhaus“ droht weiter zu verrotten (Tagesspiegel, 6. Mai 2022) - nennt Eigentümer 'Santosh A.' und 11 Mietwohnungen"
+        },
+        {
+          "url": "https://www.tagesspiegel.de/berlin/enteignung-in-berlin-so-verheerend-ist-die-lage-im-geisterhaus/24443018.html",
+          "titel": "Enteignung in Berlin: So verheerend ist die Lage im Geisterhaus (Tagesspiegel)"
+        },
+        {
+          "url": "https://www.berliner-woche.de/steglitz/c-politik/bezirk-will-leerstehendes-wohnhaus-auf-kosten-des-eigentuemers-sanieren_a219019",
+          "titel": "Bezirk will leerstehendes Wohnhaus auf Kosten des Eigentümers sanieren (Berliner Woche, 20. Juli 2017)"
+        },
+        {
+          "url": "https://www.stadtrand-nachrichten.de/bvv-steglitz-zehlendorf-geisterhaus-gardeschuetzenweg/geisterhaus_hindenburgdamm_lichterfelde/",
+          "titel": "Geisterhaus am Gardeschützenweg: Eigentümer muss 15.000 Euro Bußgeld zahlen (StadtrandNachrichten)"
+        },
+        {
+          "url": "https://linksfraktion-sz.de/presseerklaerungen/detail/news/weiterhin-leerstand-im-geisterhaus-gardeschuetzenweg-3-in-steglitz",
+          "titel": "Weiterhin kein Ende des Leerstandes im Geisterhaus Gardeschützenweg 3 (DIE LINKE BVV Steglitz-Zehlendorf, 29. Januar 2021)"
+        },
+        {
+          "url": "https://linksfraktion-sz.de/presseerklaerungen/detail/warum-drei-geistervillen-seit-jahren-nicht-bewohnt-sind/",
+          "titel": "Warum drei Geistervillen seit Jahren nicht bewohnt sind (DIE LINKE BVV Steglitz-Zehlendorf, 29. November 2023)"
+        },
+        {
+          "url": "https://stadtrand-nachrichten.de/stillstand-und-neuanfang-am-hindenburgdamm/",
+          "titel": "Stillstand und Neuanfang am Hindenburgdamm (StadtrandNachrichten) - erwähnt laufendes Gutachten zum Geisterhaus"
+        },
+        {
+          "url": "https://www.berlin-live.de/freizeit/erlebnisse/lost-places-berlin-geisterhaus-steglitz-mitten-id244258.html",
+          "titel": "Lost Places in Berlin: Geisterhaus mitten in Steglitz (Berlin-live.de)"
+        }
+      ],
+      "verifiziert": true,
+      "konfidenz": "hoch"
+    },
+    {
+      "titel": "Geisterhaus von Friedenau (Odenwaldstraße/Ecke Stubenrauchstraße)",
+      "adresse": "Odenwaldstraße 1 / Ecke Stubenrauchstraße 69, 12161 Berlin-Friedenau",
+      "bezirk": "Tempelhof-Schöneberg",
+      "status": "verwahrlost",
+      "beschreibung": "Das denkmalgeschützte Jugendstilhaus mit Blumenornamenten (\"Flora\") an der Odenwaldstraße Ecke Stubenrauchstraße steht seit rund 20-21 Jahren leer und verfällt zunehmend; alle 16 Wohnungen sind unbewohnt. Das Bezirksamt Tempelhof-Schöneberg verhängte gegen die private Eigentümerin auf Grundlage des Zweckentfremdungsverbots Bußgelder von über 200.000 Euro und verpflichtete sie per Bescheid zur Instandsetzung; ihre Klage dagegen wies das Verwaltungsgericht Berlin 2019 ab (Streitwert 90.000 Euro) und stellte klar, dass das Verbot auch bei Altfällen vor 2014 gilt. Ende 2022 startete der Senat ein Treuhänder-Pilotprojekt zur Sanierung durch eine landeseigene Wohnungsbaugesellschaft, das sich laut Grünen-Fraktion Tempelhof-Schöneberg (Juli 2025) zwischen Senat und Bezirk verzögert. Laut Presseberichten von April 2026 ist weiterhin keine Sanierung erfolgt; eine Nachbarschaftsinitiative engagiert sich seit rund elf Jahren für die Wiederbewohnbarmachung.",
+      "eigentuemer": "Nicht öffentlich namentlich genannt; laut Quellen eine private Berlinerin",
+      "leerstandSeit": "ca. 2005/2006 (rund 20-21 Jahre Leerstand, Stand 2025/2026)",
+      "wohneinheiten": 16,
+      "massnahmen": "Bußgelder/Zwangsgelder des Bezirksamts Tempelhof-Schöneberg auf Basis des Zweckentfremdungsverbots von über 200.000 Euro insgesamt; Instandsetzungsbescheid 2015, gerichtlich bestätigt durch Verwaltungsgericht Berlin 2019 (Klage der Eigentümerin abgewiesen, Streitwert 90.000 Euro); seit Ende 2022 Senats-Pilotprojekt zur Einsetzung eines Treuhänders/Sanierung durch landeseigene Wohnungsbaugesellschaft, laut Berichten (Tagesspiegel, Grüne-Fraktion) mehrfach verzögert; Anfrage eines Abgeordneten im April 2026 an den Senat zum Sachstand.",
+      "quellen": [
+        {
+          "url": "https://www.berliner-zeitung.de/mensch-metropole/geisterhaus-von-friedenau-berlinerin-muss-verfallenes-gebaeude-wieder-bewohnbar-machen-li.68256",
+          "titel": "Geisterhaus von Friedenau: Berlinerin muss verfallenes Gebäude wieder bewohnbar machen - Berliner Zeitung"
+        },
+        {
+          "url": "https://www.tagesspiegel.de/berlin/geisterhaus-in-friedenau-berliner-gericht-sieht-auch-bei-altfaellen-kein-recht-auf-leerstand/25169994.html",
+          "titel": "Geisterhaus in Friedenau: Berliner Gericht sieht auch bei Altfällen kein Recht auf Leerstand - Tagesspiegel, 30.10.2019"
+        },
+        {
+          "url": "https://www.nd-aktuell.de/artikel/1192030.leerstand-das-geisterhaus-flora-jahre-leerstand-in-friedenau.html",
+          "titel": "Leerstand - Das Geisterhaus Flora: 21 Jahre Leerstand in Friedenau - nd-aktuell"
+        },
+        {
+          "url": "https://gruene-fraktion-ts.de/2025/07/08/geisterhaus-friedenau-senat-und-bezirk-muessen-verantwortung-klaeren/",
+          "titel": "Geisterhaus Friedenau - Senat und Bezirk müssen Verantwortung klären, Grüne-Fraktion Tempelhof-Schöneberg, 08.07.2025"
+        },
+        {
+          "url": "https://www.berliner-woche.de/friedenau/c-bauen/leerstand-ist-zweckentfremdung-nachbarschaftsinitiative-engagiert-sich-in-friedenau_a117739",
+          "titel": "Leerstand ist Zweckentfremdung: Nachbarschaftsinitiative engagiert sich in Friedenau - Berliner Woche"
+        },
+        {
+          "url": "https://www.tagesspiegel.de/berlin/bezirke/geisterhaus-in-berlin-friedenau-einsetzung-eines-treuhanders-verzogert-sich-10889065.html",
+          "titel": "Geisterhaus in Berlin-Friedenau: Einsetzung eines Treuhänders verzögert sich - Tagesspiegel"
+        }
+      ],
+      "verifiziert": true,
+      "konfidenz": "hoch",
+      "lat": 52.4689111,
+      "lng": 13.326195
+    },
+    {
+      "titel": "Ehemaliges Kinderkrankenhaus Weißensee",
+      "adresse": "Hansastraße 178/180, Ecke Buschallee, 13088 Berlin-Weißensee",
+      "bezirk": "Pankow",
+      "lat": 52.5536864,
+      "lng": 13.4809554,
+      "status": "verwahrlost",
+      "beschreibung": "Das 1911 als erstes kommunales Säuglings- und Kinderkrankenhaus Preußens eröffnete, denkmalgeschützte Klinikgelände wurde 1996 geschlossen und steht seither leer. Nach jahrelangem Rechtsstreit mit einem privaten Investor (MWZ Bio-Resonanz GmbH), der zugesagte Investitionen nicht umsetzte, ging das Areal 2015/2018 per gerichtlicher Rückabwicklung wieder an das Land Berlin über. Die Ruine wird nur notdürftig mit Notdächern und Bewachung gesichert (jährliche Kosten rund 1,1 Mio. Euro) und war wiederholt Ziel von Brandstiftung und Vandalismus. Ein Bezirksplan, dort eine Gemeinschaftsschule für 900 Schüler zu errichten, wurde laut Presseberichten vom Oktober 2024 wegen Kosten von 70-150 Mio. Euro aufgegeben; eine Nachnutzung ist weiterhin ungeklärt.",
+      "eigentuemer": "Land Berlin (seit gerichtlicher Rückübertragung 2015/2018; zuvor MWZ Bio-Resonanz GmbH)",
+      "leerstandSeit": "1996/1997",
+      "wohneinheiten": null,
+      "massnahmen": "Kein klassisches Zweckentfremdungsverfahren, da kein Wohnraum, sondern ehemalige Klinik/Baudenkmal. Land Berlin klagte 2015 erfolgreich auf Rückabwicklung des Verkaufs an MWZ Bio-Resonanz GmbH; Rückübertragung zog sich bis 2018. Seither Sicherung durch Bewachung und Notdächer (ca. 1,1 Mio. Euro/Jahr). Bezirksamt Pankow prüfte Umbau zur Gemeinschaftsschule (Machbarkeitsstudie), Plan laut Berichten von Oktober 2024 wegen zu hoher Kosten (70-150 Mio. Euro) vorerst aufgegeben; Gespräche über Public-Private-Partnership-Lösungen laufen.",
+      "verifiziert": true,
+      "konfidenz": "hoch",
+      "quellen": [
+        {
+          "url": "https://www.tagesspiegel.de/berlin/eigentumer-uberlassen-das-baudenkmal-dem-verfall-6952234.html",
+          "titel": "Ehemalige Kinderklinik Berlin-Weißensee: Eigentümer überlassen das Baudenkmal dem Verfall - Tagesspiegel"
+        },
+        {
+          "url": "https://www.entwicklungsstadt.de/kinderkrankenhaus-weissensee-schulprojekt-ist-zu-teuer/",
+          "titel": "Kinderkrankenhaus Weißensee: Schulprojekt ist zu teuer - Entwicklungsstadt (Oktober 2024)"
+        },
+        {
+          "url": "https://www.pankower-allgemeine-zeitung.de/dem-verfall-und-abriss-preisgegeben-baudenkmal-kinderkrankenhaus-weissensee/",
+          "titel": "Dem Verfall und Abriss preisgegeben: Baudenkmal Kinderkrankenhaus Weißensee - Pankower Allgemeine Zeitung"
+        },
+        {
+          "url": "https://www.berliner-zeitung.de/mensch-metropole/verlassene-kinderklinik-in-berlin-weissensee-in-der-ddr-waere-das-nicht-passiert-li.2238237",
+          "titel": "Verlassene Kinderklinik in Berlin-Weißensee - Berliner Zeitung"
+        },
+        {
+          "url": "https://www.berliner-woche.de/weissensee/c-bauen/das-einstige-kinderkrankenhaus-verfaellt-immer-mehr_a297977",
+          "titel": "Das einstige Kinderkrankenhaus verfällt immer mehr - Berliner Woche"
+        },
+        {
+          "url": "https://leute.tagesspiegel.de/pankow/macher/2021/05/06/169562/kinderkrankenhaus-soll-schule-werden-bezirk-wartet-seit-einem-jahr-auf-senat/",
+          "titel": "Kinderkrankenhaus soll Schule werden: Bezirk wartet seit einem Jahr auf Senat - Tagesspiegel LEUTE Pankow"
+        }
+      ]
+    },
+    {
+      "titel": "Ehemalige Botschaft des Irak (DDR)",
+      "adresse": "Tschaikowskistraße 51, 13156 Berlin-Niederschönhausen",
+      "bezirk": "Pankow",
+      "lat": 52.5755476,
+      "lng": 13.3944971,
+      "status": "verwahrlost",
+      "beschreibung": "Die 1974 von einem deutsch-irakischen Architektenkollektiv unter Leitung von Horst Bauer errichtete Botschaftsresidenz des Irak wurde nach dem Zweiten Golfkrieg 1991 vollständig aufgegeben und steht seither leer. Seit über 30 Jahren ist das Gebäude Ziel von Vandalismus, Graffiti und Metalldiebstahl; ein Brand zerstörte Teile der Innenausstattung. Das Grundstück gehört der Bundesrepublik Deutschland (Bundesanstalt für Immobilienaufgaben), im Grundbuch ist jedoch ein unbefristetes und unentgeltliches Nutzungsrecht für die Republik Irak eingetragen, was Sanierung oder anderweitige Nutzung blockiert. Der irakische Botschafter äußerte den Wunsch, das Gebäude als Kulturzentrum zu nutzen und holte dafür eine Genehmigung des Auswärtigen Amts ein, laut verfügbaren Quellen (Stand 2023) geschah vor Ort jedoch nichts.",
+      "eigentuemer": "Grundstück: Bundesrepublik Deutschland (Bundesanstalt für Immobilienaufgaben); Gebäude/Nutzungsrecht: Republik Irak (unbefristetes, unentgeltliches Nutzungsrecht im Grundbuch eingetragen)",
+      "leerstandSeit": "1991",
+      "wohneinheiten": 0,
+      "massnahmen": "Keine dokumentierten Sanierungs- oder Zwangsmaßnahmen von Bezirksamt Pankow oder Bund bekannt. Auswärtiges Amt erteilte laut Berichten eine Nutzungsgenehmigung für ein geplantes irakisches Kulturzentrum, bislang (Stand 2023) ohne Umsetzung. Da es sich um diplomatisches Nutzungsrecht handelt, keine klassischen Instrumente wie Zweckentfremdungsverfahren oder Treuhänder anwendbar.",
+      "quellen": [
+        {
+          "url": "https://de.wikipedia.org/wiki/Irakische_Botschaft_in_der_DDR",
+          "titel": "Irakische Botschaft in der DDR – Wikipedia"
+        },
+        {
+          "url": "https://scritti.blog/2022/08/30/lost-places-botschaft-des-irak-ddr/",
+          "titel": "Lost Places: Botschaft des Irak (DDR)"
+        },
+        {
+          "url": "https://www.deutschlandmalanders.com/die-verlassene-irakische-botschaft-in-berlin/",
+          "titel": "Die verlassene Irakische Botschaft in Berlin"
+        },
+        {
+          "url": "https://pankowerchronikdotde.wordpress.com/2022/10/28/die-botschaft-der-republik-irak-in-pankow/",
+          "titel": "Die Botschaft der Republik Irak in Pankow"
+        },
+        {
+          "url": "https://bunk.bunker-brandenburg.de/irakische-botschaft.html",
+          "titel": "Irakische Botschaft - Bunker-Brandenburg.de"
+        }
+      ],
+      "verifiziert": true,
+      "konfidenz": "hoch"
+    },
+    {
+      "titel": "Villa vor Schönholz (ehemalige Botschaft Sambia, \"Leichenvilla\")",
+      "adresse": "Straße vor Schönholz 23, 13158 Berlin-Pankow (Niederschönhausen)",
+      "bezirk": "Pankow",
+      "lat": 52.5737972,
+      "lng": 13.3812339,
+      "status": "ruine",
+      "beschreibung": "Die in den 1880er Jahren als \"Villa Langheinrich\" erbaute Villa wurde 1998/99 von der Republik Sambia für eine Botschaftsnutzung erworben und weitgehend saniert, jedoch nach einem Prioritätswechsel zugunsten eines Standorts in der Axel-Springer-Straße nie bezogen. Das seit Jahrzehnten leerstehende, als \"Lost Place\" bekannte Gebäude (\"Leichenvilla\") erlitt mehrfach Brandschäden, zuletzt einen Vollbrand im Obergeschoss in der Nacht zum 19. Juni 2023 (vermutlich Brandstiftung), verlor seine historische Bedachung und war Vandalismus sowie Diebstahl ausgesetzt. Am 25. Januar 2026 teilte die Republik Sambia dem Auswärtigen Amt mit, das Grundstück sichern und das Gebäude doch wieder zu Botschaftszwecken sanieren zu wollen; laut Berliner Zeitung soll es künftig als Sitz der sambischen Botschafterin dienen. Zum Stand Juli 2026 handelt es sich um eine Sanierungsankündigung/Absichtserklärung, eine tatsächliche Instandsetzung ist noch nicht abgeschlossen.",
+      "eigentuemer": "Republik Sambia",
+      "leerstandSeit": "seit ca. 2002/2003 (nach Prioritätswechsel bei Botschafterwechsel), massive Verwahrlosung/Bekanntheit als \"Lost Place\" ab ca. 2010er Jahre, Vollbrand 19. Juni 2023",
+      "wohneinheiten": 1,
+      "massnahmen": "Keine dokumentierten hoheitlichen Zwangsmaßnahmen (kein bekanntes Zweckentfremdungsverfahren/Treuhänder/Ersatzvornahme durch das Bezirksamt Pankow, da diplomatisches Eigentum). Politischer Druck kam von CDU-Bezirksverordnetem Lars Bocian (parlamentarische Anfragen an die Senatskanzlei) sowie zivilgesellschaftlichem Engagement des Historikers Christian Bormann. Am 25. Januar 2026 kündigte die Republik Sambia gegenüber dem Auswärtigen Amt eine Sicherung und Sanierung des Grundstücks an.",
+      "verifiziert": true,
+      "konfidenz": "hoch",
+      "quellen": [
+        {
+          "url": "https://www.tagesspiegel.de/prominente-berliner-ruine-vor-rettung-villa-vor-schonholz-soll-saniert-werden-11356378.html",
+          "titel": "Prominente Berliner Ruine vor Rettung: Geistervilla in Pankow soll saniert werden - Tagesspiegel"
+        },
+        {
+          "url": "https://www.berliner-zeitung.de/mensch-metropole/pankow-villa-vor-schoenholz-gerettet-li.2197149",
+          "titel": "Pankow: Villa vor Schönholz gerettet - Berliner Zeitung"
+        },
+        {
+          "url": "https://www.tagesspiegel.de/berlin/seit-30-jahren-unbenutzt-brand-in-leerstehender-botschaftsvilla-in-berlin-pankow-10006858.html",
+          "titel": "Seit 30 Jahren unbenutzt: Brand in leerstehender Botschaftsvilla in Berlin-Pankow - Tagesspiegel"
+        },
+        {
+          "url": "https://pankowerchronikdotde.wordpress.com/2023/06/25/feuer-in-der-villa-vor-schoenholz/",
+          "titel": "Feuer in der Villa vor Schönholz - pankowerchronik"
+        },
+        {
+          "url": "https://pankowerchronikdotde.wordpress.com/2022/11/11/die-villa-vor-schoenholz/",
+          "titel": "Die Villa vor Schönholz - pankowerchronik"
+        },
+        {
+          "url": "https://www.fraktion-cdupankow.de/blog/villa-vor-schonholz-retten-zerstorung-beenden",
+          "titel": "Villa vor Schönholz retten - Zerstörung beenden - CDU-Fraktion Pankow"
+        }
+      ]
+    },
+    {
+      "titel": "Prenzlauer Allee 174 – Verdacht auf spekulativen Leerstand im Milieuschutzgebiet",
+      "adresse": "Prenzlauer Allee 174, 10409 Berlin-Prenzlauer Berg",
+      "bezirk": "Pankow",
+      "status": "verwahrlost",
+      "beschreibung": "Das Wohn- und Geschäftshaus mit 26 Wohnungen und 4 Gewerbeeinheiten im Erhaltungsgebiet Humannplatz (Milieuschutz) steht laut Presseberichten und BVV-Anfragen seit mehreren Jahren größtenteils leer; Fassade und Fenster gelten als baufällig, ein Copyshop im Erdgeschoss musste schließen. Eine 2016 genehmigte Baugenehmigung zur Vollsanierung (Aufzug, Balkone, Zentralheizung, neue Fenster, Dachausbau) wurde laut Bezirksamtsantwort (Stand Februar 2018) nicht umgesetzt; als Eigentümerin wurde in Presserecherchen eine Immobilienfirma aus Zypern genannt. Die BVV Pankow beschloss am 28.11.2018 (Linke/SPD, Drucksache VIII-0662) sowie am 5.12.2020 die Bestellung eines Treuhänders, um den Wohnraum zurückzugewinnen; ein kommunales Vorkaufsrecht beim späteren Verkauf des Hauses wurde vom Bezirksamt nicht ausgeübt. Zum aktuellen Sanierungs- bzw. Verfahrensstand ab 2021 liegen keine öffentlich zugänglichen aktuellen Quellen vor.",
+      "eigentuemer": "Laut Presserecherche (RBB/Prenzlauer Berg Nachrichten) eine Immobilienfirma aus Zypern; nach 2018/2019 erfolgte laut Prenzlberger Stimme ein Verkauf an einen privaten Käufer, der eine Abwendungsvereinbarung ablehnte. Kein im Grundbuch/öffentlich namentlich bestätigter Eigentümername verfügbar.",
+      "leerstandSeit": "mindestens seit ca. 2015-2016 (Baugenehmigung 2016 nicht umgesetzt), dokumentierter Leerstand mind. 2018-2020",
+      "wohneinheiten": 26,
+      "massnahmen": "Verwaltungsrechtliche Prüfung durch das Bezirksamt Pankow ab 2018; BVV-Beschluss vom 28.11.2018 (Linke/SPD, Drucksache VIII-0662) zur Bestellung eines Treuhänders für Prenzlauer Allee 174 und Raumerstraße 33; erneuter Bezirksamtsbeschluss vom 5.12.2020 zur Treuhänderbestellung; kommunales Vorkaufsrecht beim Eigentümerwechsel nicht ausgeübt, keine Abwendungsvereinbarung mit dem neuen Eigentümer erzielt.",
+      "quellen": [
+        {
+          "url": "https://www.linksfraktion-pankow.de/drucksachen/anfragen/detail/prenzlauer-allee-174-spekulativer-leerstand-im-milieuschutzgebiet/",
+          "titel": "Prenzlauer Allee 174. Spekulativer Leerstand im Milieuschutzgebiet? – Linksfraktion BVV Pankow"
+        },
+        {
+          "url": "https://www.loky.news/hier-wohnt-fast-niemand/",
+          "titel": "Hier wohnt (fast) niemand – Prenzlauer Berg Nachrichten / loky.news"
+        },
+        {
+          "url": "https://www.linksfraktion-pankow.de/drucksachen/archiv/det/treuhaender-bestellen-wohnraum-in-der-prenzlauer-allee-174-und-der-raumer-strasse-33-zurueckgewinnen/",
+          "titel": "Treuhänder bestellen – Wohnraum in der Prenzlauer Allee 174 und der Raumer Straße 33 zurückgewinnen (BVV-Antrag VIII-0662, 28.11.2018)"
+        },
+        {
+          "url": "https://www.berlin.de/ba-pankow/politik-und-verwaltung/bezirksamt/beschluesse-des-bezirksamts/2020/12-05-2020-treuhaender-bestellen-wohnraum-in-der-prenzl-allee-174-und-der-raumerstrasse-33-zurueckgewinnen.pdf",
+          "titel": "Bezirksamt Pankow – Beschluss Treuhänderbestellung, 5.12.2020"
+        },
+        {
+          "url": "https://prenzlberger-stimme.net/?p=126287",
+          "titel": "Kommunales Vorkaufsrecht: Top in der Meyerbeerstraße – Flop in der Prenzlauer Allee | Prenzlberger Stimme"
+        }
+      ],
+      "verifiziert": true,
+      "konfidenz": "mittel",
+      "lat": 52.5463965,
+      "lng": 13.4276695
+    },
+    {
+      "titel": "Kathreiner-Haus (Kathreiner-Hochhaus)",
+      "adresse": "Potsdamer Straße 186, 10783 Berlin-Schöneberg",
+      "bezirk": "Tempelhof-Schöneberg",
+      "status": "verwahrlost",
+      "beschreibung": "Das 1928–1930 errichtete, denkmalgeschützte Kathreiner-Hochhaus (Berlins ältestes Hochhaus in Stahlskelettbauweise, H-Grundriss, ca. 9.500 m² Nutzfläche) steht seit dem Auszug der BVG im Jahr 2008 weitgehend leer. Das Land Berlin plante seit 2019 die Sanierung und den Einzug des Verwaltungsgerichts Berlin (ursprünglich für ca. 2029 vorgesehen), doch Justizsenatorin Felor Badenberg stoppte das Vorhaben im Dezember 2025, nachdem die geschätzten Sanierungskosten aufgrund von Denkmalschutzauflagen von rund 40 Mio. Euro (2019) auf rund 140 Mio. Euro gestiegen waren. Das Gebäude bleibt damit über die ursprüngliche Prognose des Übersichtsberichts hinaus ungenutzt; Land Berlin (vertreten u.a. durch BIM) prüft laut aktueller Berichterstattung nun Alternativen. Es handelt sich um ein reines Bürogebäude ohne Wohnnutzung, frühere Ideen reichten von Polizeidienststellen bis zu Volkshochschule/Jugendeinrichtungen.",
+      "eigentuemer": "Land Berlin (landeseigene Immobilie, u.a. im Zusammenhang mit Berliner Immobilienmanagement/BIM genannt)",
+      "leerstandSeit": "2008",
+      "wohneinheiten": 0,
+      "massnahmen": "Kein Zweckentfremdungsverfahren/Treuhänder bekannt, da öffentliches Bürogebäude (kein Wohnraum). Geplante Sanierung und Nutzung durch das Verwaltungsgericht Berlin (Senatsverwaltung für Justiz) wurde im Dezember 2025 wegen Kostensteigerung von ca. 40 Mio. auf ca. 140 Mio. Euro gestoppt; Alternativstandorte werden laut Presseberichten geprüft, u.a. Verbleib am bisherigen Standort Kirchstraße/Moabit.",
+      "lat": 52.492907,
+      "lng": 13.3603406,
+      "konfidenz": "hoch",
+      "verifiziert": true,
+      "quellen": [
+        {
+          "url": "https://www.entwicklungsstadt.de/zu-teuer-fuer-die-justiz-umzug-ins-kathreiner-hochhaus-gestoppt/",
+          "titel": "Zu teuer für die Justiz: Umzug ins Kathreiner-Hochhaus gestoppt (entwicklungsstadt.de, 19.12.2025)"
+        },
+        {
+          "url": "https://www.tagesspiegel.de/berlin/berliner-justiz-leidet-an-platzmangel-verwaltungsgericht-zieht-an-den-kleistpark/20976128.html",
+          "titel": "Berliner Justiz leidet an Platzmangel: Verwaltungsgericht zieht an den Kleistpark (Tagesspiegel)"
+        },
+        {
+          "url": "https://entwicklungsstadt.de/kathreiner-hochhaus-neue-heimat-fuer-berlins-verwaltungsgericht/",
+          "titel": "Kathreiner-Hochhaus: Neue Heimat für Berlins Verwaltungsgericht (entwicklungsstadt.de, 30.07.2024)"
+        },
+        {
+          "url": "https://www.tempelhof-schoeneberg-zeitung.de/kathreiner-hochhaus-endet-der-leerstand/",
+          "titel": "Kathreiner-Hochhaus – endet der Leerstand? (Tempelhof-Schöneberg Zeitung, 20.07.2017)"
+        },
+        {
+          "url": "https://de.wikipedia.org/wiki/Kathreiner-Haus",
+          "titel": "Kathreiner-Haus – Wikipedia"
+        },
+        {
+          "url": "https://www.tip-berlin.de/stadtleben/architektur/leerstehende-haeuser-in-berlin/",
+          "titel": "Leerstehende Häuser in Berlin (tip-berlin.de)"
+        }
+      ]
+    },
+    {
+      "titel": "Ehemalige US-Offiziershäuser Luchsweg/Goldfinkweg (Pückler Housing Area), Schmargendorf",
+      "adresse": "Luchsweg 11-23A, 14195 Berlin-Schmargendorf",
+      "bezirk": "Charlottenburg-Wilmersdorf",
+      "lat": 52.4709115,
+      "lng": 13.2768239,
+      "status": "saniert_oder_geloest",
+      "beschreibung": "Zwischen Goldfinkweg und Luchsweg, westlich der Clayallee, stand eine ehemalige Wohnsiedlung für US-amerikanische Offiziere aus den 1950er-Jahren (Bebauungsplan IX-187 des Bezirksamts Charlottenburg-Wilmersdorf spricht von der \"Pückler Housing Area\"). Laut tip-berlin (Artikel von 2020/2021) stand das Areal mehrere Jahre leer und war bei Urban Explorern beliebt; ein Abriss mit Neubebauung war bereits angekündigt. Ein Beitrag im Deutschen Architekturforum vom 29. Februar 2024 belegt, dass die Rückbau-/Abrissarbeiten an den alten Gebäuden inzwischen begonnen haben und südlich der Zeile bereits ein Neubau fertiggestellt war; Bauherr des Neubauprojekts \"Luchsweg im Waldviertel\" (sieben Stadtvillen, ca. 49 Wohneinheiten) ist laut Projektunterlagen von Blumers Architekten die SIA Grunewald Residence. Der Fall gilt damit Stand Juli 2026 nicht mehr als klassischer Schrottimmobilien-Leerstand, sondern als in Bebauung/weitgehend gelöst; eine explizite Fertigstellungsmeldung für 2025/2026 konnte jedoch nicht gefunden werden.",
+      "eigentuemer": "SIA Grunewald Residence (Bauherr des Neubauprojekts laut Architektenangaben); ursprünglicher Eigentümer der Bestandsgebäude nicht öffentlich benannt, historisch fiel das Areal nach Abzug der US-Army 1994 an das Bundesvermögensamt/die Oberfinanzdirektion Berlin.",
+      "leerstandSeit": "ca. 1994 (Abzug US-Army) bis mindestens 2020/2021, Abriss ab spätestens Anfang 2024 begonnen",
+      "massnahmen": "Rechtskräftiger Bebauungsplan IX-187 (Bezirksamt Charlottenburg-Wilmersdorf) für das Gebiet Waldmeisterstraße/Bernadottestraße/Clayallee/Pücklerstraße/Goldfinkweg; keine Hinweise auf Zweckentfremdungsverfahren, Treuhänder oder Bußgelder gefunden. Stattdessen privates Neubauprojekt (Abriss und Ersatzneubau von 7 Stadtvillen) durch Bauträger SIA Grunewald Residence, Planung durch Blumers Architekten (2017-2018), Baubeginn/Rückbau ab ca. Anfang 2024 dokumentiert.",
+      "wohneinheiten": 49,
+      "verifiziert": true,
+      "konfidenz": "mittel",
+      "quellen": [
+        {
+          "url": "https://www.tip-berlin.de/stadtleben/architektur/leerstehende-haeuser-in-berlin/",
+          "titel": "tipBerlin: Leerstehende Häuser in Berlin (Übersichtsartikel, 2020/2021)"
+        },
+        {
+          "url": "https://www.berlin.de/ba-charlottenburg-wilmersdorf/verwaltung/aemter/stadtentwicklung/vermessung/bebauungsplaene/artikel.203314.php",
+          "titel": "Bezirksamt Charlottenburg-Wilmersdorf: Bebauungsplan IX-187 (Pückler Housing Area)"
+        },
+        {
+          "url": "https://www.deutsches-architekturforum.de/thread/14770-wilmersdorf-halensee-grunewald-schmargendorf-kleinere-projekte/?pageNo=32",
+          "titel": "Deutsches Architekturforum: Baufortschritt Luchsweg, Beitrag vom 29.02.2024"
+        },
+        {
+          "url": "https://www.blumers-architekten.de/de/projekte/details/luchsweg-im-waldviertel",
+          "titel": "Blumers Architekten: Projekt Luchsweg im Waldviertel (SIA Grunewald Residence)"
+        }
+      ]
+    },
+    {
+      "titel": "Geisterhaus Steglitz/Lichterfelde West (Gardeschützenweg 3 / Hindenburgdamm 72)",
+      "adresse": "Gardeschützenweg 3 / Hindenburgdamm 72, 12203 Berlin",
+      "bezirk": "Steglitz-Zehlendorf",
+      "status": "verwahrlost",
+      "beschreibung": "Die ehemals repräsentative Villa an der Ecke Gardeschützenweg/Hindenburgdamm in Lichterfelde West steht seit über 20 Jahren (mindestens seit Anfang der 2000er) leer und verfällt zusehends: bröckelnde Fassade, kaputtes Dach, zerstörte Fenster, herabfallende Fassadenteile. Das Bezirksamt Steglitz-Zehlendorf versucht seit Jahren erfolglos, über ein Treuhänderverfahren nach dem Zweckentfremdungsverbotsgesetz (§4a) die elf Wohnungen sanieren und wieder vermieten zu lassen; die Suche nach einer Treuhänderin/einem Treuhänder kam laut BVV-Fraktion Die Linke bis Anfang 2021 kaum voran. Laut einem Bericht von März 2025 ist das Gebäude weiterhin eingezäunt und verwahrlost; das Bezirksamt lässt im Wege der Ersatzvornahme ein Gutachten erstellen, dessen Ergebnisse dem Eigentümer zur Umsetzung möglicher Sanierungsschritte vorgelegt werden sollen – ein Enddatum ist nicht bekannt. Der Eigentümer, gegen den bereits Bußgelder von 10.000 und 20.000 Euro verhängt wurden, ist namentlich nicht öffentlich bekannt.",
+      "quellen": [
+        {
+          "url": "https://www.tagesspiegel.de/berlin/enteignung-in-berlin-so-verheerend-ist-die-lage-im-geisterhaus/24443018.html",
+          "titel": "Enteignung in Berlin: So verheerend ist die Lage im 'Geisterhaus' - Tagesspiegel"
+        },
+        {
+          "url": "https://www.berliner-woche.de/steglitz/c-politik/geisterhaus-geht-an-treuhaender_a219019",
+          "titel": "Geisterhaus geht an Treuhänder: Bezirk will leerstehendes Wohnhaus auf Kosten des Eigentümers sanieren - Berliner Woche"
+        },
+        {
+          "url": "https://linksfraktion-sz.de/presseerklaerungen/detail/news/weiterhin-leerstand-im-geisterhaus-gardeschuetzenweg-3-in-steglitz",
+          "titel": "Weiterhin kein Ende des Leerstandes im Geisterhaus Gardeschützenweg 3 in Sicht - Die Linke BVV Steglitz-Zehlendorf, 29.01.2021"
+        },
+        {
+          "url": "https://stadtrand-nachrichten.de/stillstand-und-neuanfang-am-hindenburgdamm/",
+          "titel": "Stillstand und Neuanfang am Hindenburgdamm - StadtrandNachrichten, März 2025"
+        },
+        {
+          "url": "https://www.berlin-live.de/freizeit/erlebnisse/lost-places-berlin-geisterhaus-steglitz-mitten-id244258.html",
+          "titel": "Lost Places in Berlin: Geisterhaus mitten in Steglitz - Berlin-live.de"
+        },
+        {
+          "url": "https://www.berlin.de/ba-steglitz-zehlendorf/aktuelles/pressemitteilungen/2019/pressemitteilung.818817.php",
+          "titel": "Bezirksamt prüft Treuhänder-Lösung für das leerstehende Haus Gardeschützenweg/Hindenburgdamm - Berlin.de, 2019"
+        }
+      ],
+      "verifiziert": true,
+      "lat": 52.4491538,
+      "lng": 13.3150653,
+      "eigentuemer": "Nicht öffentlich namentlich bekannt (laut Berichten ca. 71 Jahre alt zum Zeitpunkt der Tagesspiegel-Berichterstattung, mehrfach mit Bußgeldern belegt)",
+      "leerstandSeit": "seit ca. 2000/Anfang der 2000er (mind. 20-25 Jahre, Stand 2025)",
+      "wohneinheiten": 11,
+      "massnahmen": "Zweckentfremdungsverfahren nach §4a ZwVbG (Treuhänderverfahren) seit 2019 eingeleitet, aber Auswahl einer Treuhänderin/eines Treuhänders bis mindestens 2021 gescheitert; Bußgelder von 10.000 und 20.000 Euro gegen den Eigentümer verhängt; seit ca. 2025 Ersatzvornahme zur Erstellung eines Gutachtens über den Gebäudezustand; Sicherheitszaun zum Schutz vor herabfallenden Fassadenteilen",
+      "konfidenz": "hoch"
+    },
+    {
+      "titel": "Villa Schönbach (Geisterhaus Westend)",
+      "adresse": "Württembergallee 31, 14052 Berlin",
+      "bezirk": "Charlottenburg-Wilmersdorf",
+      "status": "verwahrlost",
+      "beschreibung": "Die denkmalgeschützte Villa Schönbach in der Württembergallee 31 (Berlin-Westend) wurde 1923/24 von Martin Punitzer als dessen erstes eigenständiges Bauwerk für den Bankier Alwin Schönbach errichtet; beide wurden während der NS-Zeit als Juden verfolgt und emigrierten. Seit 2018 steht das Gebäude leer und gilt als \"Geisterhaus\"; zuvor diente es zeitweise als Fotostudio. Das Bezirksamt Charlottenburg-Wilmersdorf lehnte Pläne zur \"Maximalverdichtung\" des Grundstücks ab, wodurch Sanierungs-/Neubauvorhaben ins Stocken gerieten. Laut Tagesspiegel (September 2025) stand die marode Villa für 4,3 Mio. Euro zum Verkauf; ein aktuellerer Verkaufsabschluss, eine Sanierung oder konkrete Zweckentfremdungs-Maßnahmen des Bezirksamts sind öffentlich nicht dokumentiert (Stand Juli 2026). Nicht zu verwechseln mit dem bereits 2021 sanierten Nachbarobjekt \"Villa Württemberg\" in der Württembergallee 4.",
+      "quellen": [
+        {
+          "url": "https://www.tagesspiegel.de/berlin/bezirke/geisterhaus-in-berlin-westend-denkmalgeschutzte-villa-steht-noch-immer-leer-11193064.html",
+          "titel": "Geisterhaus in Berlin-Westend: Denkmalgeschützte Villa steht noch immer leer (Tagesspiegel)"
+        },
+        {
+          "url": "https://www.tagesspiegel.de/berlin/bezirke/charlottenburg-wilmersdorf/villa-kostet-43-millionen-euro-marodes-geisterhaus-in-berlin-westend-steht-zum-verkauf-14298980.html",
+          "titel": "Villa kostet 4,3 Millionen Euro: Marodes Geisterhaus in Berlin-Westend steht zum Verkauf (Tagesspiegel, September 2025)"
+        },
+        {
+          "url": "https://denkmaldatenbank.berlin.de/daobj.php?obj_dok_nr=09096504",
+          "titel": "Villa Schönbach - Denkmaldatenbank Berlin (amtlicher Denkmaleintrag)"
+        }
+      ],
+      "verifiziert": true,
+      "eigentuemer": null,
+      "leerstandSeit": "2018",
+      "wohneinheiten": 1,
+      "massnahmen": "Bezirksamt Charlottenburg-Wilmersdorf lehnte Pläne zur \"Maximalverdichtung\" des Grundstücks ab (Ablehnung eines Nachverdichtungs-/Neubauvorhabens); keine öffentlich dokumentierten Zweckentfremdungsverfahren, Treuhänder- oder Ersatzvornahme-Maßnahmen bekannt.",
+      "konfidenz": "hoch",
+      "lat": 52.5099077,
+      "lng": 13.2654268
+    },
+    {
+      "titel": "Bauruine Berliner Allee 173/173a (Weißensee)",
+      "adresse": "Berliner Allee 173/173a, 13088 Berlin",
+      "bezirk": "Pankow",
+      "lat": 52.5537084,
+      "lng": 13.4670851,
+      "status": "ruine",
+      "beschreibung": "Auf dem Grundstück Berliner Allee 173/173a in Weißensee, direkt am Weißen See gegenüber der Buschallee-Kreuzung, wurde vor rund sechs Jahren (Baubeginn ca. 2018/2019 laut ursprünglicher Baugenehmigung von 2016) mit einem Neubau begonnen; nach Fertigstellung des Rohbaus ruht die Baustelle seither. Ein neuer Bauantrag für 19 Wohnungen, eine Gewerbeeinheit und eine Tiefgarage mit 10 Stellplätzen wurde im Dezember 2022 gestellt, wird laut Bezirksamt Pankow (Stand Juli 2024) aber derzeit nicht weiterbearbeitet, da ein zu nah am Gebäude stehender Fahrleitungsmast der Straßenbahn eine neue Abstimmung mit der Planfeststellungsbehörde erfordert; ein Zeithorizont ist nicht absehbar. Der im Erdgeschoss vorgesehene öffentliche Durchgang zum Weißen See bleibt durch einen Bauzaun versperrt, der laut Bezirksverordnetem Henrik Hornecker (SPD) den Gehweg erheblich einengt. Der Fall ist mehrfach durch parlamentarische Anfragen des Berliner Abgeordneten Dennis Buchner (SPD) sowie durch einen unabhängigen Bericht der Berliner Woche dokumentiert.",
+      "eigentuemer": "Nicht öffentlich namentlich bekannt; laut Buchner-Recherche fand zwischen 2017 und 2022 ein Eigentümerwechsel statt, der Name der aktuellen Eigentümerin wird aus Datenschutzgründen nicht genannt.",
+      "leerstandSeit": "ca. 2019/2020 (Rohbau fertiggestellt, seither Baustopp; dokumentiert seit mindestens 2023)",
+      "wohneinheiten": 19,
+      "massnahmen": "Bezirksamt Pankow (Straßen- und Grünflächenamt) forderte Eigentümerin auf, überzählige graue Bauzaunfelder zurückzugeben; Bauzaun wurde zeitweise zurückversetzt, um den Gehweg wieder nutzbar zu machen. Bezirksverordneter Henrik Hornecker (SPD) regte an, eine Aufhebung der Sondernutzungserlaubnis für den Bauzaun zu prüfen. Der neue Bauantrag (Dez. 2022) wird laut Bezirksamt aktuell nicht weiterbearbeitet, da eine ungeklärte Frage zum Fahrleitungsmast der Straßenbahn eine Abstimmung mit der Planfeststellungsbehörde erfordert. Kein Zweckentfremdungsverfahren oder Treuhänder bekannt.",
+      "verifiziert": true,
+      "konfidenz": "hoch",
+      "quellen": [
+        {
+          "url": "https://dennis-buchner.de/weitere-verzoegerung-im-fall-der-bauruine-in-der-berliner-strasse-173/",
+          "titel": "Weitere Verzögerung im Fall der Bauruine in der Berliner Straße 173 (Dennis Buchner, 09.07.2024)"
+        },
+        {
+          "url": "https://dennis-buchner.de/neues-zur-bauruine-auf-dem-grundstueck-berliner-allee-173-173-in-weissensee/",
+          "titel": "Neues zur Bauruine auf dem Grundstück Berliner Allee 173, 173a in Weißensee (Dennis Buchner, 14.09.2023)"
+        },
+        {
+          "url": "https://dennis-buchner.de/aergernis-um-bauzaun-und-versperrten-durchgang-zum-see-bauruine-berliner-allee-173-173a-in-weissensee/",
+          "titel": "Ärgernis um Bauzaun und versperrten Durchgang zum See: Bauruine Berliner Allee 173/173a in Weißensee (Dennis Buchner, 22.08.2023)"
+        },
+        {
+          "url": "https://www.berliner-woche.de/weissensee/c-bauen/lueckenbau-an-der-berliner-allee-wird-wohl-noch-lange-nicht-fertig_a394391",
+          "titel": "Lückenbau an der Berliner Allee wird wohl noch lange nicht fertig (Berliner Woche)"
+        },
+        {
+          "url": "https://spd-weissensee.de/2024/07/17/dennis-buchner-weitere-verzoegerung-im-fall-der-bauruine-in-der-berliner-strasse-173/",
+          "titel": "Dennis Buchner: Weitere Verzögerung im Fall der Bauruine in der Berliner Straße 173 (SPD Weißensee, 17.07.2024)"
+        }
+      ]
+    }
+  ],
+  "aussortiert": [],
+  "statistik": [
+    {
+      "bezirk": "Berlin",
+      "jahr": 2022,
+      "kennzahl": "leerstehende_wohnungen_zensus",
+      "wert": 40681,
+      "quelle": "Zensus 2022 / Statistisches Bundesamt, Pressemitteilung 'Zensus 2022: 4,3% aller Wohnungen stehen leer', https://www.destatis.de/DE/Presse/Pressemitteilungen/Zensus2022-Pressemitteilungen/PM_zenus2022_46.html"
+    },
+    {
+      "bezirk": "Berlin",
+      "jahr": 2022,
+      "kennzahl": "leerstandsquote_wohnungen_zensus_prozent",
+      "wert": 1.97,
+      "quelle": "Zensus 2022 / Statistisches Bundesamt, https://www.destatis.de/DE/Presse/Pressemitteilungen/Zensus2022-Pressemitteilungen/PM_zenus2022_46.html; Amt für Statistik Berlin-Brandenburg https://www.statistik-berlin-brandenburg.de/168-2024/"
+    },
+    {
+      "bezirk": "Berlin",
+      "jahr": 2022,
+      "kennzahl": "anteil_leerstand_12plus_monate_prozent",
+      "wert": 29,
+      "quelle": "Statistisches Bundesamt, Zensus 2022 Pressemitteilung Wohnungsleerstand, https://www.destatis.de/DE/Presse/Pressemitteilungen/Zensus2022-Pressemitteilungen/PM_zenus2022_46.html"
+    },
+    {
+      "bezirk": "Berlin",
+      "jahr": 2022,
+      "kennzahl": "anteil_leerstand_verfuegbar_3monate_prozent",
+      "wert": 61,
+      "quelle": "Statistisches Bundesamt, Zensus 2022 Pressemitteilung Wohnungsleerstand, https://www.destatis.de/DE/Presse/Pressemitteilungen/Zensus2022-Pressemitteilungen/PM_zenus2022_46.html"
+    },
+    {
+      "bezirk": "Deutschland",
+      "jahr": 2022,
+      "kennzahl": "leerstandsquote_wohnungen_zensus_prozent",
+      "wert": 4.3,
+      "quelle": "Statistisches Bundesamt, Zensus 2022 Pressemitteilung, https://www.destatis.de/DE/Presse/Pressemitteilungen/Zensus2022-Pressemitteilungen/PM_zenus2022_46.html"
+    },
+    {
+      "bezirk": "Tempelhof-Schöneberg",
+      "jahr": 2023,
+      "kennzahl": "zweckentfremdungsverfahren_amtsverfahren_leerstand",
+      "wert": 834,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689 (Antwort SenSUT, 22.01.2026), Frage 6"
+    },
+    {
+      "bezirk": "Tempelhof-Schöneberg",
+      "jahr": 2023,
+      "kennzahl": "zweckentfremdungsverfahren_antragsverfahren_leerstand",
+      "wert": 71,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 6"
+    },
+    {
+      "bezirk": "Tempelhof-Schöneberg",
+      "jahr": 2024,
+      "kennzahl": "zweckentfremdungsverfahren_amtsverfahren_leerstand",
+      "wert": 635,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 1"
+    },
+    {
+      "bezirk": "Tempelhof-Schöneberg",
+      "jahr": 2024,
+      "kennzahl": "zweckentfremdungsverfahren_antragsverfahren_leerstand",
+      "wert": 187,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 1"
+    },
+    {
+      "bezirk": "Tempelhof-Schöneberg",
+      "jahr": 2025,
+      "kennzahl": "zweckentfremdungsverfahren_amtsverfahren_leerstand",
+      "wert": 586,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 1"
+    },
+    {
+      "bezirk": "Tempelhof-Schöneberg",
+      "jahr": 2025,
+      "kennzahl": "zweckentfremdungsverfahren_antragsverfahren_leerstand",
+      "wert": 84,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 1"
+    },
+    {
+      "bezirk": "Tempelhof-Schöneberg",
+      "jahr": 2024,
+      "kennzahl": "zwangsgeldfestsetzungen_leerstand",
+      "wert": 20,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 2"
+    },
+    {
+      "bezirk": "Tempelhof-Schöneberg",
+      "jahr": 2025,
+      "kennzahl": "zwangsgeldfestsetzungen_leerstand",
+      "wert": 18,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 2"
+    },
+    {
+      "bezirk": "Tempelhof-Schöneberg",
+      "jahr": 2023,
+      "kennzahl": "wohnungen_wieder_wohnungsmarkt_zugefuehrt",
+      "wert": 812,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 7"
+    },
+    {
+      "bezirk": "Tempelhof-Schöneberg",
+      "jahr": 2024,
+      "kennzahl": "wohnungen_wieder_wohnungsmarkt_zugefuehrt",
+      "wert": 656,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 7"
+    },
+    {
+      "bezirk": "Tempelhof-Schöneberg",
+      "jahr": 2025,
+      "kennzahl": "wohnungen_wieder_wohnungsmarkt_zugefuehrt",
+      "wert": 513,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 7"
+    },
+    {
+      "bezirk": "Charlottenburg-Wilmersdorf",
+      "jahr": 2024,
+      "kennzahl": "zweckentfremdungsverfahren_amtsverfahren_leerstand",
+      "wert": 791,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 1"
+    },
+    {
+      "bezirk": "Charlottenburg-Wilmersdorf",
+      "jahr": 2024,
+      "kennzahl": "zweckentfremdungsverfahren_antragsverfahren_leerstand",
+      "wert": 76,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 1"
+    },
+    {
+      "bezirk": "Charlottenburg-Wilmersdorf",
+      "jahr": 2025,
+      "kennzahl": "zweckentfremdungsverfahren_amtsverfahren_leerstand",
+      "wert": 648,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 1"
+    },
+    {
+      "bezirk": "Charlottenburg-Wilmersdorf",
+      "jahr": 2025,
+      "kennzahl": "zweckentfremdungsverfahren_antragsverfahren_leerstand",
+      "wert": 78,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 1"
+    },
+    {
+      "bezirk": "Charlottenburg-Wilmersdorf",
+      "jahr": 2023,
+      "kennzahl": "leerstehende_wohnungen_ermittelt",
+      "wert": 827,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 6"
+    },
+    {
+      "bezirk": "Charlottenburg-Wilmersdorf",
+      "jahr": 2024,
+      "kennzahl": "leerstehende_wohnungen_ermittelt",
+      "wert": 613,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 6"
+    },
+    {
+      "bezirk": "Charlottenburg-Wilmersdorf",
+      "jahr": 2025,
+      "kennzahl": "leerstehende_wohnungen_ermittelt",
+      "wert": 615,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 6"
+    },
+    {
+      "bezirk": "Charlottenburg-Wilmersdorf",
+      "jahr": 2023,
+      "kennzahl": "wohnungen_wieder_wohnungsmarkt_zugefuehrt",
+      "wert": 356,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 7"
+    },
+    {
+      "bezirk": "Charlottenburg-Wilmersdorf",
+      "jahr": 2024,
+      "kennzahl": "wohnungen_wieder_wohnungsmarkt_zugefuehrt",
+      "wert": 268,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 7"
+    },
+    {
+      "bezirk": "Charlottenburg-Wilmersdorf",
+      "jahr": 2025,
+      "kennzahl": "wohnungen_wieder_wohnungsmarkt_zugefuehrt",
+      "wert": 53,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 7 (Stand Januar 2026, Jahr noch nicht abgeschlossen)"
+    },
+    {
+      "bezirk": "Neukölln",
+      "jahr": 2024,
+      "kennzahl": "zweckentfremdungsverfahren_amtsermittlungen_leerstand",
+      "wert": 208,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 1"
+    },
+    {
+      "bezirk": "Neukölln",
+      "jahr": 2024,
+      "kennzahl": "zweckentfremdungsverfahren_antragsverfahren_leerstand",
+      "wert": 55,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 1"
+    },
+    {
+      "bezirk": "Neukölln",
+      "jahr": 2025,
+      "kennzahl": "zweckentfremdungsverfahren_amtsermittlungen_leerstand",
+      "wert": 184,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 1"
+    },
+    {
+      "bezirk": "Neukölln",
+      "jahr": 2025,
+      "kennzahl": "zweckentfremdungsverfahren_antragsverfahren_leerstand",
+      "wert": 31,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 1"
+    },
+    {
+      "bezirk": "Neukölln",
+      "jahr": 2024,
+      "kennzahl": "zwangsgeldfestsetzungen_leerstand",
+      "wert": 15,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 2"
+    },
+    {
+      "bezirk": "Neukölln",
+      "jahr": 2025,
+      "kennzahl": "zwangsgeldfestsetzungen_leerstand",
+      "wert": 42,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 2"
+    },
+    {
+      "bezirk": "Neukölln",
+      "jahr": 2023,
+      "kennzahl": "leerstehende_wohnungen_ermittelt",
+      "wert": 317,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 6"
+    },
+    {
+      "bezirk": "Neukölln",
+      "jahr": 2024,
+      "kennzahl": "leerstehende_wohnungen_ermittelt",
+      "wert": 210,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 6"
+    },
+    {
+      "bezirk": "Neukölln",
+      "jahr": 2025,
+      "kennzahl": "leerstehende_wohnungen_ermittelt",
+      "wert": 184,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 6"
+    },
+    {
+      "bezirk": "Neukölln",
+      "jahr": 2023,
+      "kennzahl": "wohnungen_wieder_wohnungsmarkt_zugefuehrt",
+      "wert": 146,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 7"
+    },
+    {
+      "bezirk": "Neukölln",
+      "jahr": 2024,
+      "kennzahl": "wohnungen_wieder_wohnungsmarkt_zugefuehrt",
+      "wert": 46,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 7"
+    },
+    {
+      "bezirk": "Neukölln",
+      "jahr": 2025,
+      "kennzahl": "wohnungen_wieder_wohnungsmarkt_zugefuehrt",
+      "wert": 27,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 7"
+    },
+    {
+      "bezirk": "Mitte",
+      "jahr": 2024,
+      "kennzahl": "zweckentfremdungsverfahren_amtsermittlungen_leerstand",
+      "wert": 351,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 1"
+    },
+    {
+      "bezirk": "Mitte",
+      "jahr": 2024,
+      "kennzahl": "zweckentfremdungsverfahren_antragsverfahren_leerstand",
+      "wert": 469,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 1"
+    },
+    {
+      "bezirk": "Mitte",
+      "jahr": 2025,
+      "kennzahl": "zweckentfremdungsverfahren_amtsermittlungen_leerstand",
+      "wert": 275,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 1"
+    },
+    {
+      "bezirk": "Mitte",
+      "jahr": 2025,
+      "kennzahl": "zweckentfremdungsverfahren_antragsverfahren_leerstand",
+      "wert": 338,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 1"
+    },
+    {
+      "bezirk": "Mitte",
+      "jahr": 2024,
+      "kennzahl": "bussgeldbescheide_leerstand_anzahl",
+      "wert": 17,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 2"
+    },
+    {
+      "bezirk": "Mitte",
+      "jahr": 2024,
+      "kennzahl": "bussgeldbescheide_leerstand_summe_euro",
+      "wert": 101174.5,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 2"
+    },
+    {
+      "bezirk": "Mitte",
+      "jahr": 2025,
+      "kennzahl": "bussgeldbescheide_leerstand_anzahl",
+      "wert": 21,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 2"
+    },
+    {
+      "bezirk": "Mitte",
+      "jahr": 2025,
+      "kennzahl": "bussgeldbescheide_leerstand_summe_euro",
+      "wert": 502753.5,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 2"
+    },
+    {
+      "bezirk": "Mitte",
+      "jahr": 2023,
+      "kennzahl": "leerstehende_wohnungen_ermittelt",
+      "wert": 110,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 6 (Summe Mitte 20 + Tiergarten 41 + Wedding 49 Wohnungen)"
+    },
+    {
+      "bezirk": "Mitte",
+      "jahr": 2024,
+      "kennzahl": "leerstehende_wohnungen_ermittelt",
+      "wert": 318,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 6 (Summe Mitte 90 + Tiergarten 59 + Wedding 169 Wohnungen)"
+    },
+    {
+      "bezirk": "Mitte",
+      "jahr": 2025,
+      "kennzahl": "leerstehende_wohnungen_ermittelt",
+      "wert": 209,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 6 (Summe Mitte 45 + Tiergarten 94 + Wedding 70 Wohnungen)"
+    },
+    {
+      "bezirk": "Friedrichshain-Kreuzberg",
+      "jahr": 2023,
+      "kennzahl": "zweckentfremdungsverfahren_amtsermittlungen_leerstand",
+      "wert": 232,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 6"
+    },
+    {
+      "bezirk": "Friedrichshain-Kreuzberg",
+      "jahr": 2024,
+      "kennzahl": "zweckentfremdungsverfahren_amtsermittlungen_leerstand",
+      "wert": 220,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 1"
+    },
+    {
+      "bezirk": "Friedrichshain-Kreuzberg",
+      "jahr": 2024,
+      "kennzahl": "zweckentfremdungsverfahren_antragsverfahren_leerstand",
+      "wert": 142,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 1"
+    },
+    {
+      "bezirk": "Friedrichshain-Kreuzberg",
+      "jahr": 2025,
+      "kennzahl": "zweckentfremdungsverfahren_amtsermittlungen_leerstand",
+      "wert": 151,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 1 (Zeitraum 01.01.-30.09.2025)"
+    },
+    {
+      "bezirk": "Friedrichshain-Kreuzberg",
+      "jahr": 2025,
+      "kennzahl": "zweckentfremdungsverfahren_antragsverfahren_leerstand",
+      "wert": 138,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 1 (Zeitraum 01.01.-30.09.2025)"
+    },
+    {
+      "bezirk": "Friedrichshain-Kreuzberg",
+      "jahr": 2023,
+      "kennzahl": "wohnungen_wieder_wohnungsmarkt_zugefuehrt",
+      "wert": 86,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 7"
+    },
+    {
+      "bezirk": "Friedrichshain-Kreuzberg",
+      "jahr": 2024,
+      "kennzahl": "wohnungen_wieder_wohnungsmarkt_zugefuehrt",
+      "wert": 60,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 7"
+    },
+    {
+      "bezirk": "Friedrichshain-Kreuzberg",
+      "jahr": 2025,
+      "kennzahl": "wohnungen_wieder_wohnungsmarkt_zugefuehrt",
+      "wert": 21,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 7 (Stand Januar 2026)"
+    },
+    {
+      "bezirk": "Lichtenberg",
+      "jahr": 2024,
+      "kennzahl": "zweckentfremdungsverfahren_amtsermittlungen_leerstand",
+      "wert": 45,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 1"
+    },
+    {
+      "bezirk": "Lichtenberg",
+      "jahr": 2025,
+      "kennzahl": "zweckentfremdungsverfahren_amtsermittlungen_leerstand",
+      "wert": 26,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 1"
+    },
+    {
+      "bezirk": "Lichtenberg",
+      "jahr": 2024,
+      "kennzahl": "zwangsgeldfestsetzungen_leerstand",
+      "wert": 17,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 2"
+    },
+    {
+      "bezirk": "Lichtenberg",
+      "jahr": 2025,
+      "kennzahl": "zwangsgeldfestsetzungen_leerstand",
+      "wert": 24,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 2"
+    },
+    {
+      "bezirk": "Lichtenberg",
+      "jahr": 2023,
+      "kennzahl": "leerstehende_wohnungen_ermittelt",
+      "wert": 60,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 6"
+    },
+    {
+      "bezirk": "Lichtenberg",
+      "jahr": 2024,
+      "kennzahl": "leerstehende_wohnungen_ermittelt",
+      "wert": 38,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 6"
+    },
+    {
+      "bezirk": "Lichtenberg",
+      "jahr": 2025,
+      "kennzahl": "leerstehende_wohnungen_ermittelt",
+      "wert": 32,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 6"
+    },
+    {
+      "bezirk": "Spandau",
+      "jahr": 2024,
+      "kennzahl": "zweckentfremdungsverfahren_ermittelt_gesamt_leerstand",
+      "wert": 198,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 1"
+    },
+    {
+      "bezirk": "Spandau",
+      "jahr": 2025,
+      "kennzahl": "zweckentfremdungsverfahren_ermittelt_gesamt_leerstand",
+      "wert": 101,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 1"
+    },
+    {
+      "bezirk": "Spandau",
+      "jahr": 2023,
+      "kennzahl": "leerstehende_wohnungen_ermittelt",
+      "wert": 155,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 6 (Summe aller Ortsteile)"
+    },
+    {
+      "bezirk": "Spandau",
+      "jahr": 2024,
+      "kennzahl": "leerstehende_wohnungen_ermittelt",
+      "wert": 198,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 6 (Summe aller Ortsteile)"
+    },
+    {
+      "bezirk": "Spandau",
+      "jahr": 2025,
+      "kennzahl": "leerstehende_wohnungen_ermittelt",
+      "wert": 101,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 6 (Summe aller Ortsteile)"
+    },
+    {
+      "bezirk": "Steglitz-Zehlendorf",
+      "jahr": 2024,
+      "kennzahl": "zweckentfremdungsverfahren_amtsermittlungen_leerstand",
+      "wert": 10,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 1"
+    },
+    {
+      "bezirk": "Steglitz-Zehlendorf",
+      "jahr": 2024,
+      "kennzahl": "zweckentfremdungsverfahren_antragsverfahren_leerstand",
+      "wert": 35,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 1"
+    },
+    {
+      "bezirk": "Steglitz-Zehlendorf",
+      "jahr": 2025,
+      "kennzahl": "zweckentfremdungsverfahren_amtsermittlungen_leerstand",
+      "wert": 162,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 1"
+    },
+    {
+      "bezirk": "Steglitz-Zehlendorf",
+      "jahr": 2025,
+      "kennzahl": "zweckentfremdungsverfahren_antragsverfahren_leerstand",
+      "wert": 36,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 1"
+    },
+    {
+      "bezirk": "Reinickendorf",
+      "jahr": 2023,
+      "kennzahl": "zweckentfremdungsverfahren_amtsermittlungen_leerstand",
+      "wert": 101,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 6"
+    },
+    {
+      "bezirk": "Reinickendorf",
+      "jahr": 2024,
+      "kennzahl": "zweckentfremdungsverfahren_amtsermittlungen_leerstand",
+      "wert": 59,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 1"
+    },
+    {
+      "bezirk": "Reinickendorf",
+      "jahr": 2024,
+      "kennzahl": "zweckentfremdungsverfahren_antragsverfahren_leerstand",
+      "wert": 35,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 1"
+    },
+    {
+      "bezirk": "Reinickendorf",
+      "jahr": 2025,
+      "kennzahl": "zweckentfremdungsverfahren_amtsermittlungen_leerstand",
+      "wert": 56,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 1"
+    },
+    {
+      "bezirk": "Reinickendorf",
+      "jahr": 2025,
+      "kennzahl": "zweckentfremdungsverfahren_antragsverfahren_leerstand",
+      "wert": 15,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 1"
+    },
+    {
+      "bezirk": "Reinickendorf",
+      "jahr": 2024,
+      "kennzahl": "wohnungen_wieder_wohnungsmarkt_zugefuehrt",
+      "wert": 10,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 7"
+    },
+    {
+      "bezirk": "Reinickendorf",
+      "jahr": 2025,
+      "kennzahl": "wohnungen_wieder_wohnungsmarkt_zugefuehrt",
+      "wert": 8,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 7"
+    },
+    {
+      "bezirk": "Reinickendorf",
+      "jahr": 2023,
+      "kennzahl": "wohnungen_wieder_wohnungsmarkt_zugefuehrt",
+      "wert": 9,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 7"
+    },
+    {
+      "bezirk": "Marzahn-Hellersdorf",
+      "jahr": 2024,
+      "kennzahl": "zweckentfremdungsverfahren_leerstand",
+      "wert": 0,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 1 (Bezirksamt: keine Verfahren wegen spekulativem Leerstand eingeleitet)"
+    },
+    {
+      "bezirk": "Marzahn-Hellersdorf",
+      "jahr": 2025,
+      "kennzahl": "zweckentfremdungsverfahren_leerstand",
+      "wert": 0,
+      "quelle": "Abgeordnetenhaus Berlin, Schriftliche Anfrage 19/24689, Frage 1"
+    }
+  ]
+}
